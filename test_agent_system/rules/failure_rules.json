@@ -1,0 +1,83 @@
+﻿[
+  {
+    "name": "环境或超时问题",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "log_contains": ["connectionerror", "timeout", "timed out", "environment unavailable", "环境", "超时"],
+    "case_types": [],
+    "attribution": "执行失败与环境不可用、网络连接或超时有关。",
+    "suggestion": "先检查测试环境、依赖服务、超时配置和部署状态，再重新执行。"
+  },
+  {
+    "name": "鉴权缺陷",
+    "root_cause": "product",
+    "confidence": 0.9,
+    "log_contains": ["autherorr", "autherror", "401", "403", "unauthorized", "forbidden"],
+    "case_types": ["negative"],
+    "attribution": "接口返回了鉴权相关错误，疑似 token、权限或登录状态处理异常。",
+    "suggestion": "核对鉴权头、token 读取、权限配置和登录态注入逻辑。"
+  },
+  {
+    "name": "数据缺陷",
+    "root_cause": "data",
+    "confidence": 0.88,
+    "log_contains": ["dataerror", "404", "not found", "missing", "invalid payload"],
+    "case_types": [],
+    "attribution": "接口找不到目标资源或测试数据不匹配，疑似数据准备或数据引用问题。",
+    "suggestion": "检查测试数据、路径参数和前置数据准备脚本。"
+  },
+  {
+    "name": "服务端异常",
+    "root_cause": "environment",
+    "confidence": 0.86,
+    "log_contains": ["servererror", "500", "502", "503", "504"],
+    "case_types": [],
+    "attribution": "服务端返回 5xx，可能是依赖服务、环境或后端异常。",
+    "suggestion": "先排查服务日志、依赖健康状态和后端异常堆栈。"
+  },
+  {
+    "name": "性能问题",
+    "root_cause": "performance",
+    "confidence": 0.85,
+    "log_contains": ["performanceerror", "duration", "exceeded"],
+    "case_types": ["performance"],
+    "attribution": "执行耗时超出预期，属于性能问题或超时问题。",
+    "suggestion": "检查接口响应时间、性能阈值和压测前置条件。"
+  },
+  {
+    "name": "产品校验缺陷",
+    "root_cause": "product",
+    "confidence": 0.91,
+    "log_contains": ["assertionerror", "validation", "invalid input"],
+    "case_types": ["negative"],
+    "attribution": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+    "suggestion": "补充或修正服务端/前端校验逻辑，然后重新执行该反向用例。"
+  },
+  {
+    "name": "产品边界缺陷",
+    "root_cause": "product",
+    "confidence": 0.88,
+    "log_contains": ["assertionerror", "boundary", "unexpectedly"],
+    "case_types": ["boundary"],
+    "attribution": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+    "suggestion": "复核需求中的边界规则，修复后补充回归用例。"
+  },
+  {
+    "name": "脚本稳定性问题",
+    "root_cause": "script",
+    "confidence": 0.87,
+    "log_contains": ["locator", "selector", "script", "element not found"],
+    "case_types": [],
+    "attribution": "自动化脚本或定位逻辑不稳定。",
+    "suggestion": "检查选择器、等待策略和自动化脚本封装。"
+  },
+  {
+    "name": "测试数据问题",
+    "root_cause": "data",
+    "confidence": 0.84,
+    "log_contains": ["test data", "fixture", "seed", "data not found"],
+    "case_types": [],
+    "attribution": "测试数据可能缺失、过期或与场景不匹配。",
+    "suggestion": "重新构造测试数据，并在执行前增加数据可用性检查。"
+  }
+]

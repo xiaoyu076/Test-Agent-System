@@ -1,0 +1,36 @@
+{
+  "case_id": "tc-31216212",
+  "module": "createOrder",
+  "case_type": "functional",
+  "status": "passed",
+  "logs": [
+    "API case tc-31216212 passed for POST /orders"
+  ],
+  "response": {
+    "request": {
+      "method": "POST",
+      "path": "/orders",
+      "payload": {
+        "case_id": "tc-31216212",
+        "module": "createOrder",
+        "title": "Verify normal flow of createOrder",
+        "amount": 100,
+        "user_token": "valid-token"
+      }
+    },
+    "status_code": 200,
+    "body": {
+      "ok": true
+    }
+  },
+  "coverage": {
+    "module": "createOrder",
+    "case_type": "functional",
+    "executor": "api_script"
+  },
+  "duration_ms": 0,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/tc-31216212.json"
+  ]
+}

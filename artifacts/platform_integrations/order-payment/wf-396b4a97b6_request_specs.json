@@ -1,0 +1,943 @@
+{
+  "project_id": "order-payment",
+  "run_id": "wf-396b4a97b6",
+  "generated_at": "2026-08-10T13:47:42.798554+00:00",
+  "requests": {
+    "jira": [
+      {
+        "connector": "jira",
+        "method": "POST",
+        "url": "https://jira.example.com/rest/api/2/issue",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "fields": {
+            "project": {
+              "key": "PAY"
+            },
+            "summary": "tc-02ab8005 / Verify invalid input handling for createOrder classified as product with confidence 0.91",
+            "description": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+            "issuetype": {
+              "name": "bug"
+            },
+            "priority": {
+              "name": "medium"
+            },
+            "labels": [
+              "test-agent",
+              "product",
+              "analysis"
+            ]
+          }
+        }
+      },
+      {
+        "connector": "jira",
+        "method": "POST",
+        "url": "https://jira.example.com/rest/api/2/issue",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "fields": {
+            "project": {
+              "key": "PAY"
+            },
+            "summary": "tc-ceb190fd / Verify boundary values for createOrder classified as product with confidence 0.88",
+            "description": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+            "issuetype": {
+              "name": "bug"
+            },
+            "priority": {
+              "name": "medium"
+            },
+            "labels": [
+              "test-agent",
+              "product",
+              "analysis"
+            ]
+          }
+        }
+      },
+      {
+        "connector": "jira",
+        "method": "POST",
+        "url": "https://jira.example.com/rest/api/2/issue",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "fields": {
+            "project": {
+              "key": "PAY"
+            },
+            "summary": "tc-3622d685 / Verify boundary values for queryPaymentStatus classified as product with confidence 0.88",
+            "description": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+            "issuetype": {
+              "name": "bug"
+            },
+            "priority": {
+              "name": "medium"
+            },
+            "labels": [
+              "test-agent",
+              "product",
+              "analysis"
+            ]
+          }
+        }
+      },
+      {
+        "connector": "jira",
+        "method": "POST",
+        "url": "https://jira.example.com/rest/api/2/issue",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "fields": {
+            "project": {
+              "key": "PAY"
+            },
+            "summary": "tc-8bb97681 / Verify invalid input handling for queryPaymentStatus classified as product with confidence 0.91",
+            "description": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+            "issuetype": {
+              "name": "bug"
+            },
+            "priority": {
+              "name": "medium"
+            },
+            "labels": [
+              "test-agent",
+              "product",
+              "analysis"
+            ]
+          }
+        }
+      },
+      {
+        "connector": "jira",
+        "method": "POST",
+        "url": "https://jira.example.com/rest/api/2/issue",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "fields": {
+            "project": {
+              "key": "PAY"
+            },
+            "summary": "tc-4513adc4 / Verify boundary values for submitPayment classified as product with confidence 0.88",
+            "description": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+            "issuetype": {
+              "name": "bug"
+            },
+            "priority": {
+              "name": "medium"
+            },
+            "labels": [
+              "test-agent",
+              "product",
+              "analysis"
+            ]
+          }
+        }
+      },
+      {
+        "connector": "jira",
+        "method": "POST",
+        "url": "https://jira.example.com/rest/api/2/issue",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "fields": {
+            "project": {
+              "key": "PAY"
+            },
+            "summary": "tc-4fc0dd7f / Verify invalid input handling for submitPayment classified as product with confidence 0.91",
+            "description": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+            "issuetype": {
+              "name": "bug"
+            },
+            "priority": {
+              "name": "medium"
+            },
+            "labels": [
+              "test-agent",
+              "product",
+              "analysis"
+            ]
+          }
+        }
+      },
+      {
+        "connector": "jira",
+        "method": "POST",
+        "url": "https://jira.example.com/rest/api/2/issue",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "fields": {
+            "project": {
+              "key": "PAY"
+            },
+            "summary": "待确认失败模式：negative / product / assertionerror validation",
+            "description": "失败分析未匹配到历史缺陷，系统自动生成待确认候选。",
+            "issuetype": {
+              "name": "bug"
+            },
+            "priority": {
+              "name": "medium"
+            },
+            "labels": [
+              "test-agent",
+              "product",
+              "candidate"
+            ]
+          }
+        }
+      },
+      {
+        "connector": "jira",
+        "method": "POST",
+        "url": "https://jira.example.com/rest/api/2/issue",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "fields": {
+            "project": {
+              "key": "PAY"
+            },
+            "summary": "待确认失败模式：boundary / product / assertionerror boundary check",
+            "description": "失败分析未匹配到历史缺陷，系统自动生成待确认候选。",
+            "issuetype": {
+              "name": "bug"
+            },
+            "priority": {
+              "name": "medium"
+            },
+            "labels": [
+              "test-agent",
+              "product",
+              "candidate"
+            ]
+          }
+        }
+      }
+    ],
+    "zentao": [
+      {
+        "connector": "zentao",
+        "method": "POST",
+        "url": "https://zentao.example.com/api.php/v1/bugs",
+        "headers": {
+          "Token": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "product": "1",
+          "title": "tc-02ab8005 / Verify invalid input handling for createOrder classified as product with confidence 0.91",
+          "steps": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+          "severity": "medium",
+          "openedBuild": "wf-396b4a97b6",
+          "keywords": [
+            "tc-02ab8005",
+            "product"
+          ]
+        }
+      },
+      {
+        "connector": "zentao",
+        "method": "POST",
+        "url": "https://zentao.example.com/api.php/v1/bugs",
+        "headers": {
+          "Token": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "product": "1",
+          "title": "tc-ceb190fd / Verify boundary values for createOrder classified as product with confidence 0.88",
+          "steps": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+          "severity": "medium",
+          "openedBuild": "wf-396b4a97b6",
+          "keywords": [
+            "tc-ceb190fd",
+            "product"
+          ]
+        }
+      },
+      {
+        "connector": "zentao",
+        "method": "POST",
+        "url": "https://zentao.example.com/api.php/v1/bugs",
+        "headers": {
+          "Token": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "product": "1",
+          "title": "tc-3622d685 / Verify boundary values for queryPaymentStatus classified as product with confidence 0.88",
+          "steps": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+          "severity": "medium",
+          "openedBuild": "wf-396b4a97b6",
+          "keywords": [
+            "tc-3622d685",
+            "product"
+          ]
+        }
+      },
+      {
+        "connector": "zentao",
+        "method": "POST",
+        "url": "https://zentao.example.com/api.php/v1/bugs",
+        "headers": {
+          "Token": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "product": "1",
+          "title": "tc-8bb97681 / Verify invalid input handling for queryPaymentStatus classified as product with confidence 0.91",
+          "steps": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+          "severity": "medium",
+          "openedBuild": "wf-396b4a97b6",
+          "keywords": [
+            "tc-8bb97681",
+            "product"
+          ]
+        }
+      },
+      {
+        "connector": "zentao",
+        "method": "POST",
+        "url": "https://zentao.example.com/api.php/v1/bugs",
+        "headers": {
+          "Token": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "product": "1",
+          "title": "tc-4513adc4 / Verify boundary values for submitPayment classified as product with confidence 0.88",
+          "steps": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+          "severity": "medium",
+          "openedBuild": "wf-396b4a97b6",
+          "keywords": [
+            "tc-4513adc4",
+            "product"
+          ]
+        }
+      },
+      {
+        "connector": "zentao",
+        "method": "POST",
+        "url": "https://zentao.example.com/api.php/v1/bugs",
+        "headers": {
+          "Token": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "product": "1",
+          "title": "tc-4fc0dd7f / Verify invalid input handling for submitPayment classified as product with confidence 0.91",
+          "steps": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+          "severity": "medium",
+          "openedBuild": "wf-396b4a97b6",
+          "keywords": [
+            "tc-4fc0dd7f",
+            "product"
+          ]
+        }
+      },
+      {
+        "connector": "zentao",
+        "method": "POST",
+        "url": "https://zentao.example.com/api.php/v1/bugs",
+        "headers": {
+          "Token": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "product": "1",
+          "title": "待确认失败模式：negative / product / assertionerror validation",
+          "steps": "失败分析未匹配到历史缺陷，系统自动生成待确认候选。",
+          "severity": "medium",
+          "openedBuild": "wf-396b4a97b6",
+          "keywords": [
+            "tc-02ab8005,tc-8bb97681,tc-4fc0dd7f",
+            "product"
+          ]
+        }
+      },
+      {
+        "connector": "zentao",
+        "method": "POST",
+        "url": "https://zentao.example.com/api.php/v1/bugs",
+        "headers": {
+          "Token": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "product": "1",
+          "title": "待确认失败模式：boundary / product / assertionerror boundary check",
+          "steps": "失败分析未匹配到历史缺陷，系统自动生成待确认候选。",
+          "severity": "medium",
+          "openedBuild": "wf-396b4a97b6",
+          "keywords": [
+            "tc-ceb190fd,tc-3622d685,tc-4513adc4",
+            "product"
+          ]
+        }
+      }
+    ],
+    "tapd": [
+      {
+        "connector": "tapd",
+        "method": "POST",
+        "url": "https://api.tapd.cn/bugs",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "workspace_id": "100000",
+          "title": "tc-02ab8005 / Verify invalid input handling for createOrder classified as product with confidence 0.91",
+          "description": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+          "priority": "medium",
+          "status": "open",
+          "custom_field": {
+            "case_id": "tc-02ab8005",
+            "run_id": "wf-396b4a97b6",
+            "root_cause": "product"
+          }
+        }
+      },
+      {
+        "connector": "tapd",
+        "method": "POST",
+        "url": "https://api.tapd.cn/bugs",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "workspace_id": "100000",
+          "title": "tc-ceb190fd / Verify boundary values for createOrder classified as product with confidence 0.88",
+          "description": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+          "priority": "medium",
+          "status": "open",
+          "custom_field": {
+            "case_id": "tc-ceb190fd",
+            "run_id": "wf-396b4a97b6",
+            "root_cause": "product"
+          }
+        }
+      },
+      {
+        "connector": "tapd",
+        "method": "POST",
+        "url": "https://api.tapd.cn/bugs",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "workspace_id": "100000",
+          "title": "tc-3622d685 / Verify boundary values for queryPaymentStatus classified as product with confidence 0.88",
+          "description": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+          "priority": "medium",
+          "status": "open",
+          "custom_field": {
+            "case_id": "tc-3622d685",
+            "run_id": "wf-396b4a97b6",
+            "root_cause": "product"
+          }
+        }
+      },
+      {
+        "connector": "tapd",
+        "method": "POST",
+        "url": "https://api.tapd.cn/bugs",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "workspace_id": "100000",
+          "title": "tc-8bb97681 / Verify invalid input handling for queryPaymentStatus classified as product with confidence 0.91",
+          "description": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+          "priority": "medium",
+          "status": "open",
+          "custom_field": {
+            "case_id": "tc-8bb97681",
+            "run_id": "wf-396b4a97b6",
+            "root_cause": "product"
+          }
+        }
+      },
+      {
+        "connector": "tapd",
+        "method": "POST",
+        "url": "https://api.tapd.cn/bugs",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "workspace_id": "100000",
+          "title": "tc-4513adc4 / Verify boundary values for submitPayment classified as product with confidence 0.88",
+          "description": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+          "priority": "medium",
+          "status": "open",
+          "custom_field": {
+            "case_id": "tc-4513adc4",
+            "run_id": "wf-396b4a97b6",
+            "root_cause": "product"
+          }
+        }
+      },
+      {
+        "connector": "tapd",
+        "method": "POST",
+        "url": "https://api.tapd.cn/bugs",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "workspace_id": "100000",
+          "title": "tc-4fc0dd7f / Verify invalid input handling for submitPayment classified as product with confidence 0.91",
+          "description": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+          "priority": "medium",
+          "status": "open",
+          "custom_field": {
+            "case_id": "tc-4fc0dd7f",
+            "run_id": "wf-396b4a97b6",
+            "root_cause": "product"
+          }
+        }
+      },
+      {
+        "connector": "tapd",
+        "method": "POST",
+        "url": "https://api.tapd.cn/bugs",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "workspace_id": "100000",
+          "title": "待确认失败模式：negative / product / assertionerror validation",
+          "description": "失败分析未匹配到历史缺陷，系统自动生成待确认候选。",
+          "priority": "medium",
+          "status": "candidate",
+          "custom_field": {
+            "case_id": "tc-02ab8005,tc-8bb97681,tc-4fc0dd7f",
+            "run_id": "wf-396b4a97b6",
+            "root_cause": "product"
+          }
+        }
+      },
+      {
+        "connector": "tapd",
+        "method": "POST",
+        "url": "https://api.tapd.cn/bugs",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "workspace_id": "100000",
+          "title": "待确认失败模式：boundary / product / assertionerror boundary check",
+          "description": "失败分析未匹配到历史缺陷，系统自动生成待确认候选。",
+          "priority": "medium",
+          "status": "candidate",
+          "custom_field": {
+            "case_id": "tc-ceb190fd,tc-3622d685,tc-4513adc4",
+            "run_id": "wf-396b4a97b6",
+            "root_cause": "product"
+          }
+        }
+      }
+    ],
+    "wecom": [
+      {
+        "connector": "wecom",
+        "method": "POST",
+        "url": "***",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "msgtype": "markdown",
+          "markdown": {
+            "content": "### 订单支付接口 测试报告\n> 运行: wf-396b4a97b6\n> 通过率: 33.33%\n> 质量评分: n/a\n> 失败: 6，阻塞: 0"
+          }
+        }
+      }
+    ],
+    "feishu": [
+      {
+        "connector": "feishu",
+        "method": "POST",
+        "url": "***",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "msg_type": "interactive",
+          "card": {
+            "header": {
+              "title": {
+                "tag": "plain_text",
+                "content": "订单支付接口 测试报告"
+              }
+            },
+            "elements": [
+              {
+                "tag": "div",
+                "text": {
+                  "tag": "lark_md",
+                  "content": "运行：wf-396b4a97b6"
+                }
+              },
+              {
+                "tag": "div",
+                "text": {
+                  "tag": "lark_md",
+                  "content": "通过率：33.33%"
+                }
+              },
+              {
+                "tag": "div",
+                "text": {
+                  "tag": "lark_md",
+                  "content": "质量评分：n/a"
+                }
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "dashboard": [
+      {
+        "connector": "dashboard",
+        "method": "POST",
+        "url": "https://dashboard.example.com/api/test-agent/runs",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "project_id": "order-payment",
+          "current_run_id": "wf-538506741d",
+          "generated_at": "2026-08-10T13:42:07.916556+00:00",
+          "run_count": 15,
+          "pass_rate_avg": 0.6222,
+          "quality_score_avg": 100.0,
+          "failure_total": 93,
+          "candidate_total": 2,
+          "trace_status_counter": {
+            "unknown": 12,
+            "passed": 3
+          },
+          "source_counter": {
+            "requirements.md": 15
+          },
+          "trend_by_run": [
+            {
+              "run_id": "wf-4f84d3bad8",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": "",
+              "total": 9,
+              "failed": 6,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-52dae3bac6",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": "passed",
+              "total": 9,
+              "failed": 0,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-538506741d",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": "passed",
+              "total": 9,
+              "failed": 0,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-63d6acfc86",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": "",
+              "total": 9,
+              "failed": 6,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-73a45b5686",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": "",
+              "total": 9,
+              "failed": 0,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-74eda4832b",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": "",
+              "total": 9,
+              "failed": 6,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-9c16e6fb94",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": "passed",
+              "total": 9,
+              "failed": 0,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-e72efa3d2c",
+              "pass_rate": 1.0,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": "",
+              "total": 9,
+              "failed": 0,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-f4bcbf99be",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": "",
+              "total": 9,
+              "failed": 6,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-ff4cfe7be2",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": "",
+              "total": 9,
+              "failed": 0,
+              "blocked": 0
+            }
+          ],
+          "timeline": [
+            {
+              "run_id": "wf-2d2df0f708",
+              "source_name": "requirements.md",
+              "pass_rate": 1.0,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-2db53d2c95",
+              "source_name": "requirements.md",
+              "pass_rate": 0.0,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-32bf1f4505",
+              "source_name": "requirements.md",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-396b4a97b6",
+              "source_name": "requirements.md",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 2,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-423f0ce778",
+              "source_name": "requirements.md",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-4f84d3bad8",
+              "source_name": "requirements.md",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-52dae3bac6",
+              "source_name": "requirements.md",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": "passed"
+            },
+            {
+              "run_id": "wf-63d6acfc86",
+              "source_name": "requirements.md",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-73a45b5686",
+              "source_name": "requirements.md",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-74eda4832b",
+              "source_name": "requirements.md",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-9c16e6fb94",
+              "source_name": "requirements.md",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": "passed"
+            },
+            {
+              "run_id": "wf-e72efa3d2c",
+              "source_name": "requirements.md",
+              "pass_rate": 1.0,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-f4bcbf99be",
+              "source_name": "requirements.md",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-ff4cfe7be2",
+              "source_name": "requirements.md",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-538506741d",
+              "source_name": "requirements.md",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": "passed"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "email": [
+    {
+      "connector": "email",
+      "protocol": "smtp",
+      "smtp_host": "smtp.example.com",
+      "smtp_port": 465,
+      "username": "${SMTP_USER}",
+      "password": "***",
+      "from": "qa@example.com",
+      "to": [
+        "dev-team@example.com",
+        "qa-team@example.com"
+      ],
+      "subject": "订单支付接口 测试报告",
+      "body": "运行: wf-396b4a97b6\n通过率: 33.33%\n质量评分: n/a\n报告: artifacts\\wf-396b4a97b6\\report.md\n"
+    }
+  ],
+  "curl": {
+    "jira": [
+      "curl -X POST -H 'Authorization: ${JIRA_TOKEN}' -H 'Content-Type: application/json' -d '{\"fields\": {\"project\": {\"key\": \"PAY\"}, \"summary\": \"tc-02ab8005 / Verify invalid input handling for createOrder classified as product with confidence 0.91\", \"description\": \"系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。\", \"issuetype\": {\"name\": \"bug\"}, \"priority\": {\"name\": \"medium\"}, \"labels\": [\"test-agent\", \"product\", \"analysis\"]}}' https://jira.example.com/rest/api/2/issue",
+      "curl -X POST -H 'Authorization: ${JIRA_TOKEN}' -H 'Content-Type: application/json' -d '{\"fields\": {\"project\": {\"key\": \"PAY\"}, \"summary\": \"tc-ceb190fd / Verify boundary values for createOrder classified as product with confidence 0.88\", \"description\": \"边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。\", \"issuetype\": {\"name\": \"bug\"}, \"priority\": {\"name\": \"medium\"}, \"labels\": [\"test-agent\", \"product\", \"analysis\"]}}' https://jira.example.com/rest/api/2/issue",
+      "curl -X POST -H 'Authorization: ${JIRA_TOKEN}' -H 'Content-Type: application/json' -d '{\"fields\": {\"project\": {\"key\": \"PAY\"}, \"summary\": \"tc-3622d685 / Verify boundary values for queryPaymentStatus classified as product with confidence 0.88\", \"description\": \"边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。\", \"issuetype\": {\"name\": \"bug\"}, \"priority\": {\"name\": \"medium\"}, \"labels\": [\"test-agent\", \"product\", \"analysis\"]}}' https://jira.example.com/rest/api/2/issue",
+      "curl -X POST -H 'Authorization: ${JIRA_TOKEN}' -H 'Content-Type: application/json' -d '{\"fields\": {\"project\": {\"key\": \"PAY\"}, \"summary\": \"tc-8bb97681 / Verify invalid input handling for queryPaymentStatus classified as product with confidence 0.91\", \"description\": \"系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。\", \"issuetype\": {\"name\": \"bug\"}, \"priority\": {\"name\": \"medium\"}, \"labels\": [\"test-agent\", \"product\", \"analysis\"]}}' https://jira.example.com/rest/api/2/issue",
+      "curl -X POST -H 'Authorization: ${JIRA_TOKEN}' -H 'Content-Type: application/json' -d '{\"fields\": {\"project\": {\"key\": \"PAY\"}, \"summary\": \"tc-4513adc4 / Verify boundary values for submitPayment classified as product with confidence 0.88\", \"description\": \"边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。\", \"issuetype\": {\"name\": \"bug\"}, \"priority\": {\"name\": \"medium\"}, \"labels\": [\"test-agent\", \"product\", \"analysis\"]}}' https://jira.example.com/rest/api/2/issue",
+      "curl -X POST -H 'Authorization: ${JIRA_TOKEN}' -H 'Content-Type: application/json' -d '{\"fields\": {\"project\": {\"key\": \"PAY\"}, \"summary\": \"tc-4fc0dd7f / Verify invalid input handling for submitPayment classified as product with confidence 0.91\", \"description\": \"系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。\", \"issuetype\": {\"name\": \"bug\"}, \"priority\": {\"name\": \"medium\"}, \"labels\": [\"test-agent\", \"product\", \"analysis\"]}}' https://jira.example.com/rest/api/2/issue",
+      "curl -X POST -H 'Authorization: ${JIRA_TOKEN}' -H 'Content-Type: application/json' -d '{\"fields\": {\"project\": {\"key\": \"PAY\"}, \"summary\": \"待确认失败模式：negative / product / assertionerror validation\", \"description\": \"失败分析未匹配到历史缺陷，系统自动生成待确认候选。\", \"issuetype\": {\"name\": \"bug\"}, \"priority\": {\"name\": \"medium\"}, \"labels\": [\"test-agent\", \"product\", \"candidate\"]}}' https://jira.example.com/rest/api/2/issue",
+      "curl -X POST -H 'Authorization: ${JIRA_TOKEN}' -H 'Content-Type: application/json' -d '{\"fields\": {\"project\": {\"key\": \"PAY\"}, \"summary\": \"待确认失败模式：boundary / product / assertionerror boundary check\", \"description\": \"失败分析未匹配到历史缺陷，系统自动生成待确认候选。\", \"issuetype\": {\"name\": \"bug\"}, \"priority\": {\"name\": \"medium\"}, \"labels\": [\"test-agent\", \"product\", \"candidate\"]}}' https://jira.example.com/rest/api/2/issue"
+    ],
+    "zentao": [
+      "curl -X POST -H 'Token: ${ZENTAO_TOKEN}' -H 'Content-Type: application/json' -d '{\"product\": \"1\", \"title\": \"tc-02ab8005 / Verify invalid input handling for createOrder classified as product with confidence 0.91\", \"steps\": \"系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。\", \"severity\": \"medium\", \"openedBuild\": \"wf-396b4a97b6\", \"keywords\": [\"tc-02ab8005\", \"product\"]}' https://zentao.example.com/api.php/v1/bugs",
+      "curl -X POST -H 'Token: ${ZENTAO_TOKEN}' -H 'Content-Type: application/json' -d '{\"product\": \"1\", \"title\": \"tc-ceb190fd / Verify boundary values for createOrder classified as product with confidence 0.88\", \"steps\": \"边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。\", \"severity\": \"medium\", \"openedBuild\": \"wf-396b4a97b6\", \"keywords\": [\"tc-ceb190fd\", \"product\"]}' https://zentao.example.com/api.php/v1/bugs",
+      "curl -X POST -H 'Token: ${ZENTAO_TOKEN}' -H 'Content-Type: application/json' -d '{\"product\": \"1\", \"title\": \"tc-3622d685 / Verify boundary values for queryPaymentStatus classified as product with confidence 0.88\", \"steps\": \"边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。\", \"severity\": \"medium\", \"openedBuild\": \"wf-396b4a97b6\", \"keywords\": [\"tc-3622d685\", \"product\"]}' https://zentao.example.com/api.php/v1/bugs",
+      "curl -X POST -H 'Token: ${ZENTAO_TOKEN}' -H 'Content-Type: application/json' -d '{\"product\": \"1\", \"title\": \"tc-8bb97681 / Verify invalid input handling for queryPaymentStatus classified as product with confidence 0.91\", \"steps\": \"系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。\", \"severity\": \"medium\", \"openedBuild\": \"wf-396b4a97b6\", \"keywords\": [\"tc-8bb97681\", \"product\"]}' https://zentao.example.com/api.php/v1/bugs",
+      "curl -X POST -H 'Token: ${ZENTAO_TOKEN}' -H 'Content-Type: application/json' -d '{\"product\": \"1\", \"title\": \"tc-4513adc4 / Verify boundary values for submitPayment classified as product with confidence 0.88\", \"steps\": \"边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。\", \"severity\": \"medium\", \"openedBuild\": \"wf-396b4a97b6\", \"keywords\": [\"tc-4513adc4\", \"product\"]}' https://zentao.example.com/api.php/v1/bugs",
+      "curl -X POST -H 'Token: ${ZENTAO_TOKEN}' -H 'Content-Type: application/json' -d '{\"product\": \"1\", \"title\": \"tc-4fc0dd7f / Verify invalid input handling for submitPayment classified as product with confidence 0.91\", \"steps\": \"系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。\", \"severity\": \"medium\", \"openedBuild\": \"wf-396b4a97b6\", \"keywords\": [\"tc-4fc0dd7f\", \"product\"]}' https://zentao.example.com/api.php/v1/bugs",
+      "curl -X POST -H 'Token: ${ZENTAO_TOKEN}' -H 'Content-Type: application/json' -d '{\"product\": \"1\", \"title\": \"待确认失败模式：negative / product / assertionerror validation\", \"steps\": \"失败分析未匹配到历史缺陷，系统自动生成待确认候选。\", \"severity\": \"medium\", \"openedBuild\": \"wf-396b4a97b6\", \"keywords\": [\"tc-02ab8005,tc-8bb97681,tc-4fc0dd7f\", \"product\"]}' https://zentao.example.com/api.php/v1/bugs",
+      "curl -X POST -H 'Token: ${ZENTAO_TOKEN}' -H 'Content-Type: application/json' -d '{\"product\": \"1\", \"title\": \"待确认失败模式：boundary / product / assertionerror boundary check\", \"steps\": \"失败分析未匹配到历史缺陷，系统自动生成待确认候选。\", \"severity\": \"medium\", \"openedBuild\": \"wf-396b4a97b6\", \"keywords\": [\"tc-ceb190fd,tc-3622d685,tc-4513adc4\", \"product\"]}' https://zentao.example.com/api.php/v1/bugs"
+    ],
+    "tapd": [
+      "curl -X POST -H 'Authorization: ${TAPD_TOKEN}' -H 'Content-Type: application/json' -d '{\"workspace_id\": \"100000\", \"title\": \"tc-02ab8005 / Verify invalid input handling for createOrder classified as product with confidence 0.91\", \"description\": \"系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。\", \"priority\": \"medium\", \"status\": \"open\", \"custom_field\": {\"case_id\": \"tc-02ab8005\", \"run_id\": \"wf-396b4a97b6\", \"root_cause\": \"product\"}}' https://api.tapd.cn/bugs",
+      "curl -X POST -H 'Authorization: ${TAPD_TOKEN}' -H 'Content-Type: application/json' -d '{\"workspace_id\": \"100000\", \"title\": \"tc-ceb190fd / Verify boundary values for createOrder classified as product with confidence 0.88\", \"description\": \"边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。\", \"priority\": \"medium\", \"status\": \"open\", \"custom_field\": {\"case_id\": \"tc-ceb190fd\", \"run_id\": \"wf-396b4a97b6\", \"root_cause\": \"product\"}}' https://api.tapd.cn/bugs",
+      "curl -X POST -H 'Authorization: ${TAPD_TOKEN}' -H 'Content-Type: application/json' -d '{\"workspace_id\": \"100000\", \"title\": \"tc-3622d685 / Verify boundary values for queryPaymentStatus classified as product with confidence 0.88\", \"description\": \"边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。\", \"priority\": \"medium\", \"status\": \"open\", \"custom_field\": {\"case_id\": \"tc-3622d685\", \"run_id\": \"wf-396b4a97b6\", \"root_cause\": \"product\"}}' https://api.tapd.cn/bugs",
+      "curl -X POST -H 'Authorization: ${TAPD_TOKEN}' -H 'Content-Type: application/json' -d '{\"workspace_id\": \"100000\", \"title\": \"tc-8bb97681 / Verify invalid input handling for queryPaymentStatus classified as product with confidence 0.91\", \"description\": \"系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。\", \"priority\": \"medium\", \"status\": \"open\", \"custom_field\": {\"case_id\": \"tc-8bb97681\", \"run_id\": \"wf-396b4a97b6\", \"root_cause\": \"product\"}}' https://api.tapd.cn/bugs",
+      "curl -X POST -H 'Authorization: ${TAPD_TOKEN}' -H 'Content-Type: application/json' -d '{\"workspace_id\": \"100000\", \"title\": \"tc-4513adc4 / Verify boundary values for submitPayment classified as product with confidence 0.88\", \"description\": \"边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。\", \"priority\": \"medium\", \"status\": \"open\", \"custom_field\": {\"case_id\": \"tc-4513adc4\", \"run_id\": \"wf-396b4a97b6\", \"root_cause\": \"product\"}}' https://api.tapd.cn/bugs",
+      "curl -X POST -H 'Authorization: ${TAPD_TOKEN}' -H 'Content-Type: application/json' -d '{\"workspace_id\": \"100000\", \"title\": \"tc-4fc0dd7f / Verify invalid input handling for submitPayment classified as product with confidence 0.91\", \"description\": \"系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。\", \"priority\": \"medium\", \"status\": \"open\", \"custom_field\": {\"case_id\": \"tc-4fc0dd7f\", \"run_id\": \"wf-396b4a97b6\", \"root_cause\": \"product\"}}' https://api.tapd.cn/bugs",
+      "curl -X POST -H 'Authorization: ${TAPD_TOKEN}' -H 'Content-Type: application/json' -d '{\"workspace_id\": \"100000\", \"title\": \"待确认失败模式：negative / product / assertionerror validation\", \"description\": \"失败分析未匹配到历史缺陷，系统自动生成待确认候选。\", \"priority\": \"medium\", \"status\": \"candidate\", \"custom_field\": {\"case_id\": \"tc-02ab8005,tc-8bb97681,tc-4fc0dd7f\", \"run_id\": \"wf-396b4a97b6\", \"root_cause\": \"product\"}}' https://api.tapd.cn/bugs",
+      "curl -X POST -H 'Authorization: ${TAPD_TOKEN}' -H 'Content-Type: application/json' -d '{\"workspace_id\": \"100000\", \"title\": \"待确认失败模式：boundary / product / assertionerror boundary check\", \"description\": \"失败分析未匹配到历史缺陷，系统自动生成待确认候选。\", \"priority\": \"medium\", \"status\": \"candidate\", \"custom_field\": {\"case_id\": \"tc-ceb190fd,tc-3622d685,tc-4513adc4\", \"run_id\": \"wf-396b4a97b6\", \"root_cause\": \"product\"}}' https://api.tapd.cn/bugs"
+    ],
+    "wecom": [
+      "curl -X POST -H 'Content-Type: application/json' -d '{\"msgtype\": \"markdown\", \"markdown\": {\"content\": \"### 订单支付接口 测试报告\\n> 运行: wf-396b4a97b6\\n> 通过率: 33.33%\\n> 质量评分: n/a\\n> 失败: 6，阻塞: 0\"}}' ${WECOM_WEBHOOK}"
+    ],
+    "feishu": [
+      "curl -X POST -H 'Content-Type: application/json' -d '{\"msg_type\": \"interactive\", \"card\": {\"header\": {\"title\": {\"tag\": \"plain_text\", \"content\": \"订单支付接口 测试报告\"}}, \"elements\": [{\"tag\": \"div\", \"text\": {\"tag\": \"lark_md\", \"content\": \"运行：wf-396b4a97b6\"}}, {\"tag\": \"div\", \"text\": {\"tag\": \"lark_md\", \"content\": \"通过率：33.33%\"}}, {\"tag\": \"div\", \"text\": {\"tag\": \"lark_md\", \"content\": \"质量评分：n/a\"}}]}}' ${FEISHU_WEBHOOK}"
+    ],
+    "dashboard": [
+      "curl -X POST -H 'Authorization: ${DASHBOARD_TOKEN}' -H 'Content-Type: application/json' -d '{\"project_id\": \"order-payment\", \"current_run_id\": \"wf-538506741d\", \"generated_at\": \"2026-08-10T13:42:07.916556+00:00\", \"run_count\": 15, \"pass_rate_avg\": 0.6222, \"quality_score_avg\": 100.0, \"failure_total\": 93, \"candidate_total\": 2, \"trace_status_counter\": {\"unknown\": 12, \"passed\": 3}, \"source_counter\": {\"requirements.md\": 15}, \"trend_by_run\": [{\"run_id\": \"wf-4f84d3bad8\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\", \"total\": 9, \"failed\": 6, \"blocked\": 0}, {\"run_id\": \"wf-52dae3bac6\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"passed\", \"total\": 9, \"failed\": 0, \"blocked\": 0}, {\"run_id\": \"wf-538506741d\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"passed\", \"total\": 9, \"failed\": 0, \"blocked\": 0}, {\"run_id\": \"wf-63d6acfc86\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\", \"total\": 9, \"failed\": 6, \"blocked\": 0}, {\"run_id\": \"wf-73a45b5686\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"\", \"total\": 9, \"failed\": 0, \"blocked\": 0}, {\"run_id\": \"wf-74eda4832b\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\", \"total\": 9, \"failed\": 6, \"blocked\": 0}, {\"run_id\": \"wf-9c16e6fb94\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"passed\", \"total\": 9, \"failed\": 0, \"blocked\": 0}, {\"run_id\": \"wf-e72efa3d2c\", \"pass_rate\": 1.0, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\", \"total\": 9, \"failed\": 0, \"blocked\": 0}, {\"run_id\": \"wf-f4bcbf99be\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\", \"total\": 9, \"failed\": 6, \"blocked\": 0}, {\"run_id\": \"wf-ff4cfe7be2\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"\", \"total\": 9, \"failed\": 0, \"blocked\": 0}], \"timeline\": [{\"run_id\": \"wf-2d2df0f708\", \"source_name\": \"requirements.md\", \"pass_rate\": 1.0, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-2db53d2c95\", \"source_name\": \"requirements.md\", \"pass_rate\": 0.0, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-32bf1f4505\", \"source_name\": \"requirements.md\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-396b4a97b6\", \"source_name\": \"requirements.md\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 2, \"trace_status\": \"\"}, {\"run_id\": \"wf-423f0ce778\", \"source_name\": \"requirements.md\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-4f84d3bad8\", \"source_name\": \"requirements.md\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-52dae3bac6\", \"source_name\": \"requirements.md\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"passed\"}, {\"run_id\": \"wf-63d6acfc86\", \"source_name\": \"requirements.md\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-73a45b5686\", \"source_name\": \"requirements.md\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-74eda4832b\", \"source_name\": \"requirements.md\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-9c16e6fb94\", \"source_name\": \"requirements.md\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"passed\"}, {\"run_id\": \"wf-e72efa3d2c\", \"source_name\": \"requirements.md\", \"pass_rate\": 1.0, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-f4bcbf99be\", \"source_name\": \"requirements.md\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-ff4cfe7be2\", \"source_name\": \"requirements.md\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-538506741d\", \"source_name\": \"requirements.md\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"passed\"}]}' https://dashboard.example.com/api/test-agent/runs"
+    ]
+  }
+}

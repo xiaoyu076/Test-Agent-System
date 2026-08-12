@@ -1,0 +1,44 @@
+{
+  "case_id": "tc-ecad7eaf",
+  "module": "submitPayment",
+  "case_type": "negative",
+  "status": "passed",
+  "logs": [
+    "API case tc-ecad7eaf passed with status 400"
+  ],
+  "response": {
+    "request": {
+      "method": "POST",
+      "path": "/payments",
+      "payload": {
+        "amount": 100,
+        "user_token": "",
+        "payment_channel": "mock-pay",
+        "case_id": "tc-ecad7eaf",
+        "module": "submitPayment",
+        "title": "Verify invalid input handling for submitPayment"
+      }
+    },
+    "status_code": 400,
+    "body": {
+      "ok": false,
+      "error": "negative input rejected"
+    },
+    "assertions": {
+      "expected_status_range": [
+        400,
+        499
+      ]
+    }
+  },
+  "coverage": {
+    "module": "submitPayment",
+    "case_type": "negative",
+    "executor": "api_script"
+  },
+  "duration_ms": 1,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/tc-ecad7eaf.json"
+  ]
+}

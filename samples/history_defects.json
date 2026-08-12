@@ -1,0 +1,26 @@
+﻿[
+  {
+    "defect_id": "BUG-PAY-001",
+    "title": "支付接口未拒绝空 token 请求",
+    "modules": ["submitPayment", "createOrder"],
+    "case_types": ["negative"],
+    "root_cause": "product",
+    "log_keywords": ["assertionerror", "validation", "invalid input", "token"],
+    "status": "closed",
+    "owner": "支付服务负责人",
+    "resolution": "补充 token 非空校验和统一错误码。",
+    "regression_advice": "优先回归未登录支付、空 token、过期 token 三类场景。"
+  },
+  {
+    "defect_id": "BUG-PAY-002",
+    "title": "金额边界值 0 被支付接口错误接受",
+    "modules": ["submitPayment", "createOrder"],
+    "case_types": ["boundary"],
+    "root_cause": "product",
+    "log_keywords": ["assertionerror", "boundary", "amount", "boundary check"],
+    "status": "closed",
+    "owner": "订单支付负责人",
+    "resolution": "金额校验调整为 amount > 0。",
+    "regression_advice": "回归金额为 0、负数、最大金额和精度边界。"
+  }
+]

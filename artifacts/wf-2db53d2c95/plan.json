@@ -1,0 +1,55 @@
+{
+  "plan_id": "plan-1294f61a",
+  "title": "Test plan for 订单支付接口需求",
+  "scope": [
+    "订单支付接口需求",
+    "功能",
+    "用户登录后可以发起支付",
+    "支持订单创建、金额校验、状态流转",
+    "支持支付成功、支付失败、超时重试",
+    "规范",
+    "金额必须大于 0",
+    "未登录用户不能支付",
+    "支付接口应当返回清晰的错误信息",
+    "风险",
+    "支付超时",
+    "权限异常",
+    "边界金额输入",
+    "接口说明",
+    "createOrder",
+    "submitPayment",
+    "queryPaymentStatus"
+  ],
+  "strategy": [
+    "smoke",
+    "functional",
+    "regression",
+    "security",
+    "boundary",
+    "negative"
+  ],
+  "risk_items": [
+    "auth",
+    "payment",
+    "order",
+    "environment",
+    "negative",
+    "boundary"
+  ],
+  "priority_rules": [
+    "P0 for auth/payment/order core flows",
+    "Raise auth and permission scenarios to P0",
+    "Promote value and state boundary cases to P1",
+    "Add validation and exception scenarios"
+  ],
+  "entry_criteria": [
+    "requirements are readable",
+    "test environment is available",
+    "core references are confirmed"
+  ],
+  "exit_criteria": [
+    "critical cases are executed",
+    "blockers are analyzed",
+    "report is generated"
+  ]
+}

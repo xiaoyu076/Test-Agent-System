@@ -1,0 +1,44 @@
+{
+  "case_id": "tc-77c7e7d0",
+  "module": "queryPaymentStatus",
+  "case_type": "boundary",
+  "status": "passed",
+  "logs": [
+    "API case tc-77c7e7d0 passed with status 400"
+  ],
+  "response": {
+    "request": {
+      "method": "GET",
+      "path": "/payments/status",
+      "payload": {
+        "amount": 0,
+        "user_token": "valid-token",
+        "payment_id": "PAY-001",
+        "case_id": "tc-77c7e7d0",
+        "module": "queryPaymentStatus",
+        "title": "Verify boundary values for queryPaymentStatus"
+      }
+    },
+    "status_code": 400,
+    "body": {
+      "ok": false,
+      "error": "boundary input rejected"
+    },
+    "assertions": {
+      "expected_status_range": [
+        400,
+        499
+      ]
+    }
+  },
+  "coverage": {
+    "module": "queryPaymentStatus",
+    "case_type": "boundary",
+    "executor": "api_script"
+  },
+  "duration_ms": 1,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/wf-ff4cfe7be2/tc-77c7e7d0.json"
+  ]
+}

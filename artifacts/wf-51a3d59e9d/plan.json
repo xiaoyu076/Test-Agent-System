@@ -1,0 +1,24 @@
+{
+  "plan_id": "plan-f15a1d7c",
+  "title": "LLM plan",
+  "scope": [
+    "??"
+  ],
+  "strategy": [
+    "functional",
+    "negative",
+    "boundary"
+  ],
+  "risk_items": [
+    "???????"
+  ],
+  "priority_rules": [
+    "???? P0"
+  ],
+  "entry_criteria": [
+    "??????"
+  ],
+  "exit_criteria": [
+    "????????"
+  ]
+}

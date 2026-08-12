@@ -1,0 +1,988 @@
+[
+  {
+    "case_id": "tc-0253493d",
+    "module": "订单支付接口需求",
+    "title": "Verify normal flow of 订单支付接口需求",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "订单支付接口需求 is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open 订单支付接口需求",
+      "Complete the main action for 订单支付接口需求"
+    ],
+    "test_data": [
+      "订单支付接口需求 valid data"
+    ],
+    "expected_result": "订单支付接口需求 succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-c0fb39de",
+    "module": "订单支付接口需求",
+    "title": "Verify invalid input handling for 订单支付接口需求",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "订单支付接口需求 is reachable"
+    ],
+    "steps": [
+      "Send invalid input to 订单支付接口需求",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "订单支付接口需求 invalid data"
+    ],
+    "expected_result": "订单支付接口需求 rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-33d4d6aa",
+    "module": "订单支付接口需求",
+    "title": "Verify boundary values for 订单支付接口需求",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "订单支付接口需求 is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to 订单支付接口需求",
+      "Check system response"
+    ],
+    "test_data": [
+      "订单支付接口需求 boundary data"
+    ],
+    "expected_result": "订单支付接口需求 handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-1deb03a6",
+    "module": "功能",
+    "title": "Verify normal flow of 功能",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "功能 is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open 功能",
+      "Complete the main action for 功能"
+    ],
+    "test_data": [
+      "功能 valid data"
+    ],
+    "expected_result": "功能 succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-6b9dc2b1",
+    "module": "功能",
+    "title": "Verify invalid input handling for 功能",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "功能 is reachable"
+    ],
+    "steps": [
+      "Send invalid input to 功能",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "功能 invalid data"
+    ],
+    "expected_result": "功能 rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-684a367d",
+    "module": "功能",
+    "title": "Verify boundary values for 功能",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "功能 is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to 功能",
+      "Check system response"
+    ],
+    "test_data": [
+      "功能 boundary data"
+    ],
+    "expected_result": "功能 handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-59852fc1",
+    "module": "用户登录后可以发起支付",
+    "title": "Verify normal flow of 用户登录后可以发起支付",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "用户登录后可以发起支付 is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open 用户登录后可以发起支付",
+      "Complete the main action for 用户登录后可以发起支付"
+    ],
+    "test_data": [
+      "用户登录后可以发起支付 valid data"
+    ],
+    "expected_result": "用户登录后可以发起支付 succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-c007ed01",
+    "module": "用户登录后可以发起支付",
+    "title": "Verify invalid input handling for 用户登录后可以发起支付",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "用户登录后可以发起支付 is reachable"
+    ],
+    "steps": [
+      "Send invalid input to 用户登录后可以发起支付",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "用户登录后可以发起支付 invalid data"
+    ],
+    "expected_result": "用户登录后可以发起支付 rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-cd4a77ee",
+    "module": "用户登录后可以发起支付",
+    "title": "Verify boundary values for 用户登录后可以发起支付",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "用户登录后可以发起支付 is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to 用户登录后可以发起支付",
+      "Check system response"
+    ],
+    "test_data": [
+      "用户登录后可以发起支付 boundary data"
+    ],
+    "expected_result": "用户登录后可以发起支付 handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-f37b9069",
+    "module": "支持订单创建、金额校验、状态流转",
+    "title": "Verify normal flow of 支持订单创建、金额校验、状态流转",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "支持订单创建、金额校验、状态流转 is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open 支持订单创建、金额校验、状态流转",
+      "Complete the main action for 支持订单创建、金额校验、状态流转"
+    ],
+    "test_data": [
+      "支持订单创建、金额校验、状态流转 valid data"
+    ],
+    "expected_result": "支持订单创建、金额校验、状态流转 succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-7720c689",
+    "module": "支持订单创建、金额校验、状态流转",
+    "title": "Verify invalid input handling for 支持订单创建、金额校验、状态流转",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "支持订单创建、金额校验、状态流转 is reachable"
+    ],
+    "steps": [
+      "Send invalid input to 支持订单创建、金额校验、状态流转",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "支持订单创建、金额校验、状态流转 invalid data"
+    ],
+    "expected_result": "支持订单创建、金额校验、状态流转 rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-0e004ffb",
+    "module": "支持订单创建、金额校验、状态流转",
+    "title": "Verify boundary values for 支持订单创建、金额校验、状态流转",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "支持订单创建、金额校验、状态流转 is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to 支持订单创建、金额校验、状态流转",
+      "Check system response"
+    ],
+    "test_data": [
+      "支持订单创建、金额校验、状态流转 boundary data"
+    ],
+    "expected_result": "支持订单创建、金额校验、状态流转 handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-e2bcbd0f",
+    "module": "支持支付成功、支付失败、超时重试",
+    "title": "Verify normal flow of 支持支付成功、支付失败、超时重试",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "支持支付成功、支付失败、超时重试 is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open 支持支付成功、支付失败、超时重试",
+      "Complete the main action for 支持支付成功、支付失败、超时重试"
+    ],
+    "test_data": [
+      "支持支付成功、支付失败、超时重试 valid data"
+    ],
+    "expected_result": "支持支付成功、支付失败、超时重试 succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-122fca1e",
+    "module": "支持支付成功、支付失败、超时重试",
+    "title": "Verify invalid input handling for 支持支付成功、支付失败、超时重试",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "支持支付成功、支付失败、超时重试 is reachable"
+    ],
+    "steps": [
+      "Send invalid input to 支持支付成功、支付失败、超时重试",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "支持支付成功、支付失败、超时重试 invalid data"
+    ],
+    "expected_result": "支持支付成功、支付失败、超时重试 rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-c4f8e6b9",
+    "module": "支持支付成功、支付失败、超时重试",
+    "title": "Verify boundary values for 支持支付成功、支付失败、超时重试",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "支持支付成功、支付失败、超时重试 is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to 支持支付成功、支付失败、超时重试",
+      "Check system response"
+    ],
+    "test_data": [
+      "支持支付成功、支付失败、超时重试 boundary data"
+    ],
+    "expected_result": "支持支付成功、支付失败、超时重试 handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-f0f6908c",
+    "module": "规范",
+    "title": "Verify normal flow of 规范",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "规范 is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open 规范",
+      "Complete the main action for 规范"
+    ],
+    "test_data": [
+      "规范 valid data"
+    ],
+    "expected_result": "规范 succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-5dad01d6",
+    "module": "规范",
+    "title": "Verify invalid input handling for 规范",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "规范 is reachable"
+    ],
+    "steps": [
+      "Send invalid input to 规范",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "规范 invalid data"
+    ],
+    "expected_result": "规范 rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-ba03e89d",
+    "module": "规范",
+    "title": "Verify boundary values for 规范",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "规范 is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to 规范",
+      "Check system response"
+    ],
+    "test_data": [
+      "规范 boundary data"
+    ],
+    "expected_result": "规范 handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-91eff3d6",
+    "module": "金额必须大于 0",
+    "title": "Verify normal flow of 金额必须大于 0",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "金额必须大于 0 is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open 金额必须大于 0",
+      "Complete the main action for 金额必须大于 0"
+    ],
+    "test_data": [
+      "金额必须大于 0 valid data"
+    ],
+    "expected_result": "金额必须大于 0 succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-43d16ac1",
+    "module": "金额必须大于 0",
+    "title": "Verify invalid input handling for 金额必须大于 0",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "金额必须大于 0 is reachable"
+    ],
+    "steps": [
+      "Send invalid input to 金额必须大于 0",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "金额必须大于 0 invalid data"
+    ],
+    "expected_result": "金额必须大于 0 rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-03d1b799",
+    "module": "金额必须大于 0",
+    "title": "Verify boundary values for 金额必须大于 0",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "金额必须大于 0 is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to 金额必须大于 0",
+      "Check system response"
+    ],
+    "test_data": [
+      "金额必须大于 0 boundary data"
+    ],
+    "expected_result": "金额必须大于 0 handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-42e9b6a1",
+    "module": "未登录用户不能支付",
+    "title": "Verify normal flow of 未登录用户不能支付",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "未登录用户不能支付 is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open 未登录用户不能支付",
+      "Complete the main action for 未登录用户不能支付"
+    ],
+    "test_data": [
+      "未登录用户不能支付 valid data"
+    ],
+    "expected_result": "未登录用户不能支付 succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-5f0c3846",
+    "module": "未登录用户不能支付",
+    "title": "Verify invalid input handling for 未登录用户不能支付",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "未登录用户不能支付 is reachable"
+    ],
+    "steps": [
+      "Send invalid input to 未登录用户不能支付",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "未登录用户不能支付 invalid data"
+    ],
+    "expected_result": "未登录用户不能支付 rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-d54c33ec",
+    "module": "未登录用户不能支付",
+    "title": "Verify boundary values for 未登录用户不能支付",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "未登录用户不能支付 is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to 未登录用户不能支付",
+      "Check system response"
+    ],
+    "test_data": [
+      "未登录用户不能支付 boundary data"
+    ],
+    "expected_result": "未登录用户不能支付 handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-32871cf4",
+    "module": "支付接口应当返回清晰的错误信息",
+    "title": "Verify normal flow of 支付接口应当返回清晰的错误信息",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "支付接口应当返回清晰的错误信息 is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open 支付接口应当返回清晰的错误信息",
+      "Complete the main action for 支付接口应当返回清晰的错误信息"
+    ],
+    "test_data": [
+      "支付接口应当返回清晰的错误信息 valid data"
+    ],
+    "expected_result": "支付接口应当返回清晰的错误信息 succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-ca6c7e86",
+    "module": "支付接口应当返回清晰的错误信息",
+    "title": "Verify invalid input handling for 支付接口应当返回清晰的错误信息",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "支付接口应当返回清晰的错误信息 is reachable"
+    ],
+    "steps": [
+      "Send invalid input to 支付接口应当返回清晰的错误信息",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "支付接口应当返回清晰的错误信息 invalid data"
+    ],
+    "expected_result": "支付接口应当返回清晰的错误信息 rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-3ed82b26",
+    "module": "支付接口应当返回清晰的错误信息",
+    "title": "Verify boundary values for 支付接口应当返回清晰的错误信息",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "支付接口应当返回清晰的错误信息 is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to 支付接口应当返回清晰的错误信息",
+      "Check system response"
+    ],
+    "test_data": [
+      "支付接口应当返回清晰的错误信息 boundary data"
+    ],
+    "expected_result": "支付接口应当返回清晰的错误信息 handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-fc449fc6",
+    "module": "风险",
+    "title": "Verify normal flow of 风险",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "风险 is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open 风险",
+      "Complete the main action for 风险"
+    ],
+    "test_data": [
+      "风险 valid data"
+    ],
+    "expected_result": "风险 succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-514b51c3",
+    "module": "风险",
+    "title": "Verify invalid input handling for 风险",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "风险 is reachable"
+    ],
+    "steps": [
+      "Send invalid input to 风险",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "风险 invalid data"
+    ],
+    "expected_result": "风险 rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-7c150095",
+    "module": "风险",
+    "title": "Verify boundary values for 风险",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "风险 is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to 风险",
+      "Check system response"
+    ],
+    "test_data": [
+      "风险 boundary data"
+    ],
+    "expected_result": "风险 handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-1ae1e40d",
+    "module": "支付超时",
+    "title": "Verify normal flow of 支付超时",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "支付超时 is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open 支付超时",
+      "Complete the main action for 支付超时"
+    ],
+    "test_data": [
+      "支付超时 valid data"
+    ],
+    "expected_result": "支付超时 succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-a838d5c4",
+    "module": "支付超时",
+    "title": "Verify invalid input handling for 支付超时",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "支付超时 is reachable"
+    ],
+    "steps": [
+      "Send invalid input to 支付超时",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "支付超时 invalid data"
+    ],
+    "expected_result": "支付超时 rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-9d63c08e",
+    "module": "支付超时",
+    "title": "Verify boundary values for 支付超时",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "支付超时 is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to 支付超时",
+      "Check system response"
+    ],
+    "test_data": [
+      "支付超时 boundary data"
+    ],
+    "expected_result": "支付超时 handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-54937e60",
+    "module": "权限异常",
+    "title": "Verify normal flow of 权限异常",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "权限异常 is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open 权限异常",
+      "Complete the main action for 权限异常"
+    ],
+    "test_data": [
+      "权限异常 valid data"
+    ],
+    "expected_result": "权限异常 succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-ad161130",
+    "module": "权限异常",
+    "title": "Verify invalid input handling for 权限异常",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "权限异常 is reachable"
+    ],
+    "steps": [
+      "Send invalid input to 权限异常",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "权限异常 invalid data"
+    ],
+    "expected_result": "权限异常 rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-2f6c452d",
+    "module": "权限异常",
+    "title": "Verify boundary values for 权限异常",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "权限异常 is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to 权限异常",
+      "Check system response"
+    ],
+    "test_data": [
+      "权限异常 boundary data"
+    ],
+    "expected_result": "权限异常 handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-2ceb6a3b",
+    "module": "边界金额输入",
+    "title": "Verify normal flow of 边界金额输入",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "边界金额输入 is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open 边界金额输入",
+      "Complete the main action for 边界金额输入"
+    ],
+    "test_data": [
+      "边界金额输入 valid data"
+    ],
+    "expected_result": "边界金额输入 succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-b1c0c7e9",
+    "module": "边界金额输入",
+    "title": "Verify invalid input handling for 边界金额输入",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "边界金额输入 is reachable"
+    ],
+    "steps": [
+      "Send invalid input to 边界金额输入",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "边界金额输入 invalid data"
+    ],
+    "expected_result": "边界金额输入 rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-7ac639d4",
+    "module": "边界金额输入",
+    "title": "Verify boundary values for 边界金额输入",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "边界金额输入 is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to 边界金额输入",
+      "Check system response"
+    ],
+    "test_data": [
+      "边界金额输入 boundary data"
+    ],
+    "expected_result": "边界金额输入 handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-43d475a0",
+    "module": "接口说明",
+    "title": "Verify normal flow of 接口说明",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "接口说明 is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open 接口说明",
+      "Complete the main action for 接口说明"
+    ],
+    "test_data": [
+      "接口说明 valid data"
+    ],
+    "expected_result": "接口说明 succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-f7e24a5d",
+    "module": "接口说明",
+    "title": "Verify invalid input handling for 接口说明",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "接口说明 is reachable"
+    ],
+    "steps": [
+      "Send invalid input to 接口说明",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "接口说明 invalid data"
+    ],
+    "expected_result": "接口说明 rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-07837586",
+    "module": "接口说明",
+    "title": "Verify boundary values for 接口说明",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "接口说明 is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to 接口说明",
+      "Check system response"
+    ],
+    "test_data": [
+      "接口说明 boundary data"
+    ],
+    "expected_result": "接口说明 handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-03307708",
+    "module": "createOrder",
+    "title": "Verify normal flow of createOrder",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "createOrder is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open createOrder",
+      "Complete the main action for createOrder"
+    ],
+    "test_data": [
+      "createOrder valid data"
+    ],
+    "expected_result": "createOrder succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-2807c2ce",
+    "module": "createOrder",
+    "title": "Verify invalid input handling for createOrder",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "createOrder is reachable"
+    ],
+    "steps": [
+      "Send invalid input to createOrder",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "createOrder invalid data"
+    ],
+    "expected_result": "createOrder rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-a82b94d5",
+    "module": "createOrder",
+    "title": "Verify boundary values for createOrder",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "createOrder is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to createOrder",
+      "Check system response"
+    ],
+    "test_data": [
+      "createOrder boundary data"
+    ],
+    "expected_result": "createOrder handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-bff73980",
+    "module": "submitPayment",
+    "title": "Verify normal flow of submitPayment",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "submitPayment is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open submitPayment",
+      "Complete the main action for submitPayment"
+    ],
+    "test_data": [
+      "submitPayment valid data"
+    ],
+    "expected_result": "submitPayment succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-cefc4f60",
+    "module": "submitPayment",
+    "title": "Verify invalid input handling for submitPayment",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "submitPayment is reachable"
+    ],
+    "steps": [
+      "Send invalid input to submitPayment",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "submitPayment invalid data"
+    ],
+    "expected_result": "submitPayment rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-d6c553cf",
+    "module": "submitPayment",
+    "title": "Verify boundary values for submitPayment",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "submitPayment is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to submitPayment",
+      "Check system response"
+    ],
+    "test_data": [
+      "submitPayment boundary data"
+    ],
+    "expected_result": "submitPayment handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-6ba7f6b9",
+    "module": "queryPaymentStatus",
+    "title": "Verify normal flow of queryPaymentStatus",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "queryPaymentStatus is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open queryPaymentStatus",
+      "Complete the main action for queryPaymentStatus"
+    ],
+    "test_data": [
+      "queryPaymentStatus valid data"
+    ],
+    "expected_result": "queryPaymentStatus succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-ad6a50c7",
+    "module": "queryPaymentStatus",
+    "title": "Verify invalid input handling for queryPaymentStatus",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "queryPaymentStatus is reachable"
+    ],
+    "steps": [
+      "Send invalid input to queryPaymentStatus",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "queryPaymentStatus invalid data"
+    ],
+    "expected_result": "queryPaymentStatus rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-39716bd1",
+    "module": "queryPaymentStatus",
+    "title": "Verify boundary values for queryPaymentStatus",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "queryPaymentStatus is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to queryPaymentStatus",
+      "Check system response"
+    ],
+    "test_data": [
+      "queryPaymentStatus boundary data"
+    ],
+    "expected_result": "queryPaymentStatus handles boundary values safely",
+    "automatable": true
+  }
+]

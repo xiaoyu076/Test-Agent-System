@@ -1,0 +1,44 @@
+{
+  "case_id": "tc-9a1ad35a",
+  "module": "submitPayment",
+  "case_type": "boundary",
+  "status": "passed",
+  "logs": [
+    "API case tc-9a1ad35a passed with status 400"
+  ],
+  "response": {
+    "request": {
+      "method": "POST",
+      "path": "/payments",
+      "payload": {
+        "amount": 0,
+        "user_token": "valid-token",
+        "payment_channel": "mock-pay",
+        "case_id": "tc-9a1ad35a",
+        "module": "submitPayment",
+        "title": "Verify boundary values for submitPayment"
+      }
+    },
+    "status_code": 400,
+    "body": {
+      "ok": false,
+      "error": "boundary input rejected"
+    },
+    "assertions": {
+      "expected_status_range": [
+        400,
+        499
+      ]
+    }
+  },
+  "coverage": {
+    "module": "submitPayment",
+    "case_type": "boundary",
+    "executor": "api_script"
+  },
+  "duration_ms": 1,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/wf-ff4cfe7be2/tc-9a1ad35a.json"
+  ]
+}

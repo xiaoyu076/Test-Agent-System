@@ -1,0 +1,12 @@
+{
+  "timeout_seconds": 10,
+  "working_dir": ".",
+  "default_command": ["python", "-c", "print('case {case_id} passed')"],
+  "commands": {
+    "functional": ["python", "-c", "print('functional {case_id} passed')"],
+    "negative": ["python", "-c", "import sys; print('AssertionError: validation failed for {case_id}', file=sys.stderr); sys.exit(1)"],
+    "boundary": ["python", "-c", "import sys; print('AssertionError: boundary check failed for {case_id}', file=sys.stderr); sys.exit(1)"],
+    "performance": ["python", "-c", "print('performance {case_id} passed')"]
+  }
+}
+

@@ -1,0 +1,15 @@
+{
+  "run_id": "wf-ff4cfe7be2",
+  "source_name": "requirements.md",
+  "total": 9,
+  "passed": 9,
+  "failed": 0,
+  "blocked": 0,
+  "skipped": 0,
+  "pass_rate": 1.0,
+  "quality_score": 100,
+  "quality_grade": "A",
+  "quality_issue_count": 0,
+  "candidate_count": 0,
+  "report_path": "artifacts\\wf-ff4cfe7be2\\report.md"
+}

@@ -1,0 +1,36 @@
+{
+  "case_id": "tc-70192ef8",
+  "module": "submitPayment",
+  "case_type": "functional",
+  "status": "passed",
+  "logs": [
+    "API case tc-70192ef8 passed for POST /payments"
+  ],
+  "response": {
+    "request": {
+      "method": "POST",
+      "path": "/payments",
+      "payload": {
+        "case_id": "tc-70192ef8",
+        "module": "submitPayment",
+        "title": "Verify normal flow of submitPayment",
+        "amount": 100,
+        "user_token": "valid-token"
+      }
+    },
+    "status_code": 200,
+    "body": {
+      "ok": true
+    }
+  },
+  "coverage": {
+    "module": "submitPayment",
+    "case_type": "functional",
+    "executor": "api_script"
+  },
+  "duration_ms": 1,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/tc-70192ef8.json"
+  ]
+}

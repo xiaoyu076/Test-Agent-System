@@ -1,0 +1,25 @@
+{
+  "case_id": "tc-1b7982ff",
+  "module": "queryPaymentStatus",
+  "case_type": "functional",
+  "status": "passed",
+  "logs": [
+    "API case tc-1b7982ff passed for module queryPaymentStatus"
+  ],
+  "response": {
+    "status_code": 200,
+    "body": {
+      "ok": true
+    }
+  },
+  "coverage": {
+    "module": "queryPaymentStatus",
+    "case_type": "functional",
+    "executor": "api_script"
+  },
+  "duration_ms": 0,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/tc-1b7982ff.json"
+  ]
+}

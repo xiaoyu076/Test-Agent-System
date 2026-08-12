@@ -1,0 +1,97 @@
+[
+  {
+    "candidate_id": "cand-eb0652f3",
+    "title": "待确认失败模式：negative / product / assertionerror validation",
+    "root_cause": "product",
+    "confidence": 0.91,
+    "case_type": "negative",
+    "modules": [
+      "createOrder",
+      "queryPaymentStatus",
+      "submitPayment"
+    ],
+    "affected_case_ids": [
+      "tc-02ab8005",
+      "tc-8bb97681",
+      "tc-4fc0dd7f"
+    ],
+    "sample_logs": [
+      "AssertionError: validation failed for tc-02ab8005",
+      "AssertionError: validation failed for tc-8bb97681",
+      "AssertionError: validation failed for tc-4fc0dd7f"
+    ],
+    "evidence": [],
+    "trigger_reason": "失败分析未匹配到历史缺陷，系统自动生成待确认候选。",
+    "suggested_owner": "支付服务负责人",
+    "status": "pending_review",
+    "suggested_history_defect": {
+      "defect_id": "cand-eb0652f3",
+      "title": "待确认失败模式：negative / product / assertionerror validation",
+      "modules": [
+        "createOrder",
+        "queryPaymentStatus",
+        "submitPayment"
+      ],
+      "case_types": [
+        "negative"
+      ],
+      "root_cause": "product",
+      "log_keywords": [
+        "assertionerror",
+        "validation"
+      ],
+      "status": "candidate",
+      "owner": "支付服务负责人",
+      "resolution": "待人工确认后补充。",
+      "regression_advice": "补充或修正服务端/前端校验逻辑，然后重新执行该反向用例。"
+    }
+  },
+  {
+    "candidate_id": "cand-4b1c1b51",
+    "title": "待确认失败模式：boundary / product / assertionerror boundary check",
+    "root_cause": "product",
+    "confidence": 0.88,
+    "case_type": "boundary",
+    "modules": [
+      "createOrder",
+      "queryPaymentStatus",
+      "submitPayment"
+    ],
+    "affected_case_ids": [
+      "tc-ceb190fd",
+      "tc-3622d685",
+      "tc-4513adc4"
+    ],
+    "sample_logs": [
+      "AssertionError: boundary check failed for tc-ceb190fd",
+      "AssertionError: boundary check failed for tc-3622d685",
+      "AssertionError: boundary check failed for tc-4513adc4"
+    ],
+    "evidence": [],
+    "trigger_reason": "失败分析未匹配到历史缺陷，系统自动生成待确认候选。",
+    "suggested_owner": "支付服务负责人",
+    "status": "pending_review",
+    "suggested_history_defect": {
+      "defect_id": "cand-4b1c1b51",
+      "title": "待确认失败模式：boundary / product / assertionerror boundary check",
+      "modules": [
+        "createOrder",
+        "queryPaymentStatus",
+        "submitPayment"
+      ],
+      "case_types": [
+        "boundary"
+      ],
+      "root_cause": "product",
+      "log_keywords": [
+        "assertionerror",
+        "boundary",
+        "check"
+      ],
+      "status": "candidate",
+      "owner": "支付服务负责人",
+      "resolution": "待人工确认后补充。",
+      "regression_advice": "复核需求中的边界规则，修复后补充回归用例。"
+    }
+  }
+]

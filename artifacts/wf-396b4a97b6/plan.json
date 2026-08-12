@@ -1,0 +1,44 @@
+{
+  "plan_id": "plan-08e037cf",
+  "title": "Test plan for 订单支付接口需求",
+  "scope": [
+    "createOrder",
+    "submitPayment",
+    "queryPaymentStatus"
+  ],
+  "strategy": [
+    "smoke",
+    "functional",
+    "regression",
+    "security",
+    "boundary",
+    "negative"
+  ],
+  "risk_items": [
+    "支付超时",
+    "权限异常",
+    "边界金额输入",
+    "auth",
+    "payment",
+    "order",
+    "environment",
+    "negative",
+    "boundary"
+  ],
+  "priority_rules": [
+    "P0 for auth/payment/order core flows",
+    "Raise auth and permission scenarios to P0",
+    "Promote value and state boundary cases to P1",
+    "Add validation and exception scenarios"
+  ],
+  "entry_criteria": [
+    "requirements are readable",
+    "test environment is available",
+    "core references are confirmed"
+  ],
+  "exit_criteria": [
+    "critical cases are executed",
+    "blockers are analyzed",
+    "report is generated"
+  ]
+}

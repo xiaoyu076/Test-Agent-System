@@ -1,0 +1,56 @@
+{
+  "case_id": "tc-1f03c498",
+  "module": "queryPaymentStatus",
+  "case_type": "negative",
+  "status": "passed",
+  "logs": [
+    "API case tc-1f03c498 passed with status 400"
+  ],
+  "response": {
+    "request": {
+      "method": "GET",
+      "path": "/payments/PAY-001",
+      "query": {
+        "case_id": "tc-1f03c498",
+        "include_detail": "true"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-Test-Env": "mock",
+        "X-Agent-Source": "test-agent-system",
+        "X-Negative-Case": "true"
+      },
+      "payload": {
+        "amount": 100,
+        "user_token": "",
+        "payment_id": "PAY-001",
+        "case_id": "tc-1f03c498",
+        "module": "queryPaymentStatus",
+        "title": "Verify invalid input handling for queryPaymentStatus"
+      }
+    },
+    "status_code": 400,
+    "body": {
+      "ok": false,
+      "error": "negative input rejected"
+    },
+    "assertions": {
+      "expected_status_range": [
+        400,
+        499
+      ]
+    },
+    "environment_profile": "mock"
+  },
+  "coverage": {
+    "module": "queryPaymentStatus",
+    "case_type": "negative",
+    "executor": "api_script",
+    "profile": "mock"
+  },
+  "duration_ms": 1,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/wf-73a45b5686/tc-1f03c498.json"
+  ]
+}

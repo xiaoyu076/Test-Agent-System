@@ -1,0 +1,57 @@
+{
+  "case_id": "tc-867e1caf",
+  "module": "queryPaymentStatus",
+  "case_type": "functional",
+  "status": "passed",
+  "logs": [
+    "API case tc-867e1caf passed with status 200"
+  ],
+  "response": {
+    "request": {
+      "method": "GET",
+      "path": "/payments/PAY-001",
+      "query": {
+        "case_id": "tc-867e1caf",
+        "include_detail": "true"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-Test-Env": "mock",
+        "X-Agent-Source": "test-agent-system"
+      },
+      "payload": {
+        "amount": 100,
+        "user_token": "valid-token",
+        "payment_id": "PAY-001",
+        "case_id": "tc-867e1caf",
+        "module": "queryPaymentStatus",
+        "title": "Verify normal flow of queryPaymentStatus"
+      }
+    },
+    "status_code": 200,
+    "body": {
+      "ok": true
+    },
+    "assertions": {
+      "expected_status_range": [
+        200,
+        299
+      ],
+      "body_contains": {
+        "ok": true
+      }
+    },
+    "environment_profile": "mock"
+  },
+  "coverage": {
+    "module": "queryPaymentStatus",
+    "case_type": "functional",
+    "executor": "api_script",
+    "profile": "mock"
+  },
+  "duration_ms": 2,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/wf-9c16e6fb94/tc-867e1caf.json"
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "project_id": "order-payment",
+  "run_id": "wf-538506741d",
+  "generated_at": "2026-08-10T13:49:29.504975+00:00",
+  "requests": {
+    "jira": [],
+    "zentao": [],
+    "tapd": [],
+    "wecom": [
+      {
+        "connector": "wecom",
+        "method": "POST",
+        "url": "***",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "msgtype": "markdown",
+          "markdown": {
+            "content": "### 订单支付接口 测试报告\n> 运行: wf-538506741d\n> 通过率: 100.00%\n> 质量评分: 100\n> 失败: 0，阻塞: 0"
+          }
+        }
+      }
+    ],
+    "feishu": [
+      {
+        "connector": "feishu",
+        "method": "POST",
+        "url": "***",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "msg_type": "interactive",
+          "card": {
+            "header": {
+              "title": {
+                "tag": "plain_text",
+                "content": "订单支付接口 测试报告"
+              }
+            },
+            "elements": [
+              {
+                "tag": "div",
+                "text": {
+                  "tag": "lark_md",
+                  "content": "运行：wf-538506741d"
+                }
+              },
+              {
+                "tag": "div",
+                "text": {
+                  "tag": "lark_md",
+                  "content": "通过率：100.00%"
+                }
+              },
+              {
+                "tag": "div",
+                "text": {
+                  "tag": "lark_md",
+                  "content": "质量评分：100"
+                }
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "dashboard": [
+      {
+        "connector": "dashboard",
+        "method": "POST",
+        "url": "https://dashboard.example.com/api/test-agent/runs",
+        "headers": {
+          "Authorization": "***",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "project_id": "order-payment",
+          "current_run_id": "wf-538506741d",
+          "generated_at": "2026-08-10T13:49:28.968738+00:00",
+          "run_count": 15,
+          "pass_rate_avg": 0.6222,
+          "quality_score_avg": 100.0,
+          "failure_total": 93,
+          "candidate_total": 2,
+          "trace_status_counter": {
+            "unknown": 12,
+            "passed": 3
+          },
+          "source_counter": {
+            "requirements.md": 15
+          },
+          "trend_by_run": [
+            {
+              "run_id": "wf-4f84d3bad8",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": "",
+              "total": 9,
+              "failed": 6,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-52dae3bac6",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": "passed",
+              "total": 9,
+              "failed": 0,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-538506741d",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": "passed",
+              "total": 9,
+              "failed": 0,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-63d6acfc86",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": "",
+              "total": 9,
+              "failed": 6,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-73a45b5686",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": "",
+              "total": 9,
+              "failed": 0,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-74eda4832b",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": "",
+              "total": 9,
+              "failed": 6,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-9c16e6fb94",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": "passed",
+              "total": 9,
+              "failed": 0,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-e72efa3d2c",
+              "pass_rate": 1.0,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": "",
+              "total": 9,
+              "failed": 0,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-f4bcbf99be",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": "",
+              "total": 9,
+              "failed": 6,
+              "blocked": 0
+            },
+            {
+              "run_id": "wf-ff4cfe7be2",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": "",
+              "total": 9,
+              "failed": 0,
+              "blocked": 0
+            }
+          ],
+          "timeline": [
+            {
+              "run_id": "wf-2d2df0f708",
+              "source_name": "requirements.md",
+              "pass_rate": 1.0,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-2db53d2c95",
+              "source_name": "requirements.md",
+              "pass_rate": 0.0,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-32bf1f4505",
+              "source_name": "requirements.md",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-396b4a97b6",
+              "source_name": "requirements.md",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 2,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-423f0ce778",
+              "source_name": "requirements.md",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-4f84d3bad8",
+              "source_name": "requirements.md",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-52dae3bac6",
+              "source_name": "requirements.md",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": "passed"
+            },
+            {
+              "run_id": "wf-63d6acfc86",
+              "source_name": "requirements.md",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-73a45b5686",
+              "source_name": "requirements.md",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-74eda4832b",
+              "source_name": "requirements.md",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-9c16e6fb94",
+              "source_name": "requirements.md",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": "passed"
+            },
+            {
+              "run_id": "wf-e72efa3d2c",
+              "source_name": "requirements.md",
+              "pass_rate": 1.0,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-f4bcbf99be",
+              "source_name": "requirements.md",
+              "pass_rate": 0.3333,
+              "quality_score": 0,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-ff4cfe7be2",
+              "source_name": "requirements.md",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": ""
+            },
+            {
+              "run_id": "wf-538506741d",
+              "source_name": "requirements.md",
+              "pass_rate": 1.0,
+              "quality_score": 100,
+              "candidate_count": 0,
+              "trace_status": "passed"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "email": [
+    {
+      "connector": "email",
+      "protocol": "smtp",
+      "smtp_host": "smtp.example.com",
+      "smtp_port": 465,
+      "username": "${SMTP_USER}",
+      "password": "***",
+      "from": "qa@example.com",
+      "to": [
+        "dev-team@example.com",
+        "qa-team@example.com"
+      ],
+      "subject": "订单支付接口 测试报告",
+      "body": "运行: wf-538506741d\n通过率: 100.00%\n质量评分: 100\n报告: artifacts\\projects\\order-payment\\wf-538506741d\\report.md\n"
+    }
+  ],
+  "curl": {
+    "jira": [],
+    "zentao": [],
+    "tapd": [],
+    "wecom": [
+      "curl -X POST -H 'Content-Type: application/json' -d '{\"msgtype\": \"markdown\", \"markdown\": {\"content\": \"### 订单支付接口 测试报告\\n> 运行: wf-538506741d\\n> 通过率: 100.00%\\n> 质量评分: 100\\n> 失败: 0，阻塞: 0\"}}' ${WECOM_WEBHOOK}"
+    ],
+    "feishu": [
+      "curl -X POST -H 'Content-Type: application/json' -d '{\"msg_type\": \"interactive\", \"card\": {\"header\": {\"title\": {\"tag\": \"plain_text\", \"content\": \"订单支付接口 测试报告\"}}, \"elements\": [{\"tag\": \"div\", \"text\": {\"tag\": \"lark_md\", \"content\": \"运行：wf-538506741d\"}}, {\"tag\": \"div\", \"text\": {\"tag\": \"lark_md\", \"content\": \"通过率：100.00%\"}}, {\"tag\": \"div\", \"text\": {\"tag\": \"lark_md\", \"content\": \"质量评分：100\"}}]}}' ${FEISHU_WEBHOOK}"
+    ],
+    "dashboard": [
+      "curl -X POST -H 'Authorization: ${DASHBOARD_TOKEN}' -H 'Content-Type: application/json' -d '{\"project_id\": \"order-payment\", \"current_run_id\": \"wf-538506741d\", \"generated_at\": \"2026-08-10T13:49:28.968738+00:00\", \"run_count\": 15, \"pass_rate_avg\": 0.6222, \"quality_score_avg\": 100.0, \"failure_total\": 93, \"candidate_total\": 2, \"trace_status_counter\": {\"unknown\": 12, \"passed\": 3}, \"source_counter\": {\"requirements.md\": 15}, \"trend_by_run\": [{\"run_id\": \"wf-4f84d3bad8\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\", \"total\": 9, \"failed\": 6, \"blocked\": 0}, {\"run_id\": \"wf-52dae3bac6\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"passed\", \"total\": 9, \"failed\": 0, \"blocked\": 0}, {\"run_id\": \"wf-538506741d\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"passed\", \"total\": 9, \"failed\": 0, \"blocked\": 0}, {\"run_id\": \"wf-63d6acfc86\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\", \"total\": 9, \"failed\": 6, \"blocked\": 0}, {\"run_id\": \"wf-73a45b5686\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"\", \"total\": 9, \"failed\": 0, \"blocked\": 0}, {\"run_id\": \"wf-74eda4832b\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\", \"total\": 9, \"failed\": 6, \"blocked\": 0}, {\"run_id\": \"wf-9c16e6fb94\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"passed\", \"total\": 9, \"failed\": 0, \"blocked\": 0}, {\"run_id\": \"wf-e72efa3d2c\", \"pass_rate\": 1.0, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\", \"total\": 9, \"failed\": 0, \"blocked\": 0}, {\"run_id\": \"wf-f4bcbf99be\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\", \"total\": 9, \"failed\": 6, \"blocked\": 0}, {\"run_id\": \"wf-ff4cfe7be2\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"\", \"total\": 9, \"failed\": 0, \"blocked\": 0}], \"timeline\": [{\"run_id\": \"wf-2d2df0f708\", \"source_name\": \"requirements.md\", \"pass_rate\": 1.0, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-2db53d2c95\", \"source_name\": \"requirements.md\", \"pass_rate\": 0.0, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-32bf1f4505\", \"source_name\": \"requirements.md\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-396b4a97b6\", \"source_name\": \"requirements.md\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 2, \"trace_status\": \"\"}, {\"run_id\": \"wf-423f0ce778\", \"source_name\": \"requirements.md\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-4f84d3bad8\", \"source_name\": \"requirements.md\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-52dae3bac6\", \"source_name\": \"requirements.md\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"passed\"}, {\"run_id\": \"wf-63d6acfc86\", \"source_name\": \"requirements.md\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-73a45b5686\", \"source_name\": \"requirements.md\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-74eda4832b\", \"source_name\": \"requirements.md\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-9c16e6fb94\", \"source_name\": \"requirements.md\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"passed\"}, {\"run_id\": \"wf-e72efa3d2c\", \"source_name\": \"requirements.md\", \"pass_rate\": 1.0, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-f4bcbf99be\", \"source_name\": \"requirements.md\", \"pass_rate\": 0.3333, \"quality_score\": 0, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-ff4cfe7be2\", \"source_name\": \"requirements.md\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"\"}, {\"run_id\": \"wf-538506741d\", \"source_name\": \"requirements.md\", \"pass_rate\": 1.0, \"quality_score\": 100, \"candidate_count\": 0, \"trace_status\": \"passed\"}]}' https://dashboard.example.com/api/test-agent/runs"
+    ]
+  }
+}

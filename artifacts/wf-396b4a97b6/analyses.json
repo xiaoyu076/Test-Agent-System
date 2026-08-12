@@ -1,0 +1,62 @@
+[
+  {
+    "run_id": "run-a14a0710",
+    "case_id": "tc-02ab8005",
+    "root_cause": "product",
+    "confidence": 0.91,
+    "defect_attribution": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+    "regression_suggestion": "补充或修正服务端/前端校验逻辑，然后重新执行该反向用例。",
+    "summary": "tc-02ab8005 / Verify invalid input handling for createOrder classified as product with confidence 0.91",
+    "similar_defects": []
+  },
+  {
+    "run_id": "run-3463b3cc",
+    "case_id": "tc-ceb190fd",
+    "root_cause": "product",
+    "confidence": 0.88,
+    "defect_attribution": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+    "regression_suggestion": "复核需求中的边界规则，修复后补充回归用例。",
+    "summary": "tc-ceb190fd / Verify boundary values for createOrder classified as product with confidence 0.88",
+    "similar_defects": []
+  },
+  {
+    "run_id": "run-ffc2c616",
+    "case_id": "tc-3622d685",
+    "root_cause": "product",
+    "confidence": 0.88,
+    "defect_attribution": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+    "regression_suggestion": "复核需求中的边界规则，修复后补充回归用例。",
+    "summary": "tc-3622d685 / Verify boundary values for queryPaymentStatus classified as product with confidence 0.88",
+    "similar_defects": []
+  },
+  {
+    "run_id": "run-e72acc43",
+    "case_id": "tc-8bb97681",
+    "root_cause": "product",
+    "confidence": 0.91,
+    "defect_attribution": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+    "regression_suggestion": "补充或修正服务端/前端校验逻辑，然后重新执行该反向用例。",
+    "summary": "tc-8bb97681 / Verify invalid input handling for queryPaymentStatus classified as product with confidence 0.91",
+    "similar_defects": []
+  },
+  {
+    "run_id": "run-f95a4af2",
+    "case_id": "tc-4513adc4",
+    "root_cause": "product",
+    "confidence": 0.88,
+    "defect_attribution": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+    "regression_suggestion": "复核需求中的边界规则，修复后补充回归用例。",
+    "summary": "tc-4513adc4 / Verify boundary values for submitPayment classified as product with confidence 0.88",
+    "similar_defects": []
+  },
+  {
+    "run_id": "run-d8310000",
+    "case_id": "tc-4fc0dd7f",
+    "root_cause": "product",
+    "confidence": 0.91,
+    "defect_attribution": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+    "regression_suggestion": "补充或修正服务端/前端校验逻辑，然后重新执行该反向用例。",
+    "summary": "tc-4fc0dd7f / Verify invalid input handling for submitPayment classified as product with confidence 0.91",
+    "similar_defects": []
+  }
+]

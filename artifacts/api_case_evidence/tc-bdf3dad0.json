@@ -1,0 +1,25 @@
+{
+  "case_id": "tc-bdf3dad0",
+  "module": "createOrder",
+  "case_type": "boundary",
+  "status": "failed",
+  "logs": [
+    "AssertionError: boundary check failed for tc-bdf3dad0"
+  ],
+  "response": {
+    "status_code": 200,
+    "body": {
+      "boundary_accepted": true
+    }
+  },
+  "coverage": {
+    "module": "createOrder",
+    "case_type": "boundary",
+    "executor": "api_script"
+  },
+  "duration_ms": 0,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/tc-bdf3dad0.json"
+  ]
+}

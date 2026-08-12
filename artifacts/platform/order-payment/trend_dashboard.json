@@ -1,0 +1,241 @@
+{
+  "project_id": "order-payment",
+  "current_run_id": "wf-538506741d",
+  "generated_at": "2026-08-10T13:49:28.968738+00:00",
+  "run_count": 15,
+  "pass_rate_avg": 0.6222,
+  "quality_score_avg": 100.0,
+  "failure_total": 93,
+  "candidate_total": 2,
+  "trace_status_counter": {
+    "unknown": 12,
+    "passed": 3
+  },
+  "source_counter": {
+    "requirements.md": 15
+  },
+  "trend_by_run": [
+    {
+      "run_id": "wf-4f84d3bad8",
+      "pass_rate": 0.3333,
+      "quality_score": 0,
+      "candidate_count": 0,
+      "trace_status": "",
+      "total": 9,
+      "failed": 6,
+      "blocked": 0
+    },
+    {
+      "run_id": "wf-52dae3bac6",
+      "pass_rate": 1.0,
+      "quality_score": 100,
+      "candidate_count": 0,
+      "trace_status": "passed",
+      "total": 9,
+      "failed": 0,
+      "blocked": 0
+    },
+    {
+      "run_id": "wf-538506741d",
+      "pass_rate": 1.0,
+      "quality_score": 100,
+      "candidate_count": 0,
+      "trace_status": "passed",
+      "total": 9,
+      "failed": 0,
+      "blocked": 0
+    },
+    {
+      "run_id": "wf-63d6acfc86",
+      "pass_rate": 0.3333,
+      "quality_score": 0,
+      "candidate_count": 0,
+      "trace_status": "",
+      "total": 9,
+      "failed": 6,
+      "blocked": 0
+    },
+    {
+      "run_id": "wf-73a45b5686",
+      "pass_rate": 1.0,
+      "quality_score": 100,
+      "candidate_count": 0,
+      "trace_status": "",
+      "total": 9,
+      "failed": 0,
+      "blocked": 0
+    },
+    {
+      "run_id": "wf-74eda4832b",
+      "pass_rate": 0.3333,
+      "quality_score": 0,
+      "candidate_count": 0,
+      "trace_status": "",
+      "total": 9,
+      "failed": 6,
+      "blocked": 0
+    },
+    {
+      "run_id": "wf-9c16e6fb94",
+      "pass_rate": 1.0,
+      "quality_score": 100,
+      "candidate_count": 0,
+      "trace_status": "passed",
+      "total": 9,
+      "failed": 0,
+      "blocked": 0
+    },
+    {
+      "run_id": "wf-e72efa3d2c",
+      "pass_rate": 1.0,
+      "quality_score": 0,
+      "candidate_count": 0,
+      "trace_status": "",
+      "total": 9,
+      "failed": 0,
+      "blocked": 0
+    },
+    {
+      "run_id": "wf-f4bcbf99be",
+      "pass_rate": 0.3333,
+      "quality_score": 0,
+      "candidate_count": 0,
+      "trace_status": "",
+      "total": 9,
+      "failed": 6,
+      "blocked": 0
+    },
+    {
+      "run_id": "wf-ff4cfe7be2",
+      "pass_rate": 1.0,
+      "quality_score": 100,
+      "candidate_count": 0,
+      "trace_status": "",
+      "total": 9,
+      "failed": 0,
+      "blocked": 0
+    }
+  ],
+  "timeline": [
+    {
+      "run_id": "wf-2d2df0f708",
+      "source_name": "requirements.md",
+      "pass_rate": 1.0,
+      "quality_score": 0,
+      "candidate_count": 0,
+      "trace_status": ""
+    },
+    {
+      "run_id": "wf-2db53d2c95",
+      "source_name": "requirements.md",
+      "pass_rate": 0.0,
+      "quality_score": 0,
+      "candidate_count": 0,
+      "trace_status": ""
+    },
+    {
+      "run_id": "wf-32bf1f4505",
+      "source_name": "requirements.md",
+      "pass_rate": 0.3333,
+      "quality_score": 0,
+      "candidate_count": 0,
+      "trace_status": ""
+    },
+    {
+      "run_id": "wf-396b4a97b6",
+      "source_name": "requirements.md",
+      "pass_rate": 0.3333,
+      "quality_score": 0,
+      "candidate_count": 2,
+      "trace_status": ""
+    },
+    {
+      "run_id": "wf-423f0ce778",
+      "source_name": "requirements.md",
+      "pass_rate": 0.3333,
+      "quality_score": 0,
+      "candidate_count": 0,
+      "trace_status": ""
+    },
+    {
+      "run_id": "wf-4f84d3bad8",
+      "source_name": "requirements.md",
+      "pass_rate": 0.3333,
+      "quality_score": 0,
+      "candidate_count": 0,
+      "trace_status": ""
+    },
+    {
+      "run_id": "wf-52dae3bac6",
+      "source_name": "requirements.md",
+      "pass_rate": 1.0,
+      "quality_score": 100,
+      "candidate_count": 0,
+      "trace_status": "passed"
+    },
+    {
+      "run_id": "wf-63d6acfc86",
+      "source_name": "requirements.md",
+      "pass_rate": 0.3333,
+      "quality_score": 0,
+      "candidate_count": 0,
+      "trace_status": ""
+    },
+    {
+      "run_id": "wf-73a45b5686",
+      "source_name": "requirements.md",
+      "pass_rate": 1.0,
+      "quality_score": 100,
+      "candidate_count": 0,
+      "trace_status": ""
+    },
+    {
+      "run_id": "wf-74eda4832b",
+      "source_name": "requirements.md",
+      "pass_rate": 0.3333,
+      "quality_score": 0,
+      "candidate_count": 0,
+      "trace_status": ""
+    },
+    {
+      "run_id": "wf-9c16e6fb94",
+      "source_name": "requirements.md",
+      "pass_rate": 1.0,
+      "quality_score": 100,
+      "candidate_count": 0,
+      "trace_status": "passed"
+    },
+    {
+      "run_id": "wf-e72efa3d2c",
+      "source_name": "requirements.md",
+      "pass_rate": 1.0,
+      "quality_score": 0,
+      "candidate_count": 0,
+      "trace_status": ""
+    },
+    {
+      "run_id": "wf-f4bcbf99be",
+      "source_name": "requirements.md",
+      "pass_rate": 0.3333,
+      "quality_score": 0,
+      "candidate_count": 0,
+      "trace_status": ""
+    },
+    {
+      "run_id": "wf-ff4cfe7be2",
+      "source_name": "requirements.md",
+      "pass_rate": 1.0,
+      "quality_score": 100,
+      "candidate_count": 0,
+      "trace_status": ""
+    },
+    {
+      "run_id": "wf-538506741d",
+      "source_name": "requirements.md",
+      "pass_rate": 1.0,
+      "quality_score": 100,
+      "candidate_count": 0,
+      "trace_status": "passed"
+    }
+  ]
+}

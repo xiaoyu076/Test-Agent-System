@@ -1,0 +1,176 @@
+[
+  {
+    "case_id": "tc-7c6a54d6",
+    "module": "createOrder",
+    "title": "Verify normal flow of createOrder",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "createOrder is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open createOrder",
+      "Complete the main action for createOrder"
+    ],
+    "test_data": [
+      "createOrder valid data"
+    ],
+    "expected_result": "createOrder succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-77a7f06c",
+    "module": "createOrder",
+    "title": "Verify invalid input handling for createOrder",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "createOrder is reachable"
+    ],
+    "steps": [
+      "Send invalid input to createOrder",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "createOrder invalid data"
+    ],
+    "expected_result": "createOrder rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-179bb56b",
+    "module": "createOrder",
+    "title": "Verify boundary values for createOrder",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "createOrder is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to createOrder",
+      "Check system response"
+    ],
+    "test_data": [
+      "createOrder boundary data"
+    ],
+    "expected_result": "createOrder handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-382ef00c",
+    "module": "submitPayment",
+    "title": "Verify normal flow of submitPayment",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "submitPayment is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open submitPayment",
+      "Complete the main action for submitPayment"
+    ],
+    "test_data": [
+      "submitPayment valid data"
+    ],
+    "expected_result": "submitPayment succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-cf6fe5ca",
+    "module": "submitPayment",
+    "title": "Verify invalid input handling for submitPayment",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "submitPayment is reachable"
+    ],
+    "steps": [
+      "Send invalid input to submitPayment",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "submitPayment invalid data"
+    ],
+    "expected_result": "submitPayment rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-a024d190",
+    "module": "submitPayment",
+    "title": "Verify boundary values for submitPayment",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "submitPayment is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to submitPayment",
+      "Check system response"
+    ],
+    "test_data": [
+      "submitPayment boundary data"
+    ],
+    "expected_result": "submitPayment handles boundary values safely",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-4f6295ac",
+    "module": "queryPaymentStatus",
+    "title": "Verify normal flow of queryPaymentStatus",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "queryPaymentStatus is reachable",
+      "Required data is prepared"
+    ],
+    "steps": [
+      "Open queryPaymentStatus",
+      "Complete the main action for queryPaymentStatus"
+    ],
+    "test_data": [
+      "queryPaymentStatus valid data"
+    ],
+    "expected_result": "queryPaymentStatus succeeds with expected output",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-6eaf9b48",
+    "module": "queryPaymentStatus",
+    "title": "Verify invalid input handling for queryPaymentStatus",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "queryPaymentStatus is reachable"
+    ],
+    "steps": [
+      "Send invalid input to queryPaymentStatus",
+      "Observe validation result"
+    ],
+    "test_data": [
+      "queryPaymentStatus invalid data"
+    ],
+    "expected_result": "queryPaymentStatus rejects invalid input",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-adedd601",
+    "module": "queryPaymentStatus",
+    "title": "Verify boundary values for queryPaymentStatus",
+    "case_type": "boundary",
+    "priority": "P0",
+    "preconditions": [
+      "queryPaymentStatus is reachable"
+    ],
+    "steps": [
+      "Submit boundary data to queryPaymentStatus",
+      "Check system response"
+    ],
+    "test_data": [
+      "queryPaymentStatus boundary data"
+    ],
+    "expected_result": "queryPaymentStatus handles boundary values safely",
+    "automatable": true
+  }
+]

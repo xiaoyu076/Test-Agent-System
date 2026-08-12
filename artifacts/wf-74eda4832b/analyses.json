@@ -1,0 +1,56 @@
+[
+  {
+    "run_id": "run-56a12f40",
+    "case_id": "tc-5cdaadcc",
+    "root_cause": "product",
+    "confidence": 0.88,
+    "defect_attribution": "The observed behavior does not match the expected result.",
+    "regression_suggestion": "Inspect the business rule and compare it with the current implementation.",
+    "summary": "tc-5cdaadcc / Verify boundary values for createOrder classified as product with confidence 0.88"
+  },
+  {
+    "run_id": "run-e0bffcf3",
+    "case_id": "tc-ba943aab",
+    "root_cause": "product",
+    "confidence": 0.91,
+    "defect_attribution": "The application accepted invalid input unexpectedly.",
+    "regression_suggestion": "Add or fix validation logic, then rerun the negative scenario.",
+    "summary": "tc-ba943aab / Verify invalid input handling for createOrder classified as product with confidence 0.91"
+  },
+  {
+    "run_id": "run-dd798a7b",
+    "case_id": "tc-a3c2b050",
+    "root_cause": "product",
+    "confidence": 0.91,
+    "defect_attribution": "The application accepted invalid input unexpectedly.",
+    "regression_suggestion": "Add or fix validation logic, then rerun the negative scenario.",
+    "summary": "tc-a3c2b050 / Verify invalid input handling for queryPaymentStatus classified as product with confidence 0.91"
+  },
+  {
+    "run_id": "run-f2bb3a4a",
+    "case_id": "tc-b6b5e931",
+    "root_cause": "product",
+    "confidence": 0.88,
+    "defect_attribution": "The observed behavior does not match the expected result.",
+    "regression_suggestion": "Inspect the business rule and compare it with the current implementation.",
+    "summary": "tc-b6b5e931 / Verify boundary values for queryPaymentStatus classified as product with confidence 0.88"
+  },
+  {
+    "run_id": "run-f4c6230a",
+    "case_id": "tc-1f7195cc",
+    "root_cause": "product",
+    "confidence": 0.88,
+    "defect_attribution": "The observed behavior does not match the expected result.",
+    "regression_suggestion": "Inspect the business rule and compare it with the current implementation.",
+    "summary": "tc-1f7195cc / Verify boundary values for submitPayment classified as product with confidence 0.88"
+  },
+  {
+    "run_id": "run-2a3f5b07",
+    "case_id": "tc-8d97306f",
+    "root_cause": "product",
+    "confidence": 0.91,
+    "defect_attribution": "The application accepted invalid input unexpectedly.",
+    "regression_suggestion": "Add or fix validation logic, then rerun the negative scenario.",
+    "summary": "tc-8d97306f / Verify invalid input handling for submitPayment classified as product with confidence 0.91"
+  }
+]

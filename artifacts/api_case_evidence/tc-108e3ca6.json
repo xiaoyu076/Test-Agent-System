@@ -1,0 +1,25 @@
+{
+  "case_id": "tc-108e3ca6",
+  "module": "createOrder",
+  "case_type": "negative",
+  "status": "failed",
+  "logs": [
+    "AssertionError: validation failed for tc-108e3ca6"
+  ],
+  "response": {
+    "status_code": 200,
+    "body": {
+      "accepted_invalid_input": true
+    }
+  },
+  "coverage": {
+    "module": "createOrder",
+    "case_type": "negative",
+    "executor": "api_script"
+  },
+  "duration_ms": 0,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/tc-108e3ca6.json"
+  ]
+}

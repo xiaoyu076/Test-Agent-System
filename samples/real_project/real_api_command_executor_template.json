@@ -1,0 +1,19 @@
+{
+  "timeout_seconds": 30,
+  "working_dir": ".",
+  "artifact_dir": "artifacts/real_api_evidence/{run_id}",
+  "default_command": [
+    "python",
+    "scripts/run_api_case.py",
+    "--case-id", "{case_id}",
+    "--module", "{module}",
+    "--case-type", "{case_type}",
+    "--title", "{title}",
+    "--artifact", "{artifact_path}",
+    "--env", "samples/real_project/real_api_environment_template.json",
+    "--profile", "dev",
+    "--case-data", "samples/api_case_data.json",
+    "--request-templates", "samples/api_request_templates.json"
+  ],
+  "commands": {}
+}

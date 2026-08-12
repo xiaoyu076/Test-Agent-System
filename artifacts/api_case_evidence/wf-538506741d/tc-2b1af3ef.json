@@ -1,0 +1,55 @@
+{
+  "case_id": "tc-2b1af3ef",
+  "module": "createOrder",
+  "case_type": "functional",
+  "status": "passed",
+  "logs": [
+    "API case tc-2b1af3ef passed with status 200"
+  ],
+  "response": {
+    "request": {
+      "method": "POST",
+      "path": "/orders",
+      "query": {},
+      "headers": {
+        "Content-Type": "application/json",
+        "X-Test-Env": "mock",
+        "X-Agent-Source": "test-agent-system"
+      },
+      "payload": {
+        "amount": 100,
+        "user_token": "valid-token",
+        "sku_id": "SKU-001",
+        "quantity": 1,
+        "case_id": "tc-2b1af3ef",
+        "module": "createOrder",
+        "title": "Verify normal flow of createOrder"
+      }
+    },
+    "status_code": 200,
+    "body": {
+      "ok": true
+    },
+    "assertions": {
+      "expected_status_range": [
+        200,
+        299
+      ],
+      "body_contains": {
+        "ok": true
+      }
+    },
+    "environment_profile": "mock"
+  },
+  "coverage": {
+    "module": "createOrder",
+    "case_type": "functional",
+    "executor": "api_script",
+    "profile": "mock"
+  },
+  "duration_ms": 2,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/wf-538506741d/tc-2b1af3ef.json"
+  ]
+}

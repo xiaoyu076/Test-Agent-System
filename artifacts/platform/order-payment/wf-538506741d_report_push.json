@@ -1,0 +1,39 @@
+{
+  "project_id": "order-payment",
+  "run_id": "wf-538506741d",
+  "source_report": "artifacts\\projects\\order-payment\\wf-538506741d\\report.md",
+  "created_at": "2026-08-10T13:49:28.960658+00:00",
+  "channels": [
+    {
+      "name": "local_markdown",
+      "type": "file",
+      "path": "artifacts/platform/latest_report_push.md"
+    },
+    {
+      "name": "local_manifest",
+      "type": "file",
+      "path": "artifacts/platform/latest_report_push.json"
+    }
+  ],
+  "message": {
+    "title": "订单支付接口 测试报告",
+    "summary": {
+      "total": 9,
+      "passed": 9,
+      "failed": 0,
+      "blocked": 0,
+      "pass_rate": 1.0,
+      "quality_score": 100,
+      "quality_grade": "A",
+      "candidate_count": 0,
+      "trace_status": "passed"
+    },
+    "highlights": [
+      "质量评分: 100",
+      "质量等级: A",
+      "候选缺陷数: 0",
+      "追踪状态: passed"
+    ],
+    "report_excerpt": "# 测试报告 - 订单支付接口需求\n\n## 执行概览\n- 来源文档：`requirements.md`\n- 用例总数：`9`\n- 通过：`9`\n- 失败：`0`\n- 阻塞：`0`\n- 跳过：`0`\n- 通过率：`100.00%`\n- 风险等级：`低`\n- 质量评分：`100` / `A`\n- 质量问题数：`0`\n- 流程状态：`passed`\n- 待沉淀失败模式：`0`\n\n## 测试计划\n- 测试范围：createOrder, submitPayment, queryPaymentStatus\n- 测试策略：smoke, functional, regression, security, boundary, negative\n- 风险点：支付超时, 权限异常, 边界金额输入, auth, payment, order, environment, negative, boundary\n- 准入标准：requirements are readable; test environment is available; core references are confirmed\n- 准出标准：critical cases are executed; blockers are analyzed; report is generated\n\n## 用例明细\n| 用例 ID | 模块 | 类型 | 优先级 | 状态 | 耗时(ms) |\n| --- | --- | --- | --- | --- | --- |\n| tc-2b1af3ef | createOrder | functional | P0 | passed | 2 |\n| tc-827e69ed | createOrder | negative | P0 | passed | 1 |\n| tc-13167fa0 | createOrder | boundary | P0 | passed | 1 |\n| tc-57b6802a | submitPayment | functional | P0 | passed | 128 |\n| tc-4cdd1f88 | submitPayment | negative | P0 | passed | 1 |\n| tc-39eac6a0 | submitPayment | boundary | P0 | passed | 1 |\n| tc-5c0a4336 | queryPaymentStatus | functional | P0 | passed | 1 |\n| tc-525d6967 | queryPaymentStatus | negative | P0 | passed | 1 |\n| tc-5611a40a | queryPaymentStatus | bound"
+  }
+}

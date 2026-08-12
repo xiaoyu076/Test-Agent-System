@@ -1,0 +1,44 @@
+{
+  "case_id": "tc-d53ea445",
+  "module": "submitPayment",
+  "case_type": "negative",
+  "status": "passed",
+  "logs": [
+    "API case tc-d53ea445 passed with status 400"
+  ],
+  "response": {
+    "request": {
+      "method": "POST",
+      "path": "/payments",
+      "payload": {
+        "amount": 100,
+        "user_token": "",
+        "payment_channel": "mock-pay",
+        "case_id": "tc-d53ea445",
+        "module": "submitPayment",
+        "title": "Verify invalid input handling for submitPayment"
+      }
+    },
+    "status_code": 400,
+    "body": {
+      "ok": false,
+      "error": "negative input rejected"
+    },
+    "assertions": {
+      "expected_status_range": [
+        400,
+        499
+      ]
+    }
+  },
+  "coverage": {
+    "module": "submitPayment",
+    "case_type": "negative",
+    "executor": "api_script"
+  },
+  "duration_ms": 1,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/wf-e72efa3d2c/tc-d53ea445.json"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "case_id": "tc-0764c0bf",
+  "module": "queryPaymentStatus",
+  "case_type": "functional",
+  "status": "passed",
+  "logs": [
+    "API case tc-0764c0bf passed for GET /payments/status"
+  ],
+  "response": {
+    "request": {
+      "method": "GET",
+      "path": "/payments/status",
+      "payload": {
+        "case_id": "tc-0764c0bf",
+        "module": "queryPaymentStatus",
+        "title": "Verify normal flow of queryPaymentStatus",
+        "amount": 100,
+        "user_token": "valid-token"
+      }
+    },
+    "status_code": 200,
+    "body": {
+      "ok": true
+    }
+  },
+  "coverage": {
+    "module": "queryPaymentStatus",
+    "case_type": "functional",
+    "executor": "api_script"
+  },
+  "duration_ms": 0,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/tc-0764c0bf.json"
+  ]
+}

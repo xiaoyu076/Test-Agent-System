@@ -1,0 +1,17 @@
+{
+  "timeout_seconds": 120,
+  "working_dir": ".",
+  "artifact_dir": "artifacts/pytest_evidence/{run_id}",
+  "default_command": [
+    "python",
+    "-m",
+    "pytest",
+    "tests/api",
+    "--case-id", "{case_id}",
+    "--module-name", "{module}",
+    "--case-type", "{case_type}",
+    "--artifact-path", "{artifact_path}",
+    "-q"
+  ],
+  "commands": {}
+}

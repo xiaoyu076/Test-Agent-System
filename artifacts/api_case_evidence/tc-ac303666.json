@@ -1,0 +1,25 @@
+{
+  "case_id": "tc-ac303666",
+  "module": "submitPayment",
+  "case_type": "negative",
+  "status": "failed",
+  "logs": [
+    "AssertionError: validation failed for tc-ac303666"
+  ],
+  "response": {
+    "status_code": 200,
+    "body": {
+      "accepted_invalid_input": true
+    }
+  },
+  "coverage": {
+    "module": "submitPayment",
+    "case_type": "negative",
+    "executor": "api_script"
+  },
+  "duration_ms": 0,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/tc-ac303666.json"
+  ]
+}

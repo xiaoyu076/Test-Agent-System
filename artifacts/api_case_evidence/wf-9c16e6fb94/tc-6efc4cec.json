@@ -1,0 +1,54 @@
+{
+  "case_id": "tc-6efc4cec",
+  "module": "submitPayment",
+  "case_type": "negative",
+  "status": "passed",
+  "logs": [
+    "API case tc-6efc4cec passed with status 400"
+  ],
+  "response": {
+    "request": {
+      "method": "POST",
+      "path": "/payments",
+      "query": {},
+      "headers": {
+        "Content-Type": "application/json",
+        "X-Test-Env": "mock",
+        "X-Agent-Source": "test-agent-system",
+        "X-Negative-Case": "true",
+        "X-Payment-Channel": "mock-pay"
+      },
+      "payload": {
+        "amount": 100,
+        "user_token": "",
+        "payment_channel": "mock-pay",
+        "case_id": "tc-6efc4cec",
+        "module": "submitPayment",
+        "title": "Verify invalid input handling for submitPayment"
+      }
+    },
+    "status_code": 400,
+    "body": {
+      "ok": false,
+      "error": "negative input rejected"
+    },
+    "assertions": {
+      "expected_status_range": [
+        400,
+        499
+      ]
+    },
+    "environment_profile": "mock"
+  },
+  "coverage": {
+    "module": "submitPayment",
+    "case_type": "negative",
+    "executor": "api_script",
+    "profile": "mock"
+  },
+  "duration_ms": 1,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/wf-9c16e6fb94/tc-6efc4cec.json"
+  ]
+}

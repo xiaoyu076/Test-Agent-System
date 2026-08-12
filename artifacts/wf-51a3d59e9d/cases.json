@@ -1,0 +1,38 @@
+[
+  {
+    "case_id": "tc-2aaf7489",
+    "module": "??",
+    "title": "??????",
+    "case_type": "functional",
+    "priority": "P0",
+    "preconditions": [
+      "?????"
+    ],
+    "steps": [
+      "????"
+    ],
+    "test_data": [
+      "????"
+    ],
+    "expected_result": "??????",
+    "automatable": true
+  },
+  {
+    "case_id": "tc-a8e679f5",
+    "module": "??",
+    "title": "??????",
+    "case_type": "negative",
+    "priority": "P0",
+    "preconditions": [
+      "?????"
+    ],
+    "steps": [
+      "??????"
+    ],
+    "test_data": [
+      "??????"
+    ],
+    "expected_result": "???????????",
+    "automatable": true
+  }
+]

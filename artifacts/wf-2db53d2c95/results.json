@@ -1,0 +1,971 @@
+[
+  {
+    "run_id": "run-1195b111",
+    "case_id": "tc-03307708",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-03307708.png"
+    ],
+    "coverage": {
+      "module": "createOrder",
+      "case_type": "functional"
+    },
+    "duration_ms": 314,
+    "evidence": [
+      "trace/tc-03307708.log"
+    ]
+  },
+  {
+    "run_id": "run-4fc4479f",
+    "case_id": "tc-2807c2ce",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-2807c2ce.png"
+    ],
+    "coverage": {
+      "module": "createOrder",
+      "case_type": "negative"
+    },
+    "duration_ms": 102,
+    "evidence": [
+      "trace/tc-2807c2ce.log"
+    ]
+  },
+  {
+    "run_id": "run-17a43299",
+    "case_id": "tc-a82b94d5",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-a82b94d5.png"
+    ],
+    "coverage": {
+      "module": "createOrder",
+      "case_type": "boundary"
+    },
+    "duration_ms": 468,
+    "evidence": [
+      "trace/tc-a82b94d5.log"
+    ]
+  },
+  {
+    "run_id": "run-34855692",
+    "case_id": "tc-39716bd1",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-39716bd1.png"
+    ],
+    "coverage": {
+      "module": "queryPaymentStatus",
+      "case_type": "boundary"
+    },
+    "duration_ms": 96,
+    "evidence": [
+      "trace/tc-39716bd1.log"
+    ]
+  },
+  {
+    "run_id": "run-f2daa8d3",
+    "case_id": "tc-6ba7f6b9",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-6ba7f6b9.png"
+    ],
+    "coverage": {
+      "module": "queryPaymentStatus",
+      "case_type": "functional"
+    },
+    "duration_ms": 117,
+    "evidence": [
+      "trace/tc-6ba7f6b9.log"
+    ]
+  },
+  {
+    "run_id": "run-28b1ed1e",
+    "case_id": "tc-ad6a50c7",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-ad6a50c7.png"
+    ],
+    "coverage": {
+      "module": "queryPaymentStatus",
+      "case_type": "negative"
+    },
+    "duration_ms": 327,
+    "evidence": [
+      "trace/tc-ad6a50c7.log"
+    ]
+  },
+  {
+    "run_id": "run-94b4a280",
+    "case_id": "tc-bff73980",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-bff73980.png"
+    ],
+    "coverage": {
+      "module": "submitPayment",
+      "case_type": "functional"
+    },
+    "duration_ms": 255,
+    "evidence": [
+      "trace/tc-bff73980.log"
+    ]
+  },
+  {
+    "run_id": "run-fe5d61b1",
+    "case_id": "tc-cefc4f60",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-cefc4f60.png"
+    ],
+    "coverage": {
+      "module": "submitPayment",
+      "case_type": "negative"
+    },
+    "duration_ms": 428,
+    "evidence": [
+      "trace/tc-cefc4f60.log"
+    ]
+  },
+  {
+    "run_id": "run-b48cf7cc",
+    "case_id": "tc-d6c553cf",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-d6c553cf.png"
+    ],
+    "coverage": {
+      "module": "submitPayment",
+      "case_type": "boundary"
+    },
+    "duration_ms": 244,
+    "evidence": [
+      "trace/tc-d6c553cf.log"
+    ]
+  },
+  {
+    "run_id": "run-6a4487b9",
+    "case_id": "tc-1deb03a6",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-1deb03a6.png"
+    ],
+    "coverage": {
+      "module": "功能",
+      "case_type": "functional"
+    },
+    "duration_ms": 233,
+    "evidence": [
+      "trace/tc-1deb03a6.log"
+    ]
+  },
+  {
+    "run_id": "run-b4f827bd",
+    "case_id": "tc-684a367d",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-684a367d.png"
+    ],
+    "coverage": {
+      "module": "功能",
+      "case_type": "boundary"
+    },
+    "duration_ms": 392,
+    "evidence": [
+      "trace/tc-684a367d.log"
+    ]
+  },
+  {
+    "run_id": "run-7364de56",
+    "case_id": "tc-6b9dc2b1",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-6b9dc2b1.png"
+    ],
+    "coverage": {
+      "module": "功能",
+      "case_type": "negative"
+    },
+    "duration_ms": 309,
+    "evidence": [
+      "trace/tc-6b9dc2b1.log"
+    ]
+  },
+  {
+    "run_id": "run-b291772a",
+    "case_id": "tc-07837586",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-07837586.png"
+    ],
+    "coverage": {
+      "module": "接口说明",
+      "case_type": "boundary"
+    },
+    "duration_ms": 343,
+    "evidence": [
+      "trace/tc-07837586.log"
+    ]
+  },
+  {
+    "run_id": "run-41e55741",
+    "case_id": "tc-43d475a0",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-43d475a0.png"
+    ],
+    "coverage": {
+      "module": "接口说明",
+      "case_type": "functional"
+    },
+    "duration_ms": 319,
+    "evidence": [
+      "trace/tc-43d475a0.log"
+    ]
+  },
+  {
+    "run_id": "run-44a83e2e",
+    "case_id": "tc-f7e24a5d",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-f7e24a5d.png"
+    ],
+    "coverage": {
+      "module": "接口说明",
+      "case_type": "negative"
+    },
+    "duration_ms": 482,
+    "evidence": [
+      "trace/tc-f7e24a5d.log"
+    ]
+  },
+  {
+    "run_id": "run-d98da9cd",
+    "case_id": "tc-32871cf4",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-32871cf4.png"
+    ],
+    "coverage": {
+      "module": "支付接口应当返回清晰的错误信息",
+      "case_type": "functional"
+    },
+    "duration_ms": 91,
+    "evidence": [
+      "trace/tc-32871cf4.log"
+    ]
+  },
+  {
+    "run_id": "run-853ccc27",
+    "case_id": "tc-3ed82b26",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-3ed82b26.png"
+    ],
+    "coverage": {
+      "module": "支付接口应当返回清晰的错误信息",
+      "case_type": "boundary"
+    },
+    "duration_ms": 92,
+    "evidence": [
+      "trace/tc-3ed82b26.log"
+    ]
+  },
+  {
+    "run_id": "run-5d446029",
+    "case_id": "tc-ca6c7e86",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-ca6c7e86.png"
+    ],
+    "coverage": {
+      "module": "支付接口应当返回清晰的错误信息",
+      "case_type": "negative"
+    },
+    "duration_ms": 474,
+    "evidence": [
+      "trace/tc-ca6c7e86.log"
+    ]
+  },
+  {
+    "run_id": "run-cf731e7a",
+    "case_id": "tc-1ae1e40d",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-1ae1e40d.png"
+    ],
+    "coverage": {
+      "module": "支付超时",
+      "case_type": "functional"
+    },
+    "duration_ms": 277,
+    "evidence": [
+      "trace/tc-1ae1e40d.log"
+    ]
+  },
+  {
+    "run_id": "run-3aeefa96",
+    "case_id": "tc-9d63c08e",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-9d63c08e.png"
+    ],
+    "coverage": {
+      "module": "支付超时",
+      "case_type": "boundary"
+    },
+    "duration_ms": 304,
+    "evidence": [
+      "trace/tc-9d63c08e.log"
+    ]
+  },
+  {
+    "run_id": "run-f681f027",
+    "case_id": "tc-a838d5c4",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-a838d5c4.png"
+    ],
+    "coverage": {
+      "module": "支付超时",
+      "case_type": "negative"
+    },
+    "duration_ms": 285,
+    "evidence": [
+      "trace/tc-a838d5c4.log"
+    ]
+  },
+  {
+    "run_id": "run-3b8ff877",
+    "case_id": "tc-122fca1e",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-122fca1e.png"
+    ],
+    "coverage": {
+      "module": "支持支付成功、支付失败、超时重试",
+      "case_type": "negative"
+    },
+    "duration_ms": 153,
+    "evidence": [
+      "trace/tc-122fca1e.log"
+    ]
+  },
+  {
+    "run_id": "run-68a7080f",
+    "case_id": "tc-c4f8e6b9",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-c4f8e6b9.png"
+    ],
+    "coverage": {
+      "module": "支持支付成功、支付失败、超时重试",
+      "case_type": "boundary"
+    },
+    "duration_ms": 303,
+    "evidence": [
+      "trace/tc-c4f8e6b9.log"
+    ]
+  },
+  {
+    "run_id": "run-086998a3",
+    "case_id": "tc-e2bcbd0f",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-e2bcbd0f.png"
+    ],
+    "coverage": {
+      "module": "支持支付成功、支付失败、超时重试",
+      "case_type": "functional"
+    },
+    "duration_ms": 291,
+    "evidence": [
+      "trace/tc-e2bcbd0f.log"
+    ]
+  },
+  {
+    "run_id": "run-6a3e1372",
+    "case_id": "tc-0e004ffb",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-0e004ffb.png"
+    ],
+    "coverage": {
+      "module": "支持订单创建、金额校验、状态流转",
+      "case_type": "boundary"
+    },
+    "duration_ms": 368,
+    "evidence": [
+      "trace/tc-0e004ffb.log"
+    ]
+  },
+  {
+    "run_id": "run-cd0fac27",
+    "case_id": "tc-7720c689",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-7720c689.png"
+    ],
+    "coverage": {
+      "module": "支持订单创建、金额校验、状态流转",
+      "case_type": "negative"
+    },
+    "duration_ms": 121,
+    "evidence": [
+      "trace/tc-7720c689.log"
+    ]
+  },
+  {
+    "run_id": "run-76cc039b",
+    "case_id": "tc-f37b9069",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-f37b9069.png"
+    ],
+    "coverage": {
+      "module": "支持订单创建、金额校验、状态流转",
+      "case_type": "functional"
+    },
+    "duration_ms": 497,
+    "evidence": [
+      "trace/tc-f37b9069.log"
+    ]
+  },
+  {
+    "run_id": "run-e19f512b",
+    "case_id": "tc-42e9b6a1",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-42e9b6a1.png"
+    ],
+    "coverage": {
+      "module": "未登录用户不能支付",
+      "case_type": "functional"
+    },
+    "duration_ms": 313,
+    "evidence": [
+      "trace/tc-42e9b6a1.log"
+    ]
+  },
+  {
+    "run_id": "run-2edd5078",
+    "case_id": "tc-5f0c3846",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-5f0c3846.png"
+    ],
+    "coverage": {
+      "module": "未登录用户不能支付",
+      "case_type": "negative"
+    },
+    "duration_ms": 175,
+    "evidence": [
+      "trace/tc-5f0c3846.log"
+    ]
+  },
+  {
+    "run_id": "run-ea45f57a",
+    "case_id": "tc-d54c33ec",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-d54c33ec.png"
+    ],
+    "coverage": {
+      "module": "未登录用户不能支付",
+      "case_type": "boundary"
+    },
+    "duration_ms": 265,
+    "evidence": [
+      "trace/tc-d54c33ec.log"
+    ]
+  },
+  {
+    "run_id": "run-c9096347",
+    "case_id": "tc-2f6c452d",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-2f6c452d.png"
+    ],
+    "coverage": {
+      "module": "权限异常",
+      "case_type": "boundary"
+    },
+    "duration_ms": 219,
+    "evidence": [
+      "trace/tc-2f6c452d.log"
+    ]
+  },
+  {
+    "run_id": "run-3e0f6e96",
+    "case_id": "tc-54937e60",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-54937e60.png"
+    ],
+    "coverage": {
+      "module": "权限异常",
+      "case_type": "functional"
+    },
+    "duration_ms": 360,
+    "evidence": [
+      "trace/tc-54937e60.log"
+    ]
+  },
+  {
+    "run_id": "run-0694ed74",
+    "case_id": "tc-ad161130",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-ad161130.png"
+    ],
+    "coverage": {
+      "module": "权限异常",
+      "case_type": "negative"
+    },
+    "duration_ms": 100,
+    "evidence": [
+      "trace/tc-ad161130.log"
+    ]
+  },
+  {
+    "run_id": "run-9ed833fa",
+    "case_id": "tc-59852fc1",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-59852fc1.png"
+    ],
+    "coverage": {
+      "module": "用户登录后可以发起支付",
+      "case_type": "functional"
+    },
+    "duration_ms": 142,
+    "evidence": [
+      "trace/tc-59852fc1.log"
+    ]
+  },
+  {
+    "run_id": "run-fa134a85",
+    "case_id": "tc-c007ed01",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-c007ed01.png"
+    ],
+    "coverage": {
+      "module": "用户登录后可以发起支付",
+      "case_type": "negative"
+    },
+    "duration_ms": 150,
+    "evidence": [
+      "trace/tc-c007ed01.log"
+    ]
+  },
+  {
+    "run_id": "run-e424661a",
+    "case_id": "tc-cd4a77ee",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-cd4a77ee.png"
+    ],
+    "coverage": {
+      "module": "用户登录后可以发起支付",
+      "case_type": "boundary"
+    },
+    "duration_ms": 271,
+    "evidence": [
+      "trace/tc-cd4a77ee.log"
+    ]
+  },
+  {
+    "run_id": "run-7723423d",
+    "case_id": "tc-5dad01d6",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-5dad01d6.png"
+    ],
+    "coverage": {
+      "module": "规范",
+      "case_type": "negative"
+    },
+    "duration_ms": 389,
+    "evidence": [
+      "trace/tc-5dad01d6.log"
+    ]
+  },
+  {
+    "run_id": "run-42306c18",
+    "case_id": "tc-ba03e89d",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-ba03e89d.png"
+    ],
+    "coverage": {
+      "module": "规范",
+      "case_type": "boundary"
+    },
+    "duration_ms": 225,
+    "evidence": [
+      "trace/tc-ba03e89d.log"
+    ]
+  },
+  {
+    "run_id": "run-e72f6565",
+    "case_id": "tc-f0f6908c",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-f0f6908c.png"
+    ],
+    "coverage": {
+      "module": "规范",
+      "case_type": "functional"
+    },
+    "duration_ms": 409,
+    "evidence": [
+      "trace/tc-f0f6908c.log"
+    ]
+  },
+  {
+    "run_id": "run-7cecd111",
+    "case_id": "tc-0253493d",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-0253493d.png"
+    ],
+    "coverage": {
+      "module": "订单支付接口需求",
+      "case_type": "functional"
+    },
+    "duration_ms": 270,
+    "evidence": [
+      "trace/tc-0253493d.log"
+    ]
+  },
+  {
+    "run_id": "run-8ad8aabb",
+    "case_id": "tc-33d4d6aa",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-33d4d6aa.png"
+    ],
+    "coverage": {
+      "module": "订单支付接口需求",
+      "case_type": "boundary"
+    },
+    "duration_ms": 452,
+    "evidence": [
+      "trace/tc-33d4d6aa.log"
+    ]
+  },
+  {
+    "run_id": "run-e64badd2",
+    "case_id": "tc-c0fb39de",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-c0fb39de.png"
+    ],
+    "coverage": {
+      "module": "订单支付接口需求",
+      "case_type": "negative"
+    },
+    "duration_ms": 461,
+    "evidence": [
+      "trace/tc-c0fb39de.log"
+    ]
+  },
+  {
+    "run_id": "run-c972bec8",
+    "case_id": "tc-2ceb6a3b",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-2ceb6a3b.png"
+    ],
+    "coverage": {
+      "module": "边界金额输入",
+      "case_type": "functional"
+    },
+    "duration_ms": 422,
+    "evidence": [
+      "trace/tc-2ceb6a3b.log"
+    ]
+  },
+  {
+    "run_id": "run-a2e3e660",
+    "case_id": "tc-7ac639d4",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-7ac639d4.png"
+    ],
+    "coverage": {
+      "module": "边界金额输入",
+      "case_type": "boundary"
+    },
+    "duration_ms": 427,
+    "evidence": [
+      "trace/tc-7ac639d4.log"
+    ]
+  },
+  {
+    "run_id": "run-7e350ce7",
+    "case_id": "tc-b1c0c7e9",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-b1c0c7e9.png"
+    ],
+    "coverage": {
+      "module": "边界金额输入",
+      "case_type": "negative"
+    },
+    "duration_ms": 147,
+    "evidence": [
+      "trace/tc-b1c0c7e9.log"
+    ]
+  },
+  {
+    "run_id": "run-c5a7d98b",
+    "case_id": "tc-03d1b799",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-03d1b799.png"
+    ],
+    "coverage": {
+      "module": "金额必须大于 0",
+      "case_type": "boundary"
+    },
+    "duration_ms": 377,
+    "evidence": [
+      "trace/tc-03d1b799.log"
+    ]
+  },
+  {
+    "run_id": "run-2969914a",
+    "case_id": "tc-43d16ac1",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-43d16ac1.png"
+    ],
+    "coverage": {
+      "module": "金额必须大于 0",
+      "case_type": "negative"
+    },
+    "duration_ms": 387,
+    "evidence": [
+      "trace/tc-43d16ac1.log"
+    ]
+  },
+  {
+    "run_id": "run-c2364633",
+    "case_id": "tc-91eff3d6",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-91eff3d6.png"
+    ],
+    "coverage": {
+      "module": "金额必须大于 0",
+      "case_type": "functional"
+    },
+    "duration_ms": 405,
+    "evidence": [
+      "trace/tc-91eff3d6.log"
+    ]
+  },
+  {
+    "run_id": "run-2872073e",
+    "case_id": "tc-514b51c3",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-514b51c3.png"
+    ],
+    "coverage": {
+      "module": "风险",
+      "case_type": "negative"
+    },
+    "duration_ms": 189,
+    "evidence": [
+      "trace/tc-514b51c3.log"
+    ]
+  },
+  {
+    "run_id": "run-783bd71f",
+    "case_id": "tc-7c150095",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-7c150095.png"
+    ],
+    "coverage": {
+      "module": "风险",
+      "case_type": "boundary"
+    },
+    "duration_ms": 160,
+    "evidence": [
+      "trace/tc-7c150095.log"
+    ]
+  },
+  {
+    "run_id": "run-6a7ade95",
+    "case_id": "tc-fc449fc6",
+    "status": "blocked",
+    "logs": [
+      "ConnectionError: test environment unavailable"
+    ],
+    "screenshots": [
+      "evidence/tc-fc449fc6.png"
+    ],
+    "coverage": {
+      "module": "风险",
+      "case_type": "functional"
+    },
+    "duration_ms": 315,
+    "evidence": [
+      "trace/tc-fc449fc6.log"
+    ]
+  }
+]

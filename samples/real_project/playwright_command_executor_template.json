@@ -1,0 +1,19 @@
+{
+  "timeout_seconds": 180,
+  "working_dir": ".",
+  "artifact_dir": "artifacts/playwright_evidence/{run_id}",
+  "default_command": [
+    "python",
+    "-m",
+    "pytest",
+    "tests/ui",
+    "--case-id", "{case_id}",
+    "--module-name", "{module}",
+    "--case-type", "{case_type}",
+    "--artifact-path", "{artifact_path}",
+    "--browser",
+    "chromium",
+    "-q"
+  ],
+  "commands": {}
+}

@@ -1,0 +1,179 @@
+[
+  {
+    "run_id": "run-4c7840a9",
+    "case_id": "tc-44f6da64",
+    "status": "passed",
+    "logs": [
+      "Case passed with expected output."
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "createOrder",
+      "case_type": "functional"
+    },
+    "duration_ms": 483,
+    "evidence": [],
+    "command": [],
+    "exit_code": null
+  },
+  {
+    "run_id": "run-11f86aa8",
+    "case_id": "tc-ae96b2eb",
+    "status": "failed",
+    "logs": [
+      "AssertionError: boundary input was accepted unexpectedly"
+    ],
+    "screenshots": [
+      "evidence/tc-ae96b2eb.png"
+    ],
+    "coverage": {
+      "module": "createOrder",
+      "case_type": "boundary"
+    },
+    "duration_ms": 430,
+    "evidence": [
+      "trace/tc-ae96b2eb.log"
+    ],
+    "command": [],
+    "exit_code": null
+  },
+  {
+    "run_id": "run-aa8fd854",
+    "case_id": "tc-cc232e09",
+    "status": "failed",
+    "logs": [
+      "AssertionError: expected validation failure but received success response"
+    ],
+    "screenshots": [
+      "evidence/tc-cc232e09.png"
+    ],
+    "coverage": {
+      "module": "createOrder",
+      "case_type": "negative"
+    },
+    "duration_ms": 287,
+    "evidence": [
+      "trace/tc-cc232e09.log"
+    ],
+    "command": [],
+    "exit_code": null
+  },
+  {
+    "run_id": "run-a93ad198",
+    "case_id": "tc-4dc002f0",
+    "status": "failed",
+    "logs": [
+      "AssertionError: boundary input was accepted unexpectedly"
+    ],
+    "screenshots": [
+      "evidence/tc-4dc002f0.png"
+    ],
+    "coverage": {
+      "module": "queryPaymentStatus",
+      "case_type": "boundary"
+    },
+    "duration_ms": 240,
+    "evidence": [
+      "trace/tc-4dc002f0.log"
+    ],
+    "command": [],
+    "exit_code": null
+  },
+  {
+    "run_id": "run-dcdaca29",
+    "case_id": "tc-949cdd6d",
+    "status": "passed",
+    "logs": [
+      "Case passed with expected output."
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "queryPaymentStatus",
+      "case_type": "functional"
+    },
+    "duration_ms": 233,
+    "evidence": [],
+    "command": [],
+    "exit_code": null
+  },
+  {
+    "run_id": "run-9b5cc1ad",
+    "case_id": "tc-cade573c",
+    "status": "failed",
+    "logs": [
+      "AssertionError: expected validation failure but received success response"
+    ],
+    "screenshots": [
+      "evidence/tc-cade573c.png"
+    ],
+    "coverage": {
+      "module": "queryPaymentStatus",
+      "case_type": "negative"
+    },
+    "duration_ms": 218,
+    "evidence": [
+      "trace/tc-cade573c.log"
+    ],
+    "command": [],
+    "exit_code": null
+  },
+  {
+    "run_id": "run-3f02e045",
+    "case_id": "tc-106b7d5c",
+    "status": "failed",
+    "logs": [
+      "AssertionError: boundary input was accepted unexpectedly"
+    ],
+    "screenshots": [
+      "evidence/tc-106b7d5c.png"
+    ],
+    "coverage": {
+      "module": "submitPayment",
+      "case_type": "boundary"
+    },
+    "duration_ms": 442,
+    "evidence": [
+      "trace/tc-106b7d5c.log"
+    ],
+    "command": [],
+    "exit_code": null
+  },
+  {
+    "run_id": "run-e368a881",
+    "case_id": "tc-2e8b6415",
+    "status": "failed",
+    "logs": [
+      "AssertionError: expected validation failure but received success response"
+    ],
+    "screenshots": [
+      "evidence/tc-2e8b6415.png"
+    ],
+    "coverage": {
+      "module": "submitPayment",
+      "case_type": "negative"
+    },
+    "duration_ms": 477,
+    "evidence": [
+      "trace/tc-2e8b6415.log"
+    ],
+    "command": [],
+    "exit_code": null
+  },
+  {
+    "run_id": "run-9acf0d4d",
+    "case_id": "tc-6f7bf125",
+    "status": "passed",
+    "logs": [
+      "Case passed with expected output."
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "submitPayment",
+      "case_type": "functional"
+    },
+    "duration_ms": 124,
+    "evidence": [],
+    "command": [],
+    "exit_code": null
+  }
+]

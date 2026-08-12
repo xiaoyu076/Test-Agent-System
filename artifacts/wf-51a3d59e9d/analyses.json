@@ -1,0 +1,28 @@
+[
+  {
+    "run_id": "run-3fdb3394",
+    "case_id": "tc-a8e679f5",
+    "root_cause": "product",
+    "confidence": 0.91,
+    "defect_attribution": "????????",
+    "regression_suggestion": "????????",
+    "summary": "????????",
+    "similar_defects": [
+      {
+        "defect_id": "BUG-PAY-001",
+        "title": "支付接口未拒绝空 token 请求",
+        "score": 0.65,
+        "matched_reasons": [
+          "用例类型匹配",
+          "归因类型一致",
+          "日志关键词匹配：assertionerror, validation"
+        ],
+        "root_cause": "product",
+        "status": "closed",
+        "owner": "支付服务负责人",
+        "resolution": "补充 token 非空校验和统一错误码。",
+        "regression_advice": "优先回归未登录支付、空 token、过期 token 三类场景。"
+      }
+    ]
+  }
+]

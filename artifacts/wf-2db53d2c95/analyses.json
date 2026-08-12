@@ -1,0 +1,461 @@
+[
+  {
+    "run_id": "run-1195b111",
+    "case_id": "tc-03307708",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-03307708 / Verify normal flow of createOrder classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-4fc4479f",
+    "case_id": "tc-2807c2ce",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-2807c2ce / Verify invalid input handling for createOrder classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-17a43299",
+    "case_id": "tc-a82b94d5",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-a82b94d5 / Verify boundary values for createOrder classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-34855692",
+    "case_id": "tc-39716bd1",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-39716bd1 / Verify boundary values for queryPaymentStatus classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-f2daa8d3",
+    "case_id": "tc-6ba7f6b9",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-6ba7f6b9 / Verify normal flow of queryPaymentStatus classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-28b1ed1e",
+    "case_id": "tc-ad6a50c7",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-ad6a50c7 / Verify invalid input handling for queryPaymentStatus classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-94b4a280",
+    "case_id": "tc-bff73980",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-bff73980 / Verify normal flow of submitPayment classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-fe5d61b1",
+    "case_id": "tc-cefc4f60",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-cefc4f60 / Verify invalid input handling for submitPayment classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-b48cf7cc",
+    "case_id": "tc-d6c553cf",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-d6c553cf / Verify boundary values for submitPayment classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-6a4487b9",
+    "case_id": "tc-1deb03a6",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-1deb03a6 / Verify normal flow of 功能 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-b4f827bd",
+    "case_id": "tc-684a367d",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-684a367d / Verify boundary values for 功能 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-7364de56",
+    "case_id": "tc-6b9dc2b1",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-6b9dc2b1 / Verify invalid input handling for 功能 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-b291772a",
+    "case_id": "tc-07837586",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-07837586 / Verify boundary values for 接口说明 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-41e55741",
+    "case_id": "tc-43d475a0",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-43d475a0 / Verify normal flow of 接口说明 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-44a83e2e",
+    "case_id": "tc-f7e24a5d",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-f7e24a5d / Verify invalid input handling for 接口说明 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-d98da9cd",
+    "case_id": "tc-32871cf4",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-32871cf4 / Verify normal flow of 支付接口应当返回清晰的错误信息 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-853ccc27",
+    "case_id": "tc-3ed82b26",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-3ed82b26 / Verify boundary values for 支付接口应当返回清晰的错误信息 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-5d446029",
+    "case_id": "tc-ca6c7e86",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-ca6c7e86 / Verify invalid input handling for 支付接口应当返回清晰的错误信息 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-cf731e7a",
+    "case_id": "tc-1ae1e40d",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-1ae1e40d / Verify normal flow of 支付超时 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-3aeefa96",
+    "case_id": "tc-9d63c08e",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-9d63c08e / Verify boundary values for 支付超时 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-f681f027",
+    "case_id": "tc-a838d5c4",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-a838d5c4 / Verify invalid input handling for 支付超时 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-3b8ff877",
+    "case_id": "tc-122fca1e",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-122fca1e / Verify invalid input handling for 支持支付成功、支付失败、超时重试 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-68a7080f",
+    "case_id": "tc-c4f8e6b9",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-c4f8e6b9 / Verify boundary values for 支持支付成功、支付失败、超时重试 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-086998a3",
+    "case_id": "tc-e2bcbd0f",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-e2bcbd0f / Verify normal flow of 支持支付成功、支付失败、超时重试 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-6a3e1372",
+    "case_id": "tc-0e004ffb",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-0e004ffb / Verify boundary values for 支持订单创建、金额校验、状态流转 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-cd0fac27",
+    "case_id": "tc-7720c689",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-7720c689 / Verify invalid input handling for 支持订单创建、金额校验、状态流转 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-76cc039b",
+    "case_id": "tc-f37b9069",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-f37b9069 / Verify normal flow of 支持订单创建、金额校验、状态流转 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-e19f512b",
+    "case_id": "tc-42e9b6a1",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-42e9b6a1 / Verify normal flow of 未登录用户不能支付 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-2edd5078",
+    "case_id": "tc-5f0c3846",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-5f0c3846 / Verify invalid input handling for 未登录用户不能支付 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-ea45f57a",
+    "case_id": "tc-d54c33ec",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-d54c33ec / Verify boundary values for 未登录用户不能支付 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-c9096347",
+    "case_id": "tc-2f6c452d",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-2f6c452d / Verify boundary values for 权限异常 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-3e0f6e96",
+    "case_id": "tc-54937e60",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-54937e60 / Verify normal flow of 权限异常 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-0694ed74",
+    "case_id": "tc-ad161130",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-ad161130 / Verify invalid input handling for 权限异常 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-9ed833fa",
+    "case_id": "tc-59852fc1",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-59852fc1 / Verify normal flow of 用户登录后可以发起支付 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-fa134a85",
+    "case_id": "tc-c007ed01",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-c007ed01 / Verify invalid input handling for 用户登录后可以发起支付 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-e424661a",
+    "case_id": "tc-cd4a77ee",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-cd4a77ee / Verify boundary values for 用户登录后可以发起支付 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-7723423d",
+    "case_id": "tc-5dad01d6",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-5dad01d6 / Verify invalid input handling for 规范 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-42306c18",
+    "case_id": "tc-ba03e89d",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-ba03e89d / Verify boundary values for 规范 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-e72f6565",
+    "case_id": "tc-f0f6908c",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-f0f6908c / Verify normal flow of 规范 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-7cecd111",
+    "case_id": "tc-0253493d",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-0253493d / Verify normal flow of 订单支付接口需求 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-8ad8aabb",
+    "case_id": "tc-33d4d6aa",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-33d4d6aa / Verify boundary values for 订单支付接口需求 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-e64badd2",
+    "case_id": "tc-c0fb39de",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-c0fb39de / Verify invalid input handling for 订单支付接口需求 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-c972bec8",
+    "case_id": "tc-2ceb6a3b",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-2ceb6a3b / Verify normal flow of 边界金额输入 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-a2e3e660",
+    "case_id": "tc-7ac639d4",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-7ac639d4 / Verify boundary values for 边界金额输入 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-7e350ce7",
+    "case_id": "tc-b1c0c7e9",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-b1c0c7e9 / Verify invalid input handling for 边界金额输入 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-c5a7d98b",
+    "case_id": "tc-03d1b799",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-03d1b799 / Verify boundary values for 金额必须大于 0 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-2969914a",
+    "case_id": "tc-43d16ac1",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-43d16ac1 / Verify invalid input handling for 金额必须大于 0 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-c2364633",
+    "case_id": "tc-91eff3d6",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-91eff3d6 / Verify normal flow of 金额必须大于 0 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-2872073e",
+    "case_id": "tc-514b51c3",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-514b51c3 / Verify invalid input handling for 风险 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-783bd71f",
+    "case_id": "tc-7c150095",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-7c150095 / Verify boundary values for 风险 classified as environment with confidence 0.94"
+  },
+  {
+    "run_id": "run-6a7ade95",
+    "case_id": "tc-fc449fc6",
+    "root_cause": "environment",
+    "confidence": 0.94,
+    "defect_attribution": "The run failed because the environment or probe timed out.",
+    "regression_suggestion": "Check environment availability, timeouts, and deployment state before rerunning.",
+    "summary": "tc-fc449fc6 / Verify normal flow of 风险 classified as environment with confidence 0.94"
+  }
+]

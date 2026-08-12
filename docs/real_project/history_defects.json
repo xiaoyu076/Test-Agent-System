@@ -1,0 +1,13 @@
+[
+  {
+    "defect_id": "REAL-DEFECT-001",
+    "title": "真实项目历史缺陷样例：支付接口鉴权失败",
+    "module": "submitPayment",
+    "case_type": "negative",
+    "root_cause": "auth",
+    "log_keywords": ["AuthError", "401", "token"],
+    "status": "closed",
+    "owner": "qa-owner",
+    "regression_advice": "重点回归无 token、过期 token、越权支付场景。"
+  }
+]

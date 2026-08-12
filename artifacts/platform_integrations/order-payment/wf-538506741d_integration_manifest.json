@@ -1,0 +1,19 @@
+{
+  "project_id": "order-payment",
+  "run_id": "wf-538506741d",
+  "generated_at": "2026-08-10T13:49:29.507039+00:00",
+  "request_spec": "artifacts\\platform_integrations\\order-payment\\wf-538506741d_request_specs.json",
+  "request_count": 3,
+  "email_spec_count": 1,
+  "connectors": [
+    "dashboard",
+    "feishu",
+    "jira",
+    "tapd",
+    "wecom",
+    "zentao",
+    "email"
+  ],
+  "dry_run": true,
+  "note": "当前只生成脱敏后的真实平台请求规格，不直接发送请求，也不落真实 token。"
+}

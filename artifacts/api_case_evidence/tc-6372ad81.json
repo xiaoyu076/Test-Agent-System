@@ -1,0 +1,25 @@
+{
+  "case_id": "tc-6372ad81",
+  "module": "queryPaymentStatus",
+  "case_type": "negative",
+  "status": "failed",
+  "logs": [
+    "AssertionError: validation failed for tc-6372ad81"
+  ],
+  "response": {
+    "status_code": 200,
+    "body": {
+      "accepted_invalid_input": true
+    }
+  },
+  "coverage": {
+    "module": "queryPaymentStatus",
+    "case_type": "negative",
+    "executor": "api_script"
+  },
+  "duration_ms": 0,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/tc-6372ad81.json"
+  ]
+}

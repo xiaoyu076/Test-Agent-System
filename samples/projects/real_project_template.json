@@ -1,0 +1,25 @@
+{
+  "project_id": "real-project",
+  "project_name": "真实项目名称",
+  "description": "用于真实项目落地的项目级配置模板。",
+  "input": "docs/real_project/requirements.md",
+  "output_dir": "artifacts/projects/real-project",
+  "batch_size": 4,
+  "executor": "command",
+  "executor_config": "samples/real_project/real_api_command_executor_template.json",
+  "failure_rules": "test_agent_system/rules/failure_rules.json",
+  "history_defects": "docs/real_project/history_defects.json",
+  "report_profile": "test_agent_system/rules/report_profile.json",
+  "verify_after_run": true,
+  "archive": {
+    "enabled": true,
+    "archive_root": "artifacts/archive",
+    "keep_files": [
+      "summary.json",
+      "report.md",
+      "workflow_trace.json",
+      "quality_review.json",
+      "defect_candidates.json"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "case_id": "tc-c0df649a",
+  "module": "createOrder",
+  "case_type": "boundary",
+  "status": "failed",
+  "logs": [
+    "AssertionError: boundary check failed for tc-c0df649a"
+  ],
+  "response": {
+    "request": {
+      "method": "POST",
+      "path": "/orders",
+      "payload": {
+        "case_id": "tc-c0df649a",
+        "module": "createOrder",
+        "title": "Verify boundary values for createOrder",
+        "amount": 0,
+        "user_token": "valid-token"
+      }
+    },
+    "status_code": 200,
+    "body": {
+      "boundary_accepted": true
+    }
+  },
+  "coverage": {
+    "module": "createOrder",
+    "case_type": "boundary",
+    "executor": "api_script"
+  },
+  "duration_ms": 0,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/tc-c0df649a.json"
+  ]
+}

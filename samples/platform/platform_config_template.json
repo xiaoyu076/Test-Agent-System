@@ -1,0 +1,24 @@
+{
+  "project_id": "your-project-id",
+  "project_name": "你的项目名称",
+  "artifacts_root": "artifacts",
+  "archive_root": "artifacts/archive",
+  "platform_output_root": "artifacts/platform",
+  "issue_tracker": {
+    "name": "jira_or_zentao_or_tapd",
+    "issue_type": "bug",
+    "default_priority": "medium",
+    "default_status": "open"
+  },
+  "report_channels": [
+    {
+      "name": "local_markdown",
+      "type": "file",
+      "path": "artifacts/platform/latest_report_push.md"
+    }
+  ],
+  "trend": {
+    "include_archived": true,
+    "include_active_runs": true
+  }
+}

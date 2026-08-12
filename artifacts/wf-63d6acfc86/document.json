@@ -1,0 +1,41 @@
+{
+  "doc_id": "doc-2a469e95",
+  "source_name": "requirements.md",
+  "title": "订单支付接口需求",
+  "raw_text": "# 订单支付接口需求\n\n## 功能\n\n- 用户登录后可以发起支付\n- 支持订单创建、金额校验、状态流转\n- 支持支付成功、支付失败、超时重试\n\n## 规范\n\n- 金额必须大于 0\n- 未登录用户不能支付\n- 支付接口应当返回清晰的错误信息\n\n## 风险\n\n- 支付超时\n- 权限异常\n- 边界金额输入\n\n## 接口说明\n\n- createOrder\n- submitPayment\n- queryPaymentStatus\n\n",
+  "doc_type": "requirements",
+  "modules": [
+    "createOrder",
+    "submitPayment",
+    "queryPaymentStatus"
+  ],
+  "rules": [
+    "- 金额必须大于 0",
+    "- 支付接口应当返回清晰的错误信息",
+    "金额必须大于 0",
+    "未登录用户不能支付",
+    "支付接口应当返回清晰的错误信息"
+  ],
+  "risks": [
+    "支付超时",
+    "权限异常",
+    "边界金额输入",
+    "auth",
+    "payment",
+    "order",
+    "environment",
+    "negative",
+    "boundary"
+  ],
+  "keywords": [
+    "登录",
+    "权限",
+    "payment",
+    "支付",
+    "order",
+    "订单",
+    "超时",
+    "异常",
+    "边界"
+  ]
+}

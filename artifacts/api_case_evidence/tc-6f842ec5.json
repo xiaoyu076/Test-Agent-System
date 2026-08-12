@@ -1,0 +1,25 @@
+{
+  "case_id": "tc-6f842ec5",
+  "module": "createOrder",
+  "case_type": "functional",
+  "status": "passed",
+  "logs": [
+    "API case tc-6f842ec5 passed for module createOrder"
+  ],
+  "response": {
+    "status_code": 200,
+    "body": {
+      "ok": true
+    }
+  },
+  "coverage": {
+    "module": "createOrder",
+    "case_type": "functional",
+    "executor": "api_script"
+  },
+  "duration_ms": 0,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/tc-6f842ec5.json"
+  ]
+}

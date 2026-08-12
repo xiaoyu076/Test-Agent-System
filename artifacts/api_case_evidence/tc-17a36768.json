@@ -1,0 +1,36 @@
+{
+  "case_id": "tc-17a36768",
+  "module": "createOrder",
+  "case_type": "negative",
+  "status": "failed",
+  "logs": [
+    "AssertionError: validation failed for tc-17a36768"
+  ],
+  "response": {
+    "request": {
+      "method": "POST",
+      "path": "/orders",
+      "payload": {
+        "case_id": "tc-17a36768",
+        "module": "createOrder",
+        "title": "Verify invalid input handling for createOrder",
+        "amount": 100,
+        "user_token": ""
+      }
+    },
+    "status_code": 200,
+    "body": {
+      "accepted_invalid_input": true
+    }
+  },
+  "coverage": {
+    "module": "createOrder",
+    "case_type": "negative",
+    "executor": "api_script"
+  },
+  "duration_ms": 0,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/tc-17a36768.json"
+  ]
+}

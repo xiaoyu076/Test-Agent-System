@@ -1,0 +1,52 @@
+{
+  "active_profile": "dev",
+  "profiles": {
+    "dev": {
+      "base_url": "https://dev-api.example.com",
+      "timeout_seconds": 10,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-Test-Env": "dev"
+      },
+      "token": "${API_TOKEN}",
+      "hooks": {
+        "setup": [
+          ["python", "tests/setup_test_data.py", "--case-id", "{case_id}", "--module", "{module}"]
+        ],
+        "teardown": [
+          ["python", "tests/cleanup_test_data.py", "--case-id", "{case_id}", "--module", "{module}"]
+        ]
+      }
+    },
+    "staging": {
+      "base_url": "https://staging-api.example.com",
+      "timeout_seconds": 15,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-Test-Env": "staging"
+      },
+      "token": "${API_TOKEN}",
+      "hooks": {
+        "setup": [],
+        "teardown": []
+      }
+    }
+  },
+  "endpoints": {
+    "createOrder": {
+      "method": "POST",
+      "path": "/orders"
+    },
+    "submitPayment": {
+      "method": "POST",
+      "path": "/payments"
+    },
+    "queryPaymentStatus": {
+      "method": "GET",
+      "path": "/payments/{payment_id}",
+      "query": {
+        "case_id": "{case_id}"
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "run_id": "run-b3be13fc",
+    "case_id": "tc-179bb56b",
+    "root_cause": "product",
+    "confidence": 0.88,
+    "defect_attribution": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+    "regression_suggestion": "复核需求中的边界规则，修复后补充回归用例。",
+    "summary": "tc-179bb56b / Verify boundary values for createOrder classified as product with confidence 0.88"
+  },
+  {
+    "run_id": "run-61c2f902",
+    "case_id": "tc-77a7f06c",
+    "root_cause": "product",
+    "confidence": 0.91,
+    "defect_attribution": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+    "regression_suggestion": "补充或修正服务端/前端校验逻辑，然后重新执行该反向用例。",
+    "summary": "tc-77a7f06c / Verify invalid input handling for createOrder classified as product with confidence 0.91"
+  },
+  {
+    "run_id": "run-680bb873",
+    "case_id": "tc-6eaf9b48",
+    "root_cause": "product",
+    "confidence": 0.91,
+    "defect_attribution": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+    "regression_suggestion": "补充或修正服务端/前端校验逻辑，然后重新执行该反向用例。",
+    "summary": "tc-6eaf9b48 / Verify invalid input handling for queryPaymentStatus classified as product with confidence 0.91"
+  },
+  {
+    "run_id": "run-eb9f8c3a",
+    "case_id": "tc-adedd601",
+    "root_cause": "product",
+    "confidence": 0.88,
+    "defect_attribution": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+    "regression_suggestion": "复核需求中的边界规则，修复后补充回归用例。",
+    "summary": "tc-adedd601 / Verify boundary values for queryPaymentStatus classified as product with confidence 0.88"
+  },
+  {
+    "run_id": "run-6817b43e",
+    "case_id": "tc-a024d190",
+    "root_cause": "product",
+    "confidence": 0.88,
+    "defect_attribution": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+    "regression_suggestion": "复核需求中的边界规则，修复后补充回归用例。",
+    "summary": "tc-a024d190 / Verify boundary values for submitPayment classified as product with confidence 0.88"
+  },
+  {
+    "run_id": "run-2462ac35",
+    "case_id": "tc-cf6fe5ca",
+    "root_cause": "product",
+    "confidence": 0.91,
+    "defect_attribution": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+    "regression_suggestion": "补充或修正服务端/前端校验逻辑，然后重新执行该反向用例。",
+    "summary": "tc-cf6fe5ca / Verify invalid input handling for submitPayment classified as product with confidence 0.91"
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "run_id": "run-a14a0710",
+    "case_id": "tc-02ab8005",
+    "status": "failed",
+    "logs": [
+      "AssertionError: validation failed for tc-02ab8005"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "createOrder",
+      "case_type": "negative",
+      "executor": "command"
+    },
+    "duration_ms": 37,
+    "evidence": [],
+    "command": [
+      "python",
+      "-c",
+      "import sys; print('AssertionError: validation failed for tc-02ab8005', file=sys.stderr); sys.exit(1)"
+    ],
+    "exit_code": 1
+  },
+  {
+    "run_id": "run-2dd0ff56",
+    "case_id": "tc-217b6cc5",
+    "status": "passed",
+    "logs": [
+      "functional tc-217b6cc5 passed"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "createOrder",
+      "case_type": "functional",
+      "executor": "command"
+    },
+    "duration_ms": 32,
+    "evidence": [],
+    "command": [
+      "python",
+      "-c",
+      "print('functional tc-217b6cc5 passed')"
+    ],
+    "exit_code": 0
+  },
+  {
+    "run_id": "run-3463b3cc",
+    "case_id": "tc-ceb190fd",
+    "status": "failed",
+    "logs": [
+      "AssertionError: boundary check failed for tc-ceb190fd"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "createOrder",
+      "case_type": "boundary",
+      "executor": "command"
+    },
+    "duration_ms": 33,
+    "evidence": [],
+    "command": [
+      "python",
+      "-c",
+      "import sys; print('AssertionError: boundary check failed for tc-ceb190fd', file=sys.stderr); sys.exit(1)"
+    ],
+    "exit_code": 1
+  },
+  {
+    "run_id": "run-ffc2c616",
+    "case_id": "tc-3622d685",
+    "status": "failed",
+    "logs": [
+      "AssertionError: boundary check failed for tc-3622d685"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "queryPaymentStatus",
+      "case_type": "boundary",
+      "executor": "command"
+    },
+    "duration_ms": 33,
+    "evidence": [],
+    "command": [
+      "python",
+      "-c",
+      "import sys; print('AssertionError: boundary check failed for tc-3622d685', file=sys.stderr); sys.exit(1)"
+    ],
+    "exit_code": 1
+  },
+  {
+    "run_id": "run-e72acc43",
+    "case_id": "tc-8bb97681",
+    "status": "failed",
+    "logs": [
+      "AssertionError: validation failed for tc-8bb97681"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "queryPaymentStatus",
+      "case_type": "negative",
+      "executor": "command"
+    },
+    "duration_ms": 34,
+    "evidence": [],
+    "command": [
+      "python",
+      "-c",
+      "import sys; print('AssertionError: validation failed for tc-8bb97681', file=sys.stderr); sys.exit(1)"
+    ],
+    "exit_code": 1
+  },
+  {
+    "run_id": "run-8743f65a",
+    "case_id": "tc-f54e2345",
+    "status": "passed",
+    "logs": [
+      "functional tc-f54e2345 passed"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "queryPaymentStatus",
+      "case_type": "functional",
+      "executor": "command"
+    },
+    "duration_ms": 31,
+    "evidence": [],
+    "command": [
+      "python",
+      "-c",
+      "print('functional tc-f54e2345 passed')"
+    ],
+    "exit_code": 0
+  },
+  {
+    "run_id": "run-f95a4af2",
+    "case_id": "tc-4513adc4",
+    "status": "failed",
+    "logs": [
+      "AssertionError: boundary check failed for tc-4513adc4"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "submitPayment",
+      "case_type": "boundary",
+      "executor": "command"
+    },
+    "duration_ms": 31,
+    "evidence": [],
+    "command": [
+      "python",
+      "-c",
+      "import sys; print('AssertionError: boundary check failed for tc-4513adc4', file=sys.stderr); sys.exit(1)"
+    ],
+    "exit_code": 1
+  },
+  {
+    "run_id": "run-d8310000",
+    "case_id": "tc-4fc0dd7f",
+    "status": "failed",
+    "logs": [
+      "AssertionError: validation failed for tc-4fc0dd7f"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "submitPayment",
+      "case_type": "negative",
+      "executor": "command"
+    },
+    "duration_ms": 30,
+    "evidence": [],
+    "command": [
+      "python",
+      "-c",
+      "import sys; print('AssertionError: validation failed for tc-4fc0dd7f', file=sys.stderr); sys.exit(1)"
+    ],
+    "exit_code": 1
+  },
+  {
+    "run_id": "run-cc8d33a4",
+    "case_id": "tc-bb7d06bb",
+    "status": "passed",
+    "logs": [
+      "functional tc-bb7d06bb passed"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "submitPayment",
+      "case_type": "functional",
+      "executor": "command"
+    },
+    "duration_ms": 33,
+    "evidence": [],
+    "command": [
+      "python",
+      "-c",
+      "print('functional tc-bb7d06bb passed')"
+    ],
+    "exit_code": 0
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "project_id": "order-payment",
+  "project_name": "订单支付接口",
+  "artifacts_root": "artifacts",
+  "archive_root": "artifacts/archive",
+  "platform_output_root": "artifacts/platform",
+  "issue_tracker": {
+    "name": "local_issue_queue",
+    "issue_type": "bug",
+    "default_priority": "medium",
+    "default_status": "open"
+  },
+  "report_channels": [
+    {
+      "name": "local_markdown",
+      "type": "file",
+      "path": "artifacts/platform/latest_report_push.md"
+    },
+    {
+      "name": "local_manifest",
+      "type": "file",
+      "path": "artifacts/platform/latest_report_push.json"
+    }
+  ],
+  "trend": {
+    "include_archived": true,
+    "include_active_runs": true
+  }
+}

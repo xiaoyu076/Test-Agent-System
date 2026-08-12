@@ -1,0 +1,20 @@
+{
+  "project_id": "order-payment",
+  "run_id": "wf-396b4a97b6",
+  "artifact_dir": "artifacts\\wf-396b4a97b6",
+  "output_dir": "artifacts\\platform\\order-payment",
+  "generated_at": "2026-08-10T13:41:57.433754+00:00",
+  "files": {
+    "issues": "artifacts\\platform\\order-payment\\wf-396b4a97b6_issues.json",
+    "report_push": "artifacts\\platform\\order-payment\\wf-396b4a97b6_report_push.json",
+    "trend_json": "artifacts\\platform\\order-payment\\trend_dashboard.json",
+    "trend_csv": "artifacts\\platform\\order-payment\\trend_dashboard.csv",
+    "trend_md": "artifacts\\platform\\order-payment\\trend_dashboard.md"
+  },
+  "counts": {
+    "issue_payload_count": 8,
+    "run_count": 15,
+    "candidate_total": 2,
+    "failure_total": 93
+  }
+}

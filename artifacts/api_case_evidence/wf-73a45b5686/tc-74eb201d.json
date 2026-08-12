@@ -1,0 +1,56 @@
+{
+  "case_id": "tc-74eb201d",
+  "module": "queryPaymentStatus",
+  "case_type": "boundary",
+  "status": "passed",
+  "logs": [
+    "API case tc-74eb201d passed with status 400"
+  ],
+  "response": {
+    "request": {
+      "method": "GET",
+      "path": "/payments/PAY-001",
+      "query": {
+        "case_id": "tc-74eb201d",
+        "include_detail": "true"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-Test-Env": "mock",
+        "X-Agent-Source": "test-agent-system",
+        "X-Boundary-Case": "true"
+      },
+      "payload": {
+        "amount": 0,
+        "user_token": "valid-token",
+        "payment_id": "PAY-001",
+        "case_id": "tc-74eb201d",
+        "module": "queryPaymentStatus",
+        "title": "Verify boundary values for queryPaymentStatus"
+      }
+    },
+    "status_code": 400,
+    "body": {
+      "ok": false,
+      "error": "boundary input rejected"
+    },
+    "assertions": {
+      "expected_status_range": [
+        400,
+        499
+      ]
+    },
+    "environment_profile": "mock"
+  },
+  "coverage": {
+    "module": "queryPaymentStatus",
+    "case_type": "boundary",
+    "executor": "api_script",
+    "profile": "mock"
+  },
+  "duration_ms": 1,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/wf-73a45b5686/tc-74eb201d.json"
+  ]
+}

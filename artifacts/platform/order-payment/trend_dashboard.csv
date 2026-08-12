@@ -1,0 +1,11 @@
+﻿blocked,candidate_count,failed,pass_rate,quality_score,run_id,total,trace_status
+0,0,6,0.3333,0,wf-4f84d3bad8,9,
+0,0,0,1.0,100,wf-52dae3bac6,9,passed
+0,0,0,1.0,100,wf-538506741d,9,passed
+0,0,6,0.3333,0,wf-63d6acfc86,9,
+0,0,0,1.0,100,wf-73a45b5686,9,
+0,0,6,0.3333,0,wf-74eda4832b,9,
+0,0,0,1.0,100,wf-9c16e6fb94,9,passed
+0,0,0,1.0,0,wf-e72efa3d2c,9,
+0,0,6,0.3333,0,wf-f4bcbf99be,9,
+0,0,0,1.0,100,wf-ff4cfe7be2,9,

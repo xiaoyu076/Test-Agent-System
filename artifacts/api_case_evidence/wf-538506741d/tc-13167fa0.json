@@ -1,0 +1,54 @@
+{
+  "case_id": "tc-13167fa0",
+  "module": "createOrder",
+  "case_type": "boundary",
+  "status": "passed",
+  "logs": [
+    "API case tc-13167fa0 passed with status 400"
+  ],
+  "response": {
+    "request": {
+      "method": "POST",
+      "path": "/orders",
+      "query": {},
+      "headers": {
+        "Content-Type": "application/json",
+        "X-Test-Env": "mock",
+        "X-Agent-Source": "test-agent-system",
+        "X-Boundary-Case": "true"
+      },
+      "payload": {
+        "amount": 0,
+        "user_token": "valid-token",
+        "sku_id": "SKU-001",
+        "quantity": 1,
+        "case_id": "tc-13167fa0",
+        "module": "createOrder",
+        "title": "Verify boundary values for createOrder"
+      }
+    },
+    "status_code": 400,
+    "body": {
+      "ok": false,
+      "error": "boundary input rejected"
+    },
+    "assertions": {
+      "expected_status_range": [
+        400,
+        499
+      ]
+    },
+    "environment_profile": "mock"
+  },
+  "coverage": {
+    "module": "createOrder",
+    "case_type": "boundary",
+    "executor": "api_script",
+    "profile": "mock"
+  },
+  "duration_ms": 1,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/wf-538506741d/tc-13167fa0.json"
+  ]
+}

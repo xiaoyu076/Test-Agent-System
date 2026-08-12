@@ -1,0 +1,17 @@
+{
+  "run_id": "wf-51a3d59e9d",
+  "source_name": "requirements.md",
+  "total": 2,
+  "passed": 1,
+  "failed": 1,
+  "blocked": 0,
+  "skipped": 0,
+  "pass_rate": 0.5,
+  "quality_score": 68,
+  "quality_grade": "C",
+  "quality_issue_count": 4,
+  "candidate_count": 0,
+  "trace_steps": 10,
+  "trace_status": "passed",
+  "report_path": "artifacts\\wf-51a3d59e9d\\report.md"
+}

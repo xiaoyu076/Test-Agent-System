@@ -1,0 +1,72 @@
+{
+  "project_id": "order-payment",
+  "project_name": "订单支付接口",
+  "platform_output_root": "artifacts/platform",
+  "integration_output_root": "artifacts/platform_integrations",
+  "connectors": {
+    "jira": {
+      "enabled": true,
+      "base_url": "https://jira.example.com",
+      "project_key": "PAY",
+      "auth_token": "${JIRA_TOKEN}",
+      "issue_endpoint": "/rest/api/2/issue",
+      "field_mapping": {
+        "summary": "title",
+        "description": "description",
+        "issuetype": "issue_type",
+        "priority": "priority",
+        "labels": ["test-agent", "{root_cause}", "{source}"]
+      }
+    },
+    "zentao": {
+      "enabled": true,
+      "base_url": "https://zentao.example.com",
+      "product_id": "1",
+      "auth_token": "${ZENTAO_TOKEN}",
+      "bug_endpoint": "/api.php/v1/bugs",
+      "field_mapping": {
+        "title": "title",
+        "steps": "description",
+        "severity": "priority",
+        "openedBuild": "run_id"
+      }
+    },
+    "tapd": {
+      "enabled": true,
+      "base_url": "https://api.tapd.cn",
+      "workspace_id": "100000",
+      "auth_token": "${TAPD_TOKEN}",
+      "bug_endpoint": "/bugs",
+      "field_mapping": {
+        "title": "title",
+        "description": "description",
+        "priority": "priority",
+        "status": "status"
+      }
+    },
+    "wecom": {
+      "enabled": true,
+      "webhook": "${WECOM_WEBHOOK}",
+      "message_type": "markdown"
+    },
+    "feishu": {
+      "enabled": true,
+      "webhook": "${FEISHU_WEBHOOK}",
+      "message_type": "interactive"
+    },
+    "email": {
+      "enabled": true,
+      "smtp_host": "smtp.example.com",
+      "smtp_port": 465,
+      "username": "${SMTP_USER}",
+      "password": "${SMTP_PASSWORD}",
+      "from": "qa@example.com",
+      "to": ["dev-team@example.com", "qa-team@example.com"]
+    },
+    "dashboard": {
+      "enabled": true,
+      "endpoint": "https://dashboard.example.com/api/test-agent/runs",
+      "auth_token": "${DASHBOARD_TOKEN}"
+    }
+  }
+}

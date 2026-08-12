@@ -1,0 +1,44 @@
+{
+  "case_id": "tc-49265e1b",
+  "module": "queryPaymentStatus",
+  "case_type": "negative",
+  "status": "passed",
+  "logs": [
+    "API case tc-49265e1b passed with status 400"
+  ],
+  "response": {
+    "request": {
+      "method": "GET",
+      "path": "/payments/status",
+      "payload": {
+        "amount": 100,
+        "user_token": "",
+        "payment_id": "PAY-001",
+        "case_id": "tc-49265e1b",
+        "module": "queryPaymentStatus",
+        "title": "Verify invalid input handling for queryPaymentStatus"
+      }
+    },
+    "status_code": 400,
+    "body": {
+      "ok": false,
+      "error": "negative input rejected"
+    },
+    "assertions": {
+      "expected_status_range": [
+        400,
+        499
+      ]
+    }
+  },
+  "coverage": {
+    "module": "queryPaymentStatus",
+    "case_type": "negative",
+    "executor": "api_script"
+  },
+  "duration_ms": 1,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/wf-ff4cfe7be2/tc-49265e1b.json"
+  ]
+}

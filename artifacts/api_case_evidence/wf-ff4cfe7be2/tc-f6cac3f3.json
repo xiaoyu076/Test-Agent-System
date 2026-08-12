@@ -1,0 +1,46 @@
+{
+  "case_id": "tc-f6cac3f3",
+  "module": "submitPayment",
+  "case_type": "functional",
+  "status": "passed",
+  "logs": [
+    "API case tc-f6cac3f3 passed with status 200"
+  ],
+  "response": {
+    "request": {
+      "method": "POST",
+      "path": "/payments",
+      "payload": {
+        "amount": 100,
+        "user_token": "valid-token",
+        "payment_channel": "mock-pay",
+        "case_id": "tc-f6cac3f3",
+        "module": "submitPayment",
+        "title": "Verify normal flow of submitPayment"
+      }
+    },
+    "status_code": 200,
+    "body": {
+      "ok": true
+    },
+    "assertions": {
+      "expected_status_range": [
+        200,
+        299
+      ],
+      "body_contains": {
+        "ok": true
+      }
+    }
+  },
+  "coverage": {
+    "module": "submitPayment",
+    "case_type": "functional",
+    "executor": "api_script"
+  },
+  "duration_ms": 1,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/wf-ff4cfe7be2/tc-f6cac3f3.json"
+  ]
+}

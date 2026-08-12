@@ -1,0 +1,45 @@
+{
+  "case_id": "tc-ab14ebda",
+  "module": "createOrder",
+  "case_type": "boundary",
+  "status": "passed",
+  "logs": [
+    "API case tc-ab14ebda passed with status 400"
+  ],
+  "response": {
+    "request": {
+      "method": "POST",
+      "path": "/orders",
+      "payload": {
+        "amount": 0,
+        "user_token": "valid-token",
+        "sku_id": "SKU-001",
+        "quantity": 1,
+        "case_id": "tc-ab14ebda",
+        "module": "createOrder",
+        "title": "Verify boundary values for createOrder"
+      }
+    },
+    "status_code": 400,
+    "body": {
+      "ok": false,
+      "error": "boundary input rejected"
+    },
+    "assertions": {
+      "expected_status_range": [
+        400,
+        499
+      ]
+    }
+  },
+  "coverage": {
+    "module": "createOrder",
+    "case_type": "boundary",
+    "executor": "api_script"
+  },
+  "duration_ms": 1,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/wf-e72efa3d2c/tc-ab14ebda.json"
+  ]
+}

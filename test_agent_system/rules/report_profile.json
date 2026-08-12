@@ -1,0 +1,22 @@
+﻿{
+  "title_prefix": "测试报告",
+  "sections": {
+    "overview": "执行概览",
+    "plan": "测试计划",
+    "cases": "用例明细",
+    "quality": "质量评审",
+    "failures": "失败分析",
+    "defect_candidates": "待沉淀失败模式",
+    "next_steps": "下一步建议"
+  },
+  "risk_thresholds": {
+    "high_failure_rate": 0.3,
+    "medium_failure_rate": 0.1
+  },
+  "next_steps": [
+    "确认失败分类是否准确。",
+    "将已确认缺陷录入缺陷跟踪系统。",
+    "修复后优先回归 P0/P1 用例。",
+    "把本次失败模式沉淀到历史缺陷库。"
+  ]
+}

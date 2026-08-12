@@ -1,0 +1,16 @@
+{
+  "score": 100,
+  "grade": "A",
+  "issue_count": 0,
+  "blocking_issue_count": 0,
+  "warning_issue_count": 0,
+  "passed_checks": [
+    "测试计划必填项完整",
+    "测试计划包含回归策略",
+    "所有测试用例关键字段完整",
+    "测试范围均已有用例覆盖",
+    "核心模块已覆盖 functional/negative/boundary",
+    "未发现重复用例"
+  ],
+  "issues": []
+}

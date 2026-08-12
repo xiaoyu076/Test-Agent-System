@@ -1,0 +1,335 @@
+[
+  {
+    "run_id": "run-18aff4cb",
+    "case_id": "tc-0d3f0b61",
+    "status": "passed",
+    "logs": [
+      "API case tc-0d3f0b61 passed with status 200"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "createOrder",
+      "case_type": "functional",
+      "executor": "api_script"
+    },
+    "duration_ms": 1,
+    "evidence": [
+      "artifacts/api_case_evidence/wf-e72efa3d2c/tc-0d3f0b61.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-0d3f0b61",
+      "--module",
+      "createOrder",
+      "--case-type",
+      "functional",
+      "--title",
+      "Verify normal flow of createOrder",
+      "--artifact",
+      "artifacts\\api_case_evidence\\wf-e72efa3d2c\\tc-0d3f0b61.json",
+      "--env",
+      "samples/api_environment.json",
+      "--case-data",
+      "samples/api_case_data.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "run_id": "run-f473912d",
+    "case_id": "tc-133d156c",
+    "status": "passed",
+    "logs": [
+      "API case tc-133d156c passed with status 400"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "createOrder",
+      "case_type": "negative",
+      "executor": "api_script"
+    },
+    "duration_ms": 1,
+    "evidence": [
+      "artifacts/api_case_evidence/wf-e72efa3d2c/tc-133d156c.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-133d156c",
+      "--module",
+      "createOrder",
+      "--case-type",
+      "negative",
+      "--title",
+      "Verify invalid input handling for createOrder",
+      "--artifact",
+      "artifacts\\api_case_evidence\\wf-e72efa3d2c\\tc-133d156c.json",
+      "--env",
+      "samples/api_environment.json",
+      "--case-data",
+      "samples/api_case_data.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "run_id": "run-43818bc5",
+    "case_id": "tc-ab14ebda",
+    "status": "passed",
+    "logs": [
+      "API case tc-ab14ebda passed with status 400"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "createOrder",
+      "case_type": "boundary",
+      "executor": "api_script"
+    },
+    "duration_ms": 1,
+    "evidence": [
+      "artifacts/api_case_evidence/wf-e72efa3d2c/tc-ab14ebda.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-ab14ebda",
+      "--module",
+      "createOrder",
+      "--case-type",
+      "boundary",
+      "--title",
+      "Verify boundary values for createOrder",
+      "--artifact",
+      "artifacts\\api_case_evidence\\wf-e72efa3d2c\\tc-ab14ebda.json",
+      "--env",
+      "samples/api_environment.json",
+      "--case-data",
+      "samples/api_case_data.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "run_id": "run-8e1c38e3",
+    "case_id": "tc-795c52b6",
+    "status": "passed",
+    "logs": [
+      "API case tc-795c52b6 passed with status 400"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "queryPaymentStatus",
+      "case_type": "negative",
+      "executor": "api_script"
+    },
+    "duration_ms": 1,
+    "evidence": [
+      "artifacts/api_case_evidence/wf-e72efa3d2c/tc-795c52b6.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-795c52b6",
+      "--module",
+      "queryPaymentStatus",
+      "--case-type",
+      "negative",
+      "--title",
+      "Verify invalid input handling for queryPaymentStatus",
+      "--artifact",
+      "artifacts\\api_case_evidence\\wf-e72efa3d2c\\tc-795c52b6.json",
+      "--env",
+      "samples/api_environment.json",
+      "--case-data",
+      "samples/api_case_data.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "run_id": "run-2ed46c40",
+    "case_id": "tc-a3e051e8",
+    "status": "passed",
+    "logs": [
+      "API case tc-a3e051e8 passed with status 200"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "queryPaymentStatus",
+      "case_type": "functional",
+      "executor": "api_script"
+    },
+    "duration_ms": 1,
+    "evidence": [
+      "artifacts/api_case_evidence/wf-e72efa3d2c/tc-a3e051e8.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-a3e051e8",
+      "--module",
+      "queryPaymentStatus",
+      "--case-type",
+      "functional",
+      "--title",
+      "Verify normal flow of queryPaymentStatus",
+      "--artifact",
+      "artifacts\\api_case_evidence\\wf-e72efa3d2c\\tc-a3e051e8.json",
+      "--env",
+      "samples/api_environment.json",
+      "--case-data",
+      "samples/api_case_data.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "run_id": "run-bfed03f3",
+    "case_id": "tc-f2df5c95",
+    "status": "passed",
+    "logs": [
+      "API case tc-f2df5c95 passed with status 400"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "queryPaymentStatus",
+      "case_type": "boundary",
+      "executor": "api_script"
+    },
+    "duration_ms": 1,
+    "evidence": [
+      "artifacts/api_case_evidence/wf-e72efa3d2c/tc-f2df5c95.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-f2df5c95",
+      "--module",
+      "queryPaymentStatus",
+      "--case-type",
+      "boundary",
+      "--title",
+      "Verify boundary values for queryPaymentStatus",
+      "--artifact",
+      "artifacts\\api_case_evidence\\wf-e72efa3d2c\\tc-f2df5c95.json",
+      "--env",
+      "samples/api_environment.json",
+      "--case-data",
+      "samples/api_case_data.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "run_id": "run-087697de",
+    "case_id": "tc-3ed7b608",
+    "status": "passed",
+    "logs": [
+      "API case tc-3ed7b608 passed with status 400"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "submitPayment",
+      "case_type": "boundary",
+      "executor": "api_script"
+    },
+    "duration_ms": 105,
+    "evidence": [
+      "artifacts/api_case_evidence/wf-e72efa3d2c/tc-3ed7b608.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-3ed7b608",
+      "--module",
+      "submitPayment",
+      "--case-type",
+      "boundary",
+      "--title",
+      "Verify boundary values for submitPayment",
+      "--artifact",
+      "artifacts\\api_case_evidence\\wf-e72efa3d2c\\tc-3ed7b608.json",
+      "--env",
+      "samples/api_environment.json",
+      "--case-data",
+      "samples/api_case_data.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "run_id": "run-003f1651",
+    "case_id": "tc-92b9c720",
+    "status": "passed",
+    "logs": [
+      "API case tc-92b9c720 passed with status 200"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "submitPayment",
+      "case_type": "functional",
+      "executor": "api_script"
+    },
+    "duration_ms": 1,
+    "evidence": [
+      "artifacts/api_case_evidence/wf-e72efa3d2c/tc-92b9c720.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-92b9c720",
+      "--module",
+      "submitPayment",
+      "--case-type",
+      "functional",
+      "--title",
+      "Verify normal flow of submitPayment",
+      "--artifact",
+      "artifacts\\api_case_evidence\\wf-e72efa3d2c\\tc-92b9c720.json",
+      "--env",
+      "samples/api_environment.json",
+      "--case-data",
+      "samples/api_case_data.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "run_id": "run-3442f031",
+    "case_id": "tc-d53ea445",
+    "status": "passed",
+    "logs": [
+      "API case tc-d53ea445 passed with status 400"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "submitPayment",
+      "case_type": "negative",
+      "executor": "api_script"
+    },
+    "duration_ms": 1,
+    "evidence": [
+      "artifacts/api_case_evidence/wf-e72efa3d2c/tc-d53ea445.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-d53ea445",
+      "--module",
+      "submitPayment",
+      "--case-type",
+      "negative",
+      "--title",
+      "Verify invalid input handling for submitPayment",
+      "--artifact",
+      "artifacts\\api_case_evidence\\wf-e72efa3d2c\\tc-d53ea445.json",
+      "--env",
+      "samples/api_environment.json",
+      "--case-data",
+      "samples/api_case_data.json"
+    ],
+    "exit_code": 0
+  }
+]

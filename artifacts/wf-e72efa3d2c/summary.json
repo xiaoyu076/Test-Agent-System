@@ -1,0 +1,11 @@
+{
+  "run_id": "wf-e72efa3d2c",
+  "source_name": "requirements.md",
+  "total": 9,
+  "passed": 9,
+  "failed": 0,
+  "blocked": 0,
+  "skipped": 0,
+  "pass_rate": 1.0,
+  "report_path": "artifacts\\wf-e72efa3d2c\\report.md"
+}

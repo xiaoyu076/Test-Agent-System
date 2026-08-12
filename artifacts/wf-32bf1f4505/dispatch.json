@@ -1,0 +1,31 @@
+{
+  "ordered_case_ids": [
+    "tc-179bb56b",
+    "tc-77a7f06c",
+    "tc-7c6a54d6",
+    "tc-4f6295ac",
+    "tc-6eaf9b48",
+    "tc-adedd601",
+    "tc-382ef00c",
+    "tc-a024d190",
+    "tc-cf6fe5ca"
+  ],
+  "batches": [
+    [
+      "tc-179bb56b",
+      "tc-77a7f06c",
+      "tc-7c6a54d6",
+      "tc-4f6295ac"
+    ],
+    [
+      "tc-6eaf9b48",
+      "tc-adedd601",
+      "tc-382ef00c",
+      "tc-a024d190"
+    ],
+    [
+      "tc-cf6fe5ca"
+    ]
+  ],
+  "skipped_case_ids": []
+}

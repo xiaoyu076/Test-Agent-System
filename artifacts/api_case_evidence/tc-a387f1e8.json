@@ -1,0 +1,25 @@
+{
+  "case_id": "tc-a387f1e8",
+  "module": "submitPayment",
+  "case_type": "functional",
+  "status": "passed",
+  "logs": [
+    "API case tc-a387f1e8 passed for module submitPayment"
+  ],
+  "response": {
+    "status_code": 200,
+    "body": {
+      "ok": true
+    }
+  },
+  "coverage": {
+    "module": "submitPayment",
+    "case_type": "functional",
+    "executor": "api_script"
+  },
+  "duration_ms": 0,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/tc-a387f1e8.json"
+  ]
+}

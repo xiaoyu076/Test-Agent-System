@@ -1,0 +1,40 @@
+[
+  {
+    "run_id": "run-49004610",
+    "case_id": "tc-2aaf7489",
+    "status": "passed",
+    "logs": [
+      "Case passed with expected output."
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "??",
+      "case_type": "functional"
+    },
+    "duration_ms": 259,
+    "evidence": [],
+    "command": [],
+    "exit_code": null
+  },
+  {
+    "run_id": "run-3fdb3394",
+    "case_id": "tc-a8e679f5",
+    "status": "failed",
+    "logs": [
+      "AssertionError: expected validation failure but received success response"
+    ],
+    "screenshots": [
+      "evidence/tc-a8e679f5.png"
+    ],
+    "coverage": {
+      "module": "??",
+      "case_type": "negative"
+    },
+    "duration_ms": 318,
+    "evidence": [
+      "trace/tc-a8e679f5.log"
+    ],
+    "command": [],
+    "exit_code": null
+  }
+]

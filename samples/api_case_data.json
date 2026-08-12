@@ -1,0 +1,70 @@
+﻿{
+  "defaults": {
+    "payload": {
+      "amount": 100,
+      "user_token": "valid-token"
+    },
+    "assertions": {
+      "expected_status_range": [200, 299]
+    }
+  },
+  "case_types": {
+    "functional": {
+      "payload": {
+        "amount": 100,
+        "user_token": "valid-token"
+      },
+      "assertions": {
+        "expected_status_range": [200, 299],
+        "body_contains": {"ok": true}
+      }
+    },
+    "negative": {
+      "payload": {
+        "amount": 100,
+        "user_token": ""
+      },
+      "assertions": {
+        "expected_status_range": [400, 499]
+      }
+    },
+    "boundary": {
+      "payload": {
+        "amount": 0,
+        "user_token": "valid-token"
+      },
+      "assertions": {
+        "expected_status_range": [400, 499]
+      }
+    },
+    "performance": {
+      "payload": {
+        "amount": 100,
+        "user_token": "valid-token",
+        "repeat": 20
+      },
+      "assertions": {
+        "expected_status_range": [200, 299],
+        "max_duration_ms": 1000
+      }
+    }
+  },
+  "modules": {
+    "createOrder": {
+      "payload": {
+        "sku_id": "SKU-001",
+        "quantity": 1
+      }
+    },
+    "submitPayment": {
+      "payload": {
+        "payment_channel": "mock-pay"
+      }
+    },
+    "queryPaymentStatus": {
+      "payload": {
+        "payment_id": "PAY-001"
+      }
+    }
+  }
+}

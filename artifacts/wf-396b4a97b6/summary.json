@@ -1,0 +1,12 @@
+{
+  "run_id": "wf-396b4a97b6",
+  "source_name": "requirements.md",
+  "total": 9,
+  "passed": 3,
+  "failed": 6,
+  "blocked": 0,
+  "skipped": 0,
+  "pass_rate": 0.3333,
+  "candidate_count": 2,
+  "report_path": "artifacts\\wf-396b4a97b6\\report.md"
+}

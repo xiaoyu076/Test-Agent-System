@@ -1,0 +1,54 @@
+{
+  "case_id": "tc-39eac6a0",
+  "module": "submitPayment",
+  "case_type": "boundary",
+  "status": "passed",
+  "logs": [
+    "API case tc-39eac6a0 passed with status 400"
+  ],
+  "response": {
+    "request": {
+      "method": "POST",
+      "path": "/payments",
+      "query": {},
+      "headers": {
+        "Content-Type": "application/json",
+        "X-Test-Env": "mock",
+        "X-Agent-Source": "test-agent-system",
+        "X-Boundary-Case": "true",
+        "X-Payment-Channel": "mock-pay"
+      },
+      "payload": {
+        "amount": 0,
+        "user_token": "valid-token",
+        "payment_channel": "mock-pay",
+        "case_id": "tc-39eac6a0",
+        "module": "submitPayment",
+        "title": "Verify boundary values for submitPayment"
+      }
+    },
+    "status_code": 400,
+    "body": {
+      "ok": false,
+      "error": "boundary input rejected"
+    },
+    "assertions": {
+      "expected_status_range": [
+        400,
+        499
+      ]
+    },
+    "environment_profile": "mock"
+  },
+  "coverage": {
+    "module": "submitPayment",
+    "case_type": "boundary",
+    "executor": "api_script",
+    "profile": "mock"
+  },
+  "duration_ms": 1,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/wf-538506741d/tc-39eac6a0.json"
+  ]
+}

@@ -1,0 +1,278 @@
+[
+  {
+    "run_id": "run-11f86aa8",
+    "case_id": "tc-ae96b2eb",
+    "root_cause": "product",
+    "confidence": 0.88,
+    "defect_attribution": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+    "regression_suggestion": "复核需求中的边界规则，修复后补充回归用例。 历史缺陷参考：回归金额为 0、负数、最大金额和精度边界。",
+    "summary": "tc-ae96b2eb / Verify boundary values for createOrder classified as product with confidence 0.88",
+    "similar_defects": [
+      {
+        "defect_id": "BUG-PAY-002",
+        "title": "金额边界值 0 被支付接口错误接受",
+        "score": 1.0,
+        "matched_reasons": [
+          "模块相同",
+          "用例类型匹配",
+          "归因类型一致",
+          "日志关键词匹配：assertionerror, boundary"
+        ],
+        "root_cause": "product",
+        "status": "closed",
+        "owner": "订单支付负责人",
+        "resolution": "金额校验调整为 amount > 0。",
+        "regression_advice": "回归金额为 0、负数、最大金额和精度边界。"
+      },
+      {
+        "defect_id": "BUG-PAY-001",
+        "title": "支付接口未拒绝空 token 请求",
+        "score": 0.65,
+        "matched_reasons": [
+          "模块相同",
+          "归因类型一致",
+          "日志关键词匹配：assertionerror"
+        ],
+        "root_cause": "product",
+        "status": "closed",
+        "owner": "支付服务负责人",
+        "resolution": "补充 token 非空校验和统一错误码。",
+        "regression_advice": "优先回归未登录支付、空 token、过期 token 三类场景。"
+      }
+    ]
+  },
+  {
+    "run_id": "run-aa8fd854",
+    "case_id": "tc-cc232e09",
+    "root_cause": "product",
+    "confidence": 0.91,
+    "defect_attribution": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+    "regression_suggestion": "补充或修正服务端/前端校验逻辑，然后重新执行该反向用例。 历史缺陷参考：优先回归未登录支付、空 token、过期 token 三类场景。",
+    "summary": "tc-cc232e09 / Verify invalid input handling for createOrder classified as product with confidence 0.91",
+    "similar_defects": [
+      {
+        "defect_id": "BUG-PAY-001",
+        "title": "支付接口未拒绝空 token 请求",
+        "score": 1.0,
+        "matched_reasons": [
+          "模块相同",
+          "用例类型匹配",
+          "归因类型一致",
+          "日志关键词匹配：assertionerror, validation"
+        ],
+        "root_cause": "product",
+        "status": "closed",
+        "owner": "支付服务负责人",
+        "resolution": "补充 token 非空校验和统一错误码。",
+        "regression_advice": "优先回归未登录支付、空 token、过期 token 三类场景。"
+      },
+      {
+        "defect_id": "BUG-PAY-002",
+        "title": "金额边界值 0 被支付接口错误接受",
+        "score": 0.65,
+        "matched_reasons": [
+          "模块相同",
+          "归因类型一致",
+          "日志关键词匹配：assertionerror"
+        ],
+        "root_cause": "product",
+        "status": "closed",
+        "owner": "订单支付负责人",
+        "resolution": "金额校验调整为 amount > 0。",
+        "regression_advice": "回归金额为 0、负数、最大金额和精度边界。"
+      }
+    ]
+  },
+  {
+    "run_id": "run-a93ad198",
+    "case_id": "tc-4dc002f0",
+    "root_cause": "product",
+    "confidence": 0.88,
+    "defect_attribution": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+    "regression_suggestion": "复核需求中的边界规则，修复后补充回归用例。 历史缺陷参考：回归金额为 0、负数、最大金额和精度边界。",
+    "summary": "tc-4dc002f0 / Verify boundary values for queryPaymentStatus classified as product with confidence 0.88",
+    "similar_defects": [
+      {
+        "defect_id": "BUG-PAY-002",
+        "title": "金额边界值 0 被支付接口错误接受",
+        "score": 0.65,
+        "matched_reasons": [
+          "用例类型匹配",
+          "归因类型一致",
+          "日志关键词匹配：assertionerror, boundary"
+        ],
+        "root_cause": "product",
+        "status": "closed",
+        "owner": "订单支付负责人",
+        "resolution": "金额校验调整为 amount > 0。",
+        "regression_advice": "回归金额为 0、负数、最大金额和精度边界。"
+      },
+      {
+        "defect_id": "BUG-ENV-001",
+        "title": "测试环境支付依赖服务偶发超时",
+        "score": 0.6,
+        "matched_reasons": [
+          "模块相同",
+          "用例类型匹配"
+        ],
+        "root_cause": "environment",
+        "status": "monitoring",
+        "owner": "测试环境维护人",
+        "resolution": "增加依赖服务健康检查和超时告警。",
+        "regression_advice": "失败后先确认环境健康，再判断是否为产品缺陷。"
+      }
+    ]
+  },
+  {
+    "run_id": "run-9b5cc1ad",
+    "case_id": "tc-cade573c",
+    "root_cause": "product",
+    "confidence": 0.91,
+    "defect_attribution": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+    "regression_suggestion": "补充或修正服务端/前端校验逻辑，然后重新执行该反向用例。 历史缺陷参考：优先回归未登录支付、空 token、过期 token 三类场景。",
+    "summary": "tc-cade573c / Verify invalid input handling for queryPaymentStatus classified as product with confidence 0.91",
+    "similar_defects": [
+      {
+        "defect_id": "BUG-PAY-001",
+        "title": "支付接口未拒绝空 token 请求",
+        "score": 0.65,
+        "matched_reasons": [
+          "用例类型匹配",
+          "归因类型一致",
+          "日志关键词匹配：assertionerror, validation"
+        ],
+        "root_cause": "product",
+        "status": "closed",
+        "owner": "支付服务负责人",
+        "resolution": "补充 token 非空校验和统一错误码。",
+        "regression_advice": "优先回归未登录支付、空 token、过期 token 三类场景。"
+      },
+      {
+        "defect_id": "BUG-ENV-001",
+        "title": "测试环境支付依赖服务偶发超时",
+        "score": 0.6,
+        "matched_reasons": [
+          "模块相同",
+          "用例类型匹配"
+        ],
+        "root_cause": "environment",
+        "status": "monitoring",
+        "owner": "测试环境维护人",
+        "resolution": "增加依赖服务健康检查和超时告警。",
+        "regression_advice": "失败后先确认环境健康，再判断是否为产品缺陷。"
+      }
+    ]
+  },
+  {
+    "run_id": "run-3f02e045",
+    "case_id": "tc-106b7d5c",
+    "root_cause": "product",
+    "confidence": 0.88,
+    "defect_attribution": "边界输入的实际行为与预期不一致，疑似业务规则或边界处理缺陷。",
+    "regression_suggestion": "复核需求中的边界规则，修复后补充回归用例。 历史缺陷参考：回归金额为 0、负数、最大金额和精度边界。",
+    "summary": "tc-106b7d5c / Verify boundary values for submitPayment classified as product with confidence 0.88",
+    "similar_defects": [
+      {
+        "defect_id": "BUG-PAY-002",
+        "title": "金额边界值 0 被支付接口错误接受",
+        "score": 1.0,
+        "matched_reasons": [
+          "模块相同",
+          "用例类型匹配",
+          "归因类型一致",
+          "日志关键词匹配：assertionerror, boundary"
+        ],
+        "root_cause": "product",
+        "status": "closed",
+        "owner": "订单支付负责人",
+        "resolution": "金额校验调整为 amount > 0。",
+        "regression_advice": "回归金额为 0、负数、最大金额和精度边界。"
+      },
+      {
+        "defect_id": "BUG-PAY-001",
+        "title": "支付接口未拒绝空 token 请求",
+        "score": 0.65,
+        "matched_reasons": [
+          "模块相同",
+          "归因类型一致",
+          "日志关键词匹配：assertionerror"
+        ],
+        "root_cause": "product",
+        "status": "closed",
+        "owner": "支付服务负责人",
+        "resolution": "补充 token 非空校验和统一错误码。",
+        "regression_advice": "优先回归未登录支付、空 token、过期 token 三类场景。"
+      },
+      {
+        "defect_id": "BUG-ENV-001",
+        "title": "测试环境支付依赖服务偶发超时",
+        "score": 0.6,
+        "matched_reasons": [
+          "模块相同",
+          "用例类型匹配"
+        ],
+        "root_cause": "environment",
+        "status": "monitoring",
+        "owner": "测试环境维护人",
+        "resolution": "增加依赖服务健康检查和超时告警。",
+        "regression_advice": "失败后先确认环境健康，再判断是否为产品缺陷。"
+      }
+    ]
+  },
+  {
+    "run_id": "run-e368a881",
+    "case_id": "tc-2e8b6415",
+    "root_cause": "product",
+    "confidence": 0.91,
+    "defect_attribution": "系统未正确拒绝非法输入，疑似产品校验逻辑缺失或实现不一致。",
+    "regression_suggestion": "补充或修正服务端/前端校验逻辑，然后重新执行该反向用例。 历史缺陷参考：优先回归未登录支付、空 token、过期 token 三类场景。",
+    "summary": "tc-2e8b6415 / Verify invalid input handling for submitPayment classified as product with confidence 0.91",
+    "similar_defects": [
+      {
+        "defect_id": "BUG-PAY-001",
+        "title": "支付接口未拒绝空 token 请求",
+        "score": 1.0,
+        "matched_reasons": [
+          "模块相同",
+          "用例类型匹配",
+          "归因类型一致",
+          "日志关键词匹配：assertionerror, validation"
+        ],
+        "root_cause": "product",
+        "status": "closed",
+        "owner": "支付服务负责人",
+        "resolution": "补充 token 非空校验和统一错误码。",
+        "regression_advice": "优先回归未登录支付、空 token、过期 token 三类场景。"
+      },
+      {
+        "defect_id": "BUG-PAY-002",
+        "title": "金额边界值 0 被支付接口错误接受",
+        "score": 0.65,
+        "matched_reasons": [
+          "模块相同",
+          "归因类型一致",
+          "日志关键词匹配：assertionerror"
+        ],
+        "root_cause": "product",
+        "status": "closed",
+        "owner": "订单支付负责人",
+        "resolution": "金额校验调整为 amount > 0。",
+        "regression_advice": "回归金额为 0、负数、最大金额和精度边界。"
+      },
+      {
+        "defect_id": "BUG-ENV-001",
+        "title": "测试环境支付依赖服务偶发超时",
+        "score": 0.6,
+        "matched_reasons": [
+          "模块相同",
+          "用例类型匹配"
+        ],
+        "root_cause": "environment",
+        "status": "monitoring",
+        "owner": "测试环境维护人",
+        "resolution": "增加依赖服务健康检查和超时告警。",
+        "regression_advice": "失败后先确认环境健康，再判断是否为产品缺陷。"
+      }
+    ]
+  }
+]

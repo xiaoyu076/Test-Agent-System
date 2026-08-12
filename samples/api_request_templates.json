@@ -1,0 +1,36 @@
+﻿{
+  "defaults": {
+    "headers": {
+      "X-Agent-Source": "test-agent-system"
+    },
+    "query": {},
+    "path_params": {}
+  },
+  "case_types": {
+    "negative": {
+      "headers": {
+        "X-Negative-Case": "true"
+      }
+    },
+    "boundary": {
+      "headers": {
+        "X-Boundary-Case": "true"
+      }
+    }
+  },
+  "modules": {
+    "queryPaymentStatus": {
+      "path_params": {
+        "payment_id": "{payment_id}"
+      },
+      "query": {
+        "include_detail": "true"
+      }
+    },
+    "submitPayment": {
+      "headers": {
+        "X-Payment-Channel": "{payment_channel}"
+      }
+    }
+  }
+}

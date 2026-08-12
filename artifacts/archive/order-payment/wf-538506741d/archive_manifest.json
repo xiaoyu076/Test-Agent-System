@@ -1,0 +1,23 @@
+{
+  "project_id": "order-payment",
+  "run_id": "wf-538506741d",
+  "source_artifact_dir": "artifacts\\projects\\order-payment\\wf-538506741d",
+  "archive_dir": "artifacts\\archive\\order-payment\\wf-538506741d",
+  "archived_at": "2026-08-10T13:21:33.784320+00:00",
+  "copied_files": [
+    "summary.json",
+    "report.md",
+    "workflow_trace.json",
+    "quality_review.json",
+    "defect_candidates.json"
+  ],
+  "summary": {
+    "source_name": "requirements.md",
+    "total": 9,
+    "passed": 9,
+    "failed": 0,
+    "blocked": 0,
+    "pass_rate": 1.0,
+    "trace_status": "passed"
+  }
+}

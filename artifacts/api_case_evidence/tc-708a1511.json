@@ -1,0 +1,47 @@
+{
+  "case_id": "tc-708a1511",
+  "module": "createOrder",
+  "case_type": "functional",
+  "status": "passed",
+  "logs": [
+    "API case tc-708a1511 passed with status 200"
+  ],
+  "response": {
+    "request": {
+      "method": "POST",
+      "path": "/orders",
+      "payload": {
+        "amount": 100,
+        "user_token": "valid-token",
+        "sku_id": "SKU-001",
+        "quantity": 1,
+        "case_id": "tc-708a1511",
+        "module": "createOrder",
+        "title": "Verify normal flow of createOrder"
+      }
+    },
+    "status_code": 200,
+    "body": {
+      "ok": true
+    },
+    "assertions": {
+      "expected_status_range": [
+        200,
+        299
+      ],
+      "body_contains": {
+        "ok": true
+      }
+    }
+  },
+  "coverage": {
+    "module": "createOrder",
+    "case_type": "functional",
+    "executor": "api_script"
+  },
+  "duration_ms": 1,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/tc-708a1511.json"
+  ]
+}

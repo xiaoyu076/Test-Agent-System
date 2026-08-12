@@ -1,0 +1,25 @@
+{
+  "project_id": "your-project-id",
+  "project_name": "你的真实项目名称",
+  "description": "把这里替换成项目说明。",
+  "input": "samples/requirements.md",
+  "output_dir": "artifacts/projects/your-project-id",
+  "batch_size": 4,
+  "executor": "command",
+  "executor_config": "samples/api_command_executor.json",
+  "failure_rules": "test_agent_system/rules/failure_rules.json",
+  "history_defects": "samples/history_defects.json",
+  "report_profile": "test_agent_system/rules/report_profile.json",
+  "verify_after_run": true,
+  "archive": {
+    "enabled": true,
+    "archive_root": "artifacts/archive",
+    "keep_files": [
+      "summary.json",
+      "report.md",
+      "workflow_trace.json",
+      "quality_review.json",
+      "defect_candidates.json"
+    ]
+  }
+}

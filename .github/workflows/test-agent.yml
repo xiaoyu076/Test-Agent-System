@@ -1,0 +1,34 @@
+name: test-agent
+
+on:
+  workflow_dispatch:
+    inputs:
+      project_config:
+        description: "Project config path"
+        required: true
+        default: "samples/projects/order_payment_mock.json"
+  schedule:
+    - cron: "0 2 * * *"
+
+jobs:
+  run-test-agent:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Run configured project
+        run: python scripts/run_project.py --project-config "${{ github.event.inputs.project_config || 'samples/projects/order_payment_mock.json' }}"
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-agent-artifacts
+          path: |
+            artifacts/projects
+            artifacts/archive

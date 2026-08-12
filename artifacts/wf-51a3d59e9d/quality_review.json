@@ -1,0 +1,47 @@
+{
+  "score": 68,
+  "grade": "C",
+  "issue_count": 4,
+  "blocking_issue_count": 0,
+  "warning_issue_count": 4,
+  "passed_checks": [
+    "测试计划必填项完整",
+    "所有测试用例关键字段完整",
+    "测试范围均已有用例覆盖",
+    "未发现重复用例"
+  ],
+  "issues": [
+    {
+      "issue_id": "qi-b1c4522a",
+      "severity": "warning",
+      "category": "plan",
+      "target": "plan-f15a1d7c",
+      "message": "测试策略缺少 regression。",
+      "suggestion": "建议加入回归测试策略，保证缺陷修复后的稳定性。"
+    },
+    {
+      "issue_id": "qi-0d04fed7",
+      "severity": "warning",
+      "category": "case",
+      "target": "tc-2aaf7489",
+      "message": "测试步骤过少，可能不可执行或验证不充分。",
+      "suggestion": "建议拆成准备、执行、断言等明确步骤。"
+    },
+    {
+      "issue_id": "qi-4143e1de",
+      "severity": "warning",
+      "category": "case",
+      "target": "tc-a8e679f5",
+      "message": "测试步骤过少，可能不可执行或验证不充分。",
+      "suggestion": "建议拆成准备、执行、断言等明确步骤。"
+    },
+    {
+      "issue_id": "qi-c2edf141",
+      "severity": "warning",
+      "category": "coverage",
+      "target": "??",
+      "message": "模块缺少关键用例类型：boundary",
+      "suggestion": "建议为核心模块补齐 functional、negative、boundary 三类基础用例。"
+    }
+  ]
+}

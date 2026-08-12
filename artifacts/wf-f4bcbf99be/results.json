@@ -1,0 +1,317 @@
+[
+  {
+    "run_id": "run-abff3cf7",
+    "case_id": "tc-17a36768",
+    "status": "failed",
+    "logs": [
+      "AssertionError: validation failed for tc-17a36768"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "createOrder",
+      "case_type": "negative",
+      "executor": "api_script"
+    },
+    "duration_ms": 104,
+    "evidence": [
+      "artifacts/api_case_evidence/tc-17a36768.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-17a36768",
+      "--module",
+      "createOrder",
+      "--case-type",
+      "negative",
+      "--title",
+      "Verify invalid input handling for createOrder",
+      "--artifact",
+      "artifacts\\api_case_evidence\\tc-17a36768.json",
+      "--env",
+      "samples/api_environment.json"
+    ],
+    "exit_code": 1
+  },
+  {
+    "run_id": "run-9661b710",
+    "case_id": "tc-31216212",
+    "status": "passed",
+    "logs": [
+      "API case tc-31216212 passed for POST /orders"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "createOrder",
+      "case_type": "functional",
+      "executor": "api_script"
+    },
+    "duration_ms": 99,
+    "evidence": [
+      "artifacts/api_case_evidence/tc-31216212.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-31216212",
+      "--module",
+      "createOrder",
+      "--case-type",
+      "functional",
+      "--title",
+      "Verify normal flow of createOrder",
+      "--artifact",
+      "artifacts\\api_case_evidence\\tc-31216212.json",
+      "--env",
+      "samples/api_environment.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "run_id": "run-d70f5bca",
+    "case_id": "tc-c0df649a",
+    "status": "failed",
+    "logs": [
+      "AssertionError: boundary check failed for tc-c0df649a"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "createOrder",
+      "case_type": "boundary",
+      "executor": "api_script"
+    },
+    "duration_ms": 98,
+    "evidence": [
+      "artifacts/api_case_evidence/tc-c0df649a.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-c0df649a",
+      "--module",
+      "createOrder",
+      "--case-type",
+      "boundary",
+      "--title",
+      "Verify boundary values for createOrder",
+      "--artifact",
+      "artifacts\\api_case_evidence\\tc-c0df649a.json",
+      "--env",
+      "samples/api_environment.json"
+    ],
+    "exit_code": 1
+  },
+  {
+    "run_id": "run-0918a0ce",
+    "case_id": "tc-0764c0bf",
+    "status": "passed",
+    "logs": [
+      "API case tc-0764c0bf passed for GET /payments/status"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "queryPaymentStatus",
+      "case_type": "functional",
+      "executor": "api_script"
+    },
+    "duration_ms": 98,
+    "evidence": [
+      "artifacts/api_case_evidence/tc-0764c0bf.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-0764c0bf",
+      "--module",
+      "queryPaymentStatus",
+      "--case-type",
+      "functional",
+      "--title",
+      "Verify normal flow of queryPaymentStatus",
+      "--artifact",
+      "artifacts\\api_case_evidence\\tc-0764c0bf.json",
+      "--env",
+      "samples/api_environment.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "run_id": "run-3c0eeff6",
+    "case_id": "tc-549e0a33",
+    "status": "failed",
+    "logs": [
+      "AssertionError: validation failed for tc-549e0a33"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "queryPaymentStatus",
+      "case_type": "negative",
+      "executor": "api_script"
+    },
+    "duration_ms": 95,
+    "evidence": [
+      "artifacts/api_case_evidence/tc-549e0a33.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-549e0a33",
+      "--module",
+      "queryPaymentStatus",
+      "--case-type",
+      "negative",
+      "--title",
+      "Verify invalid input handling for queryPaymentStatus",
+      "--artifact",
+      "artifacts\\api_case_evidence\\tc-549e0a33.json",
+      "--env",
+      "samples/api_environment.json"
+    ],
+    "exit_code": 1
+  },
+  {
+    "run_id": "run-2a141da7",
+    "case_id": "tc-76712f60",
+    "status": "failed",
+    "logs": [
+      "AssertionError: boundary check failed for tc-76712f60"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "queryPaymentStatus",
+      "case_type": "boundary",
+      "executor": "api_script"
+    },
+    "duration_ms": 99,
+    "evidence": [
+      "artifacts/api_case_evidence/tc-76712f60.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-76712f60",
+      "--module",
+      "queryPaymentStatus",
+      "--case-type",
+      "boundary",
+      "--title",
+      "Verify boundary values for queryPaymentStatus",
+      "--artifact",
+      "artifacts\\api_case_evidence\\tc-76712f60.json",
+      "--env",
+      "samples/api_environment.json"
+    ],
+    "exit_code": 1
+  },
+  {
+    "run_id": "run-3647dc15",
+    "case_id": "tc-023781a6",
+    "status": "failed",
+    "logs": [
+      "AssertionError: boundary check failed for tc-023781a6"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "submitPayment",
+      "case_type": "boundary",
+      "executor": "api_script"
+    },
+    "duration_ms": 95,
+    "evidence": [
+      "artifacts/api_case_evidence/tc-023781a6.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-023781a6",
+      "--module",
+      "submitPayment",
+      "--case-type",
+      "boundary",
+      "--title",
+      "Verify boundary values for submitPayment",
+      "--artifact",
+      "artifacts\\api_case_evidence\\tc-023781a6.json",
+      "--env",
+      "samples/api_environment.json"
+    ],
+    "exit_code": 1
+  },
+  {
+    "run_id": "run-09519c80",
+    "case_id": "tc-70192ef8",
+    "status": "passed",
+    "logs": [
+      "API case tc-70192ef8 passed for POST /payments"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "submitPayment",
+      "case_type": "functional",
+      "executor": "api_script"
+    },
+    "duration_ms": 1,
+    "evidence": [
+      "artifacts/api_case_evidence/tc-70192ef8.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-70192ef8",
+      "--module",
+      "submitPayment",
+      "--case-type",
+      "functional",
+      "--title",
+      "Verify normal flow of submitPayment",
+      "--artifact",
+      "artifacts\\api_case_evidence\\tc-70192ef8.json",
+      "--env",
+      "samples/api_environment.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "run_id": "run-f79f18e0",
+    "case_id": "tc-c8882dd0",
+    "status": "failed",
+    "logs": [
+      "AssertionError: validation failed for tc-c8882dd0"
+    ],
+    "screenshots": [],
+    "coverage": {
+      "module": "submitPayment",
+      "case_type": "negative",
+      "executor": "api_script"
+    },
+    "duration_ms": 105,
+    "evidence": [
+      "artifacts/api_case_evidence/tc-c8882dd0.json"
+    ],
+    "command": [
+      "python",
+      "scripts/run_api_case.py",
+      "--case-id",
+      "tc-c8882dd0",
+      "--module",
+      "submitPayment",
+      "--case-type",
+      "negative",
+      "--title",
+      "Verify invalid input handling for submitPayment",
+      "--artifact",
+      "artifacts\\api_case_evidence\\tc-c8882dd0.json",
+      "--env",
+      "samples/api_environment.json"
+    ],
+    "exit_code": 1
+  }
+]

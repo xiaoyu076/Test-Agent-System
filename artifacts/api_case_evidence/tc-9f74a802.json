@@ -1,0 +1,25 @@
+{
+  "case_id": "tc-9f74a802",
+  "module": "queryPaymentStatus",
+  "case_type": "boundary",
+  "status": "failed",
+  "logs": [
+    "AssertionError: boundary check failed for tc-9f74a802"
+  ],
+  "response": {
+    "status_code": 200,
+    "body": {
+      "boundary_accepted": true
+    }
+  },
+  "coverage": {
+    "module": "queryPaymentStatus",
+    "case_type": "boundary",
+    "executor": "api_script"
+  },
+  "duration_ms": 0,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/tc-9f74a802.json"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "case_id": "tc-549e0a33",
+  "module": "queryPaymentStatus",
+  "case_type": "negative",
+  "status": "failed",
+  "logs": [
+    "AssertionError: validation failed for tc-549e0a33"
+  ],
+  "response": {
+    "request": {
+      "method": "GET",
+      "path": "/payments/status",
+      "payload": {
+        "case_id": "tc-549e0a33",
+        "module": "queryPaymentStatus",
+        "title": "Verify invalid input handling for queryPaymentStatus",
+        "amount": 100,
+        "user_token": ""
+      }
+    },
+    "status_code": 200,
+    "body": {
+      "accepted_invalid_input": true
+    }
+  },
+  "coverage": {
+    "module": "queryPaymentStatus",
+    "case_type": "negative",
+    "executor": "api_script"
+  },
+  "duration_ms": 0,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/tc-549e0a33.json"
+  ]
+}

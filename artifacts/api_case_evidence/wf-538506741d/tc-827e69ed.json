@@ -1,0 +1,54 @@
+{
+  "case_id": "tc-827e69ed",
+  "module": "createOrder",
+  "case_type": "negative",
+  "status": "passed",
+  "logs": [
+    "API case tc-827e69ed passed with status 400"
+  ],
+  "response": {
+    "request": {
+      "method": "POST",
+      "path": "/orders",
+      "query": {},
+      "headers": {
+        "Content-Type": "application/json",
+        "X-Test-Env": "mock",
+        "X-Agent-Source": "test-agent-system",
+        "X-Negative-Case": "true"
+      },
+      "payload": {
+        "amount": 100,
+        "user_token": "",
+        "sku_id": "SKU-001",
+        "quantity": 1,
+        "case_id": "tc-827e69ed",
+        "module": "createOrder",
+        "title": "Verify invalid input handling for createOrder"
+      }
+    },
+    "status_code": 400,
+    "body": {
+      "ok": false,
+      "error": "negative input rejected"
+    },
+    "assertions": {
+      "expected_status_range": [
+        400,
+        499
+      ]
+    },
+    "environment_profile": "mock"
+  },
+  "coverage": {
+    "module": "createOrder",
+    "case_type": "negative",
+    "executor": "api_script",
+    "profile": "mock"
+  },
+  "duration_ms": 1,
+  "screenshots": [],
+  "evidence": [
+    "artifacts/api_case_evidence/wf-538506741d/tc-827e69ed.json"
+  ]
+}
