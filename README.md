@@ -1,6 +1,8 @@
-﻿# Test Agent System
+# Test Agent System
 
-这是一个软件测试多 Agent 流程原型，当前已经包含：
+这是一个软件测试多 Agent 流程原型。当前系统已经完成规则化测试闭环，并接入可选的大模型增强能力。默认仍使用本地规则流程；只有显式传入 LLM 参数时，指定 Agent 才会调用大模型。
+
+## 当前能力
 
 - 文档加载与解析
 - 测试计划生成
@@ -8,11 +10,52 @@
 - 测试计划/用例质量评审
 - 执行调度
 - 模拟执行器 / 命令执行器
+- API mock/dev/staging 适配脚本
 - 结果采集
 - 规则化失败分析
-- 历史缺陷匹配与失败模式沉淀
+- 历史缺陷匹配
+- 失败模式自动沉淀
 - 流程状态与任务追踪
 - 中文 Markdown 报告生成
+- 大模型增强测试计划、测试用例、失败分析和报告摘要
+
+## 最新大模型接入状态
+
+已完成 A-E 阶段：
+
+- 阶段 A：LLM 基础设施
+- 阶段 B：测试计划生成 Agent 接入
+- 阶段 C：测试用例生成 Agent 接入
+- 阶段 D：失败分析 Agent 增强
+- 阶段 E：报告摘要增强
+
+暂不接入：
+
+- `DocumentParserAgent`：文档解析增强影响下游源头数据，后续单独实施。
+- `QualityReviewAgent`：继续保持确定性规则评审。
+- `ExecutionDispatcherAgent`：继续保持确定性调度。
+- `ResultCollectorAgent`：继续保持确定性结果采集。
+
+大模型接入原则：
+
+- 默认关闭：`--llm-provider none`
+- 编排器仍由本地代码控制
+- LLM 输出必须是 JSON
+- LLM 输出必须经过本地校验
+- LLM 失败后回退规则实现
+- API key 只从环境变量读取
+
+## 目录入口
+
+- `run.py`：命令行入口
+- `test_agent_system/cli.py`：参数解析与流程启动
+- `test_agent_system/orchestrator.py`：多 Agent 编排器
+- `test_agent_system/schemas.py`：核心数据结构
+- `test_agent_system/llm/client.py`：统一 LLM 客户端
+- `test_agent_system/llm/schemas.py`：LLM 输出校验
+- `test_agent_system/llm/prompts/`：LLM prompt 模板
+- `scripts/verify_delivery.py`：交付验收脚本
+- `scripts/run_project.py`：项目级统一运行入口
 
 ## 交付文档入口
 
@@ -24,21 +67,104 @@
 - [真实项目落地说明.md](真实项目落地说明.md)
 - [平台化闭环说明.md](平台化闭环说明.md)
 - [平台真实接口接入准备说明.md](平台真实接口接入准备说明.md)
-- [大模型接入实施边界与交付条件.md](大模型接入实施边界与交付条件.md)
 
-## 运行模拟流程
+## 运行规则模式
+
+规则模式是默认模式，不会调用大模型。
 
 ```bash
 python run.py --input samples/requirements.md
 ```
 
-## 运行命令执行器
-
-命令执行器可用于接入 pytest、playwright、接口测试脚本等真实测试工具。
+使用命令执行器：
 
 ```bash
-python run.py --input samples/requirements.md --executor command --executor-config samples/command_executor.json
+python run.py --input samples/requirements.md --executor command --executor-config samples/api_command_executor.json
 ```
+
+## 启用大模型
+
+PowerShell 示例：
+
+```powershell
+$env:OPENAI_API_KEY="your-api-key"
+
+python run.py `
+  --input samples/requirements.md `
+  --executor command `
+  --executor-config samples/api_command_executor.json `
+  --llm-provider openai `
+  --llm-model gpt-4.1-mini `
+  --llm-agents plan,cases
+```
+
+启用多个 Agent：
+
+```powershell
+$env:OPENAI_API_KEY="your-api-key"
+
+python run.py `
+  --input samples/requirements.md `
+  --executor command `
+  --executor-config samples/api_command_executor.json `
+  --llm-provider openai `
+  --llm-model gpt-4.1-mini `
+  --llm-agents plan,cases,failure,report
+```
+
+兼容本地或私有 OpenAI-style 接口：
+
+```powershell
+python run.py `
+  --input samples/requirements.md `
+  --llm-provider local `
+  --llm-model your-model `
+  --llm-base-url http://127.0.0.1:8000/v1 `
+  --llm-agents plan,cases
+```
+
+## LLM 参数
+
+- `--llm-provider`：`none`、`openai`、`azure`、`local`
+- `--llm-model`：模型名或 Azure deployment 名
+- `--llm-base-url`：Azure、本地或兼容接口地址
+- `--llm-api-key-env`：读取 API key 的环境变量名，默认 `OPENAI_API_KEY`
+- `--llm-agents`：启用的 Agent，支持 `plan,cases,failure,report`
+- `--llm-timeout`：超时时间，默认 60 秒
+- `--llm-max-retries`：请求失败重试次数，默认 1
+- `--llm-api-version`：Azure API version
+
+## 阶段边界与交付条件
+
+阶段 A：LLM 基础设施
+
+- 边界：新增 LLMClient、prompt、JSON 校验、CLI 参数、编排器注入。
+- 交付条件：默认规则模式不变；LLM 参数可解析；只对指定 Agent 注入。
+
+阶段 B：测试计划生成
+
+- 边界：只增强 `TestPlanGeneratorAgent`。
+- 交付条件：`plan.json` 字段完整；LLM 失败可回退规则逻辑。
+
+阶段 C：测试用例生成
+
+- 边界：只增强 `TestCaseGeneratorAgent`。
+- 交付条件：`cases.json` 字段完整；质量评审可继续运行。
+
+阶段 D：失败分析增强
+
+- 边界：规则归因和历史缺陷匹配仍是主路径，LLM 只增强说明和建议。
+- 交付条件：`analyses.json` 可生成；历史缺陷匹配结果不丢失；LLM 失败可回退。
+
+阶段 E：报告摘要增强
+
+- 边界：固定 Markdown 报告结构仍由本地代码生成，LLM 只补摘要和下一步建议。
+- 交付条件：`report.md` 章节完整；LLM 失败仍能生成报告。
+
+阶段 F：文档解析增强
+
+- 边界：暂不实施。
+- 交付条件：后续单独评估和验收。
 
 ## 输出产物
 
@@ -47,140 +173,50 @@ python run.py --input samples/requirements.md --executor command --executor-conf
 - `document.json`：文档解析结果
 - `plan.json`：测试计划
 - `cases.json`：测试用例
+- `quality_review.json`：测试计划/用例质量评审
 - `dispatch.json`：调度批次
 - `results.json`：执行结果
 - `analyses.json`：失败分析
+- `defect_candidates.json`：待沉淀失败模式
 - `summary.json`：运行摘要
 - `report.md`：中文测试报告
 - `workflow_trace.json`：流程状态与任务追踪
 
-## 配置文件
+## 交付验收
 
-- `test_agent_system/rules/failure_rules.json`：失败归因规则
-- `test_agent_system/rules/report_profile.json`：报告章节和下一步建议
-- `samples/command_executor.json`：命令执行器示例配置
+运行一次 workflow 后执行：
+
+```bash
+python scripts/verify_delivery.py
+```
+
+也可以指定产物目录：
+
+```bash
+python scripts/verify_delivery.py --artifact-dir artifacts/<run_id>
+```
+
+验收条件：
+
+- 核心产物完整
+- `workflow_trace.json` 状态为 `passed`
+- `summary.json` 状态为 `passed`
+- `report.md` 包含质量评审和流程追踪章节
 
 ## 接入真实接口测试脚本
 
-当前已提供一个本地 API 测试脚本示例：`scripts/run_api_case.py`。它会接收 Agent 生成的用例信息，执行后输出结构化 JSON 证据文件。
+当前已提供本地 API 测试脚本示例：`scripts/run_api_case.py`。它会接收 Agent 生成的用例信息，执行后输出结构化 JSON 证据文件。
 
 ```bash
 python run.py --input samples/requirements.md --executor command --executor-config samples/api_command_executor.json
 ```
 
-这条链路会把每条用例的命令、退出码、日志、覆盖率和证据文件路径写入 `results.json`，再交给失败分析 Agent 和报告 Agent 使用。
+接口环境配置位于 `samples/api_environment.json`：
 
-## 接口环境配置
-
-`samples/api_environment.json` 用来描述真实接口环境：
-
-- `base_url`：接口服务地址；使用 `mock://local` 时不访问真实网络。
-- `headers`：请求头。
-- `token`：鉴权 token，会自动放入 `Authorization: Bearer <token>`。
-- `endpoints`：模块名到接口路径和方法的映射。
-
-接真实后端时，只需要把 `base_url` 改成实际服务地址，例如：
-
-```json
-{
-  "base_url": "http://127.0.0.1:8080",
-  "token": "your-token"
-}
-```
-
-## 用例数据池与断言规则
-
-`samples/api_case_data.json` 用来配置请求参数和预期断言：
-
-- `defaults`：所有用例的默认 payload 和断言。
-- `case_types`：按 functional、negative、boundary、performance 覆盖默认配置。
-- `modules`：按接口模块覆盖或补充请求参数。
-
-脚本会按 `defaults -> case_types -> modules -> 当前用例信息` 的顺序合并 payload。断言当前支持：
-
-- `expected_status_range`：期望 HTTP 状态码范围。
-- `body_contains`：期望响应体包含指定字段。
-- `max_duration_ms`：预留性能断言字段，后续可接入耗时校验。
-
-## 证据目录隔离
-
-命令执行器支持在 `artifact_dir` 中使用 `{run_id}` 占位符，例如：
-
-```json
-"artifact_dir": "artifacts/api_case_evidence/{run_id}"
-```
-
-这样每次 workflow 运行都会拥有独立证据目录，避免不同批次的 JSON 证据文件混在一起。
-
-## 历史缺陷库
-
-历史缺陷库用于增强失败分析 Agent。默认规则文件位于 `test_agent_system/rules/history_defects.json`，也可以通过命令行传入自定义文件：
-
-```bash
-python run.py --input samples/requirements.md --executor command --executor-config samples/command_executor.json --history-defects samples/history_defects.json
-```
-
-历史缺陷匹配会综合以下信息打分：
-
-- 模块是否相同
-- 用例类型是否匹配
-- 归因类型是否一致
-- 日志关键词是否命中
-
-匹配结果会写入 `analyses.json` 和最终 `report.md`。
-
-## 失败模式自动沉淀
-
-当失败分析没有匹配到历史缺陷时，系统会自动生成 `defect_candidates.json`。候选缺陷会按根因、用例类型和日志签名去重，并在报告的“待沉淀失败模式”章节展示。
-
-可以用空历史缺陷库验证该能力：
-
-```bash
-python run.py --input samples/requirements.md --executor command --executor-config samples/command_executor.json --history-defects samples/empty_history_defects.json
-```
-
-人工确认后，可将 `defect_candidates.json` 中的 `suggested_history_defect` 合并到历史缺陷库。
-
-## 测试计划/用例质量评审
-
-系统会在用例执行前自动生成 `quality_review.json`，用于检查测试计划和测试用例质量。当前评审内容包括：
-
-- 测试计划是否包含范围、策略、风险、准入/准出标准。
-- 用例是否包含标题、步骤、优先级和预期结果。
-- 每个测试范围是否都有用例覆盖。
-- 核心模块是否覆盖 functional、negative、boundary。
-- 是否存在重复或高度相似用例。
-
-质量评审结果会写入最终 `report.md` 的“质量评审”章节。
-
-## 真实系统适配层
-
-`scripts/run_api_case.py` 现在支持更接近真实项目的接入方式：
-
-- `--profile`：选择 `mock`、`dev`、`staging` 等环境 profile。
-- `API_TOKEN` 等环境变量：配置文件里可以用 `${API_TOKEN}` 读取密钥，避免写死。
-- `samples/api_request_templates.json`：定义 path 参数、query 参数和 header 覆盖。
-- `hooks.setup / hooks.teardown`：为测试数据准备和清理留出入口。
-
-建议先用 mock 跑通，再切换 dev 或 staging：
-
-```bash
-python run.py --input samples/requirements.md --executor command --executor-config samples/api_command_executor.json
-```
-
-如果要切换到 dev 环境，可以把 `samples/api_command_executor.json` 里的 `--profile` 改成 `dev`，并在运行前设置 `API_TOKEN`。
-
-## 快速启动与验收
-
-如果你想直接按交付流程走，建议先看这份说明：
-
-- [快速启动与验收说明.md](快速启动与验收说明.md)
-
-交付验收脚本：
-
-```bash
-python scripts/verify_delivery.py --artifact-dir artifacts/wf-52dae3bac6
-```
+- `base_url`：接口服务地址；使用 `mock://local` 时不访问真实网络
+- `headers`：请求头
+- `token`：鉴权 token，会自动放入 `Authorization: Bearer <token>`
+- `endpoints`：模块名到接口路径和方法的映射
 
 ## 工程化运行入口
 
@@ -221,4 +257,3 @@ python scripts/platform_close_loop.py --platform-config samples/platform/platfor
 ```bash
 python scripts/platform_api_adapter.py --integration-config samples/platform/platform_integrations_config.json --run-id wf-538506741d --allow-template --emit-curl
 ```
-
